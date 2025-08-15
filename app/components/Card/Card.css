@@ -1,0 +1,97 @@
+/* Preview Section Wrapper */
+.preview-section {
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Aligns content to match footer width */
+.preview-inner-wrapper {
+  max-width: 1280px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Individual preview card container */
+.preview-container {
+  width: calc(50% - 10px); /* Two cards per row, spacing included */
+  max-width: 600px;
+}
+
+/* Common styles for both preview cards */
+.dark-colour-card,
+.primary-colour-card {
+  background: #5825af;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: white;
+  padding: 40px;
+  border-radius: 6px;
+  text-align: left;
+  transition: transform 0.3s ease;
+  transform-style: preserve-3d;
+  opacity: 1;
+}
+
+/* Gradient style for primary card */
+.primary-colour-card {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+}
+
+/* Hover effect */
+.dark-colour-card:hover,
+.primary-colour-card:hover {
+  transform: translateY(-5px);
+}
+
+/* GameLoom Logo inside cards */
+.utility-logo {
+  height: 60px;
+  margin-bottom: 20px;
+}
+
+/* Card image styling */
+.preview-image {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+/* CTA Button inside cards */
+.white-button {
+  font-size: 14px;
+  background: #ffffff;
+  color: #272727;
+  font-family: Inter, sans-serif;
+  max-height: 58px;
+  padding: 18px 28px;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.white-button:hover {
+  background: #f0f0f0;
+}
+
+/* Responsive behavior */
+@media (max-width: 768px) {
+  .preview-inner-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .preview-container {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .preview-image {
+    width: 100%;
+  }
+}
