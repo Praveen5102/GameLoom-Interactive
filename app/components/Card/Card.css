@@ -1,85 +1,101 @@
-/* Preview Section Wrapper */
+/* ================================
+   Preview Section Wrapper
+=================================== */
 .preview-section {
-  padding: 60px 20px;
+  padding: 80px 20px;
   display: flex;
   justify-content: center;
 }
 
-/* Aligns content to match footer width */
 .preview-inner-wrapper {
   max-width: 1280px;
   width: 100%;
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 20px;
+  gap: 32px;
 }
 
-/* Individual preview card container */
+/* ================================
+   Preview Card Containers
+=================================== */
 .preview-container {
-  width: calc(50% - 10px); /* Two cards per row, spacing included */
+  width: calc(50% - 16px);
   max-width: 600px;
+  flex: 1;
 }
 
-/* Common styles for both preview cards */
-.dark-colour-card,
-.primary-colour-card {
-  background: #5825af;
-  font-size: 1.8rem;
-  font-weight: bold;
-  color: white;
-  padding: 40px;
-  border-radius: 6px;
+/* Dark Theme Card */
+.dark-colour-card {
+  background-color: #5636ae; /* pulled from pdf */
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffffff;
+  padding: 64px 48px;
+  border-radius: 8px;
   text-align: left;
-  transition: transform 0.3s ease;
-  transform-style: preserve-3d;
-  opacity: 1;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Gradient style for primary card */
+/* Gradient Primary Card */
 .primary-colour-card {
-  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+  background: linear-gradient(135deg, #805de4, #5636ae); /* pdf primary */
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffffff;
+  padding: 64px 48px;
+  border-radius: 8px;
+  text-align: left;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Hover effect */
+/* Hover Animations */
 .dark-colour-card:hover,
 .primary-colour-card:hover {
-  transform: translateY(-5px);
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
 }
 
-/* GameLoom Logo inside cards */
+/* ================================
+   Card Elements
+=================================== */
 .utility-logo {
   height: 60px;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
 }
 
-/* Card image styling */
 .preview-image {
   width: 100%;
   border-radius: 8px;
-  margin-top: 20px;
+  margin-top: 24px;
+  object-fit: cover;
 }
 
-/* CTA Button inside cards */
+/* CTA Button */
 .white-button {
-  font-size: 14px;
+  font-size: 15px;
   background: #ffffff;
-  color: #272727;
+  color: #251d3e;
   font-family: Inter, sans-serif;
-  max-height: 58px;
-  padding: 18px 28px;
-  text-decoration: none;
+  padding: 16px 28px;
   border-radius: 6px;
-  transition: all 0.3s ease;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-decoration: none;
   display: inline-block;
-  margin-top: 20px;
+  margin-top: 28px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
 .white-button:hover {
-  background: #f0f0f0;
+  background: #e3daff; /* matches .light-button hover in pdf */
+  color: #5636ae;
+  transform: translateY(-2px);
 }
 
-/* Responsive behavior */
+/* Responsive */
 @media (max-width: 768px) {
   .preview-inner-wrapper {
     flex-direction: column;

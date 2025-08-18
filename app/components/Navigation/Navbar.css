@@ -1,19 +1,23 @@
+/* ================================
+   Navbar Base
+=================================== */
 .navbar-dark {
+  position: fixed;
+  top: 0;
+  left: 0;
   width: 100%;
   color: white;
-  font-family: "Segoe UI", sans-serif;
+  font-family: Inter, sans-serif;
   background-color: #251d3e;
-  top: -10px;
-  position: fixed;
   z-index: 1000;
+  overflow-x: hidden;
 }
 
-/* Container */
 .horizontal-centred-space-between-container {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px;
+  padding: 20px 30px;
   background-color: #251d3e;
 }
 
@@ -22,11 +26,10 @@
   align-items: center;
 }
 
-/* ✅ Logo styling */
+/* Logo */
 .logo-container {
   margin-right: 50px;
 }
-
 .navbar-logo {
   height: 65px;
   width: auto;
@@ -47,28 +50,8 @@
   margin-left: 20px;
   transition: color 0.3s ease;
 }
-
 .white-nav-link:hover {
   color: #ffffff;
-}
-
-/* Games Dropdown */
-.game-dropdown.desktop {
-  margin-left: 0; /* Reset left gap since logo has margin */
-  color: #9e97af;
-  font-weight: 500;
-  font-size: 1.1rem;
-  transition: color 0.3s ease;
-  cursor: pointer;
-}
-
-.game-dropdown.desktop:hover {
-  color: #ffffff;
-}
-
-.game-dropdown.desktop * {
-  color: inherit;
-  text-decoration: none;
 }
 
 /* Buttons */
@@ -82,54 +65,72 @@
   display: inline-block;
   transition: all 0.3s ease;
 }
-
 .light-button {
   border: 2px solid white;
   color: #8b5cf6;
   background: white;
 }
-
 .light-button:hover {
   background: transparent;
   color: white;
   border-color: white;
 }
-
 .primary-button {
   background: #8b5cf6;
   color: white;
 }
-
 .primary-button:hover {
   background: #7c3aed;
 }
 
-/* Desktop Buttons */
 .navbar-button-container.desktop {
   display: flex;
   gap: 20px;
 }
-
-/* Mobile Buttons */
 .navbar-button-container.mobile {
   display: none;
 }
 
-/* Hamburger */
+/* ================================
+   Hamburger
+=================================== */
 .menu-button {
-  display: none;
+  display: none; /* hidden on desktop */
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
   cursor: pointer;
+  z-index: 10001;
+  background: transparent;
+  border: 0;
+  padding: 0;
 }
-
 .menu-line {
-  width: 24px;
-  height: 2px;
+  width: 28px;
+  height: 3px;
+  border-radius: 2px;
   background: white;
+  transition: all 0.3s ease;
 }
 
-/* Mobile Fullscreen Overlay */
+/* Animate Hamburger -> X */
+.menu-button.active .menu-line:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+.menu-button.active .menu-line:nth-child(2) {
+  opacity: 0;
+}
+.menu-button.active .menu-line:nth-child(3) {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* Ensure no duplicate overlay on desktop */
+.mobile-menu-overlay {
+  display: none;
+} /* <- key fix */
+
+/* ================================
+   Mobile Fullscreen Overlay
+=================================== */
 @media (max-width: 900px) {
   .nav-menu.desktop,
   .navbar-button-container.desktop {
@@ -141,13 +142,32 @@
   }
 
   .mobile-menu-overlay {
+    display: flex; /* shown on mobile only */
     position: fixed;
     inset: 0;
     background-color: #312352;
     z-index: 9999;
-    display: flex;
     flex-direction: column;
     padding: 30px 20px;
+
+    /* Animation defaults (clone-like) */
+    opacity: 0;
+    visibility: hidden; /* prevents “glitch” */
+    transform: translateY(-20px);
+    pointer-events: none;
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+      opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.35s step-end;
+    will-change: transform, opacity;
+    backface-visibility: hidden;
+  }
+
+  .mobile-menu-overlay.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+      opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1), visibility 0s step-start;
   }
 
   .close-button {
@@ -156,6 +176,9 @@
     align-self: flex-end;
     cursor: pointer;
     margin-bottom: 20px;
+    background: transparent;
+    border: 0;
+    line-height: 1;
   }
 
   .mobile-menu-content {
@@ -165,50 +188,48 @@
     gap: 20px;
   }
 
+  /* Trigger item animation only when open */
+  .mobile-menu-overlay.open .mobile-menu-content {
+    animation: fadeInUp 0.45s ease forwards;
+  }
+
   .navbar-button-container.mobile {
     display: flex;
     flex-direction: column;
     gap: 16px;
     margin-top: 20px;
   }
-
-  .game-dropdown.desktop {
-    display: none;
-  }
-
-  .game-dropdown.mobile {
-    display: flex;
-    color: #9e97af;
-    font-weight: 500;
-    font-size: 1.1rem;
-    cursor: pointer;
-  }
-
-  .game-dropdown.mobile:hover {
-    color: #ffffff;
-  }
-
-  .game-dropdown.mobile * {
-    color: inherit;
-    text-decoration: none;
-  }
 }
 
-/* Responsive Toggle */
+/* Game Dropdown toggle (unchanged) */
 .game-dropdown.desktop {
   display: flex;
 }
-
 .game-dropdown.mobile {
   display: none;
 }
-
 @media (max-width: 768px) {
   .game-dropdown.desktop {
     display: none;
   }
-
   .game-dropdown.mobile {
     display: flex;
   }
+}
+
+/* Keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scroll lock when menu open */
+body.menu-open {
+  overflow: hidden;
 }

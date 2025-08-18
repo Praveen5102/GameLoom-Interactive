@@ -1,76 +1,99 @@
-/* src/styles/hero.css */
-
+/* ================================
+   Hero Section
+=================================== */
 .hero-section {
-  padding: 120px 20px 0px; /* top, horizontal, bottom */
-  color: white;
-  font-family: "Segoe UI", sans-serif;
+  position: relative;
   display: flex;
   justify-content: center;
+  padding: 150px 20px 0;
+  background-color: #251d3e;
+  color: #ffffff;
+  font-family: Inter, sans-serif;
 }
 
 .hero-inner-wrapper {
-  max-width: 1280px; /* Matches preview-inner-wrapper */
+  max-width: 1280px;
   width: 100%;
   margin: 0 auto;
-  padding: 0 20px; /* Matches preview horizontal padding */
+  padding: 0 30px;
   display: flex;
   flex-direction: column;
-  align-items: flex-start; /* Align left like preview */
-}
-
-/* Hero Text Block */
-.section-header.vertical {
-  max-width: 600px; /* Matches preview card width */
-  opacity: 1;
+  align-items: flex-start; /* always left aligned */
   text-align: left;
 }
 
+/* ================================
+   Hero Text Block
+=================================== */
+.section-header.vertical {
+  max-width: 640px;
+  opacity: 1;
+}
+
 .section-header.vertical h1 {
-  font-size: 48px;
-  font-family: Inter, sans-serif;
-  font-weight: 800;
-  margin-bottom: 20px;
-  line-height: 1.2;
-  letter-spacing: -0.5px;
+  margin-top: 0;
+  margin-bottom: 24px;
+  font-size: 72px;
+  line-height: 105%;
+  font-weight: 900;
+  letter-spacing: -3px;
   color: #ffffff;
 }
 
 .section-header.vertical p {
   font-size: 18px;
-  font-weight: 500;
-  color: rgba(255, 255, 255, 0.85);
   line-height: 145%;
-  margin: 0;
-  text-align: justify;
-  display: block;
-  margin-block-start: 1em;
-  margin-block-end: 1em;
-  margin-inline-start: 0px;
-  margin-inline-end: 0px;
-  unicode-bidi: isolate; /* ensures justified text */
+  font-weight: 400;
+  color: hsla(0, 0%, 100%, 0.9);
+  margin: 0 0 16px;
+  width: 100%;
+  text-align: left;
 }
 
-/* Responsive adjustments */
+/* ================================
+   Responsive Adjustments
+=================================== */
+@media (max-width: 991px) {
+  .section-header.vertical h1 {
+    font-size: 54px;
+    line-height: 115%;
+    letter-spacing: -1px;
+  }
+}
+
 @media (max-width: 768px) {
   .hero-inner-wrapper {
-    align-items: center;
+    align-items: flex-start; /* stays left */
+    margin-left: -20px;
+    text-align: left;
+    padding: 0, 20px;
   }
 
   .section-header.vertical {
     max-width: 100%;
-    text-align: justify;
+    text-align: left;
   }
 
   .section-header.vertical h1 {
-    font-size: 2.8rem;
-    text-align: justify;
+    font-size: 54px;
+    line-height: 115%;
+    margin-bottom: 20px;
   }
 
   .section-header.vertical p {
-    font-size: 1.12rem;
-    text-align: justify;
-    color: white;
-    font-weight: 400;
-    font-family: sans-serif;
+    font-size: 18px;
+    line-height: 145%;
+    color: #ffffff;
+  }
+}
+
+@media (max-width: 479px) {
+  .section-header.vertical h1 {
+    font-size: 28px;
+    line-height: 120%;
+  }
+
+  .section-header.vertical p {
+    font-size: 14px;
   }
 }

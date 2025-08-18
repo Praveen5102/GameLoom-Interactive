@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "./components/Navigation/Navbar";
 import Footer from "./components/Footer/Footer";
+import Cursor from "./components/cursor/cursor";
 
 export const metadata: Metadata = {
   title: "GameLoom Interactive - Game and Interactive App Development",
@@ -16,6 +17,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
+        <Cursor />
         <Navbar />
         {children}
         <Footer />

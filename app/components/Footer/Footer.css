@@ -5,6 +5,7 @@
   font-family: "Segoe UI", sans-serif;
   width: 100vw;
   box-sizing: border-box;
+  overflow-x: hidden;
 }
 
 .footer-container {

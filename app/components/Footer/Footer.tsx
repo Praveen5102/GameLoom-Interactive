@@ -18,14 +18,11 @@ export default function Footer() {
 
             {/* ✅ Side-by-side buttons */}
             <div className="button-container">
-              <Link
-                href="utility-pages/sign-up.html"
-                className="light-button w-inline-block"
-              >
+              <Link href="auth/sign-up" className="light-button w-inline-block">
                 SIGN UP
               </Link>
               <Link
-                href="utility-pages/login-page.html"
+                href="auth/login-page"
                 className="primary-button w-inline-block"
               >
                 LOG IN
@@ -36,59 +33,50 @@ export default function Footer() {
           {/* Footer links section */}
           <div className="footer-wrapper">
             <div className="footer-column right-margin-80">
-              <Link href="games.html" className="white-footer-link">
+              <Link href="games" className="white-footer-link">
                 Games
               </Link>
-              <Link href="events.html" className="white-footer-link">
+              <Link href="events" className="white-footer-link">
                 Events
               </Link>
-              <Link href="media-page.html" className="white-footer-link">
+              <Link href="media" className="white-footer-link">
                 Media
               </Link>
-              <Link href="blog.html" className="white-footer-link">
+              <Link href="blog" className="white-footer-link">
                 Blog
               </Link>
-              <Link href="team.html" className="white-footer-link">
+              <Link href="team" className="white-footer-link">
                 Team
               </Link>
             </div>
             <div className="footer-column right-margin-80">
-              <Link href="about.html" className="white-footer-link">
+              <Link href="about" className="white-footer-link">
                 About
               </Link>
-              <Link href="job-post.html" className="white-footer-link">
+              <Link href="job-post" className="white-footer-link">
                 Jobs
               </Link>
-              <Link href="press.html" className="white-footer-link">
+              <Link href="press" className="white-footer-link">
                 Press
               </Link>
-              <Link href="contact-us.html" className="white-footer-link">
+              <Link href="contact" className="white-footer-link">
                 Contact
               </Link>
-              <Link
-                href="utility-pages/beta-testing.html"
-                className="white-footer-link"
-              >
+              <Link href="betatesting" className="white-footer-link">
                 Beta Testing
               </Link>
             </div>
             <div className="footer-column">
-              <Link href="template/licenses.html" className="white-footer-link">
+              <Link href="/licensing" className="white-footer-link">
                 Licensing
               </Link>
-              <Link
-                href="template/style-guide.html"
-                className="white-footer-link"
-              >
+              <Link href="/styleguide" className="white-footer-link">
                 Style Guide
               </Link>
-              <Link
-                href="template/changelog.html"
-                className="white-footer-link"
-              >
+              <Link href="/changelog" className="white-footer-link">
                 Changelog
               </Link>
-              <Link href="light-option/home.html" className="white-footer-link">
+              <Link href="theme/lightversion" className="white-footer-link">
                 Light Version
               </Link>
             </div>

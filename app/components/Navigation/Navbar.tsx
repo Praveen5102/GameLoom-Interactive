@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -8,9 +8,18 @@ import GL_Logo from "@/public/images/GL_LOGO.png";
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  // lock body scroll when menu is open
+  useEffect(() => {
+    document.body.classList.toggle("menu-open", isMenuOpen);
+  }, [isMenuOpen]);
+
+  const closeMenu = () => setIsMenuOpen(false);
+
   return (
     <div className="navbar-dark">
       <div className="horizontal-centred-space-between-container">
+        {/* Left side */}
         <div className="nav-bar-left-container">
           <div className="logo-container">
             <Link href="/home">
@@ -23,6 +32,7 @@ export default function Navbar() {
             </Link>
           </div>
 
+          {/* Desktop Menu */}
           <nav className="nav-menu desktop">
             <Link href="/events" className="white-nav-link">
               Events
@@ -39,6 +49,7 @@ export default function Navbar() {
           </nav>
         </div>
 
+        {/* Desktop Buttons */}
         <div className="navbar-button-container desktop">
           <Link href="/auth/sign-up" className="light-button">
             SIGN UP
@@ -49,49 +60,51 @@ export default function Navbar() {
         </div>
 
         {/* Hamburger */}
-        <div className="menu-button" onClick={() => setIsMenuOpen(true)}>
-          <div className="menu-line"></div>
-          <div className="menu-line"></div>
-          <div className="menu-line"></div>
-        </div>
+        <button
+          aria-label="Open mobile menu"
+          className={`menu-button ${isMenuOpen ? "active" : ""}`}
+          onClick={() => setIsMenuOpen((v) => !v)}
+        >
+          <span className="menu-line" />
+          <span className="menu-line" />
+          <span className="menu-line" />
+        </button>
       </div>
 
-      {/* Mobile Fullscreen Overlay */}
-      {isMenuOpen && (
-        <div className="mobile-menu-overlay">
-          <div className="close-button" onClick={() => setIsMenuOpen(false)}>
-            ✕
-          </div>
-          <div className="mobile-menu-content">
-            {/* Games Dropdown (Mobile Only) */}
+      {/* Mobile Fullscreen Overlay (kept in DOM for smooth close animation) */}
+      <div className={`mobile-menu-overlay ${isMenuOpen ? "open" : ""}`}>
+        <div className="mobile-menu-content">
+          <Link href="/events" className="white-nav-link" onClick={closeMenu}>
+            Events
+          </Link>
+          <Link href="/media" className="white-nav-link" onClick={closeMenu}>
+            Media
+          </Link>
+          <Link href="/blog" className="white-nav-link" onClick={closeMenu}>
+            Blog
+          </Link>
+          <Link href="/team" className="white-nav-link" onClick={closeMenu}>
+            Team
+          </Link>
 
-            <Link href="/events" className="white-nav-link">
-              Events
+          <div className="navbar-button-container mobile">
+            <Link
+              href="/auth/sign-up"
+              className="light-button"
+              onClick={closeMenu}
+            >
+              SIGN UP
             </Link>
-            <Link href="/media" className="white-nav-link">
-              Media
+            <Link
+              href="/auth/login-page"
+              className="primary-button"
+              onClick={closeMenu}
+            >
+              LOG IN
             </Link>
-            <Link href="/blog" className="white-nav-link">
-              Blog
-            </Link>
-            <Link href="/team" className="white-nav-link">
-              Team
-            </Link>
-
-            <div className="navbar-button-container mobile">
-              <Link href="/utility-pages/sign-up.html" className="light-button">
-                SIGN UP
-              </Link>
-              <Link
-                href="/utility-pages/login-page.html"
-                className="primary-button"
-              >
-                LOG IN
-              </Link>
-            </div>
           </div>
         </div>
-      )}
+      </div>
     </div>
   );
 }
