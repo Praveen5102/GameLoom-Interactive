@@ -1,0 +1,87 @@
+/* Container */
+.trailer-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* Each row (top and rows below) */
+.trailer-top,
+.trailer-row {
+  min-height: 100vh; /* full screen height per section */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Top single trailer */
+.trailer-top {
+  width: 100%;
+}
+
+/* Row with two trailers */
+.trailer-row {
+  gap: clamp(40px, 10vw, 200px); /* responsive gap: min 40px, max 200px */
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* Trailer card styling */
+.trailer-card {
+  text-align: center;
+  text-decoration: none;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.trailer-card:hover {
+  transform: translateY(-5px);
+  cursor: none;
+}
+
+/* Play button */
+.play-button {
+  width: clamp(60px, 7vw, 90px); /* responsive scaling */
+  height: clamp(60px, 7vw, 90px);
+  margin-bottom: clamp(16px, 3vw, 24px);
+  border-radius: 100%;
+  box-shadow: 0 6px 36px rgba(0, 0, 0, 0.15);
+}
+
+/* Trailer text */
+.trailer-tag {
+  margin-bottom: clamp(12px, 2vw, 20px);
+  font-size: clamp(12px, 1.6vw, 16px); /* fluid size */
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.trailer-title {
+  font-family: "Inter", sans-serif;
+  font-size: clamp(28px, 6vw, 72px); /* responsive scaling */
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: -0.03em;
+  line-height: 110%;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .trailer-top,
+  .trailer-row {
+    min-height: auto;
+    padding: 40px 20px;
+  }
+
+  .trailer-row {
+    flex-direction: column;
+    gap: clamp(30px, 8vw, 60px);
+  }
+}

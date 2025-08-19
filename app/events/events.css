@@ -154,21 +154,29 @@
 .card .card-content {
   position: relative;
   z-index: 2;
+  gap: 16px;
   padding: 24px;
   text-align: left;
 }
-
+.card .card-content:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6);
+}
 .card h2 {
   font-family: "Inter", sans-serif;
-  font-size: 28px;
+  font-size: 36px;
   font-weight: 800;
   margin: 0 0 8px;
+  letter-spacing: -3px;
+  line-height: 145%;
+  color: #fff;
 }
 
 .card p {
-  font-size: 14px;
+  font-size: 18px;
   font-weight: 400;
   color: #ccc;
+  line-height: 145%;
   margin: 0 0 20px;
 }
 
@@ -176,9 +184,11 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 14px;
-  font-weight: 700;
+  font-size: 18px;
+  font-weight: 400;
   color: #fff;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
   text-decoration: none;
   text-transform: uppercase;
   transition: color 0.3s ease;
@@ -197,8 +207,6 @@
 }
 
 .card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6);
 }
 
 /* Unique Backgrounds */
@@ -344,6 +352,7 @@
     background-size: cover;
     background-position: center;
     height: auto;
+    width: auto;
   }
 
   .newsletter-content {
