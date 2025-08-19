@@ -4,5 +4,6 @@ body {
   padding: 0;
   width: 100%;
   overflow-x: hidden;
-  background-color: #251d3e; /* ✅ stops side scroll */
+  background-color: #251d3e;
+  cursor: none; /* ✅ stops side scroll */
 }

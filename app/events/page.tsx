@@ -1,21 +1,105 @@
-"use client";
-
-import Image from "next/image";
-import Link from "next/link";
 import "./events.css";
+import Link from "next/link";
+import Image from "next/image";
 
 export default function EventsPage() {
   return (
-    <div className="events-page">
-      <div className="purple-gradient-background">
-        <div className="events-inner-wrapper">
-          <h1 className="events-header">Events</h1>
-          <p className="events-description">
-            GameLoom hosts and participates in various events to foster
-            community engagement and showcase our platform capabilities.
-          </p>
+    <>
+      {/* Hero Section */}
+      <div className="utility-image-container">
+        <div className="container">
+          <h1>Events</h1>
+          <p>The customer is very important, the customer will be followed</p>
         </div>
       </div>
-    </div>
+
+      {/* Coming Up Section */}
+      <div className="image-container">
+        <div className="text-container">
+          <h1>Coming up</h1>
+          <Link href="/" className="event">
+            WATCH PAST EVENTS
+          </Link>
+        </div>
+
+        {/* Cards Wrapper */}
+        <div className="cards-wrapper">
+          {/* Card 1 */}
+          <div className="card-container">
+            <div className="card card1">
+              <div className="overlay"></div>
+              <div className="card-content">
+                <h2>E3</h2>
+                <p>5.19.2021</p>
+                <Link href="/" className="button-link">
+                  <span>LEARN MORE</span>
+                  <Image
+                    src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                    alt="Link Arrow"
+                    width={20}
+                    height={20}
+                    className="button-arrow"
+                  />
+                </Link>
+              </div>
+            </div>
+          </div>
+
+          {/* Card 2 */}
+          <div className="card-container">
+            <div className="card card2">
+              <div className="overlay"></div>
+              <div className="card-content">
+                <h2>Global Open Tournament</h2>
+                <p>3.18.2021</p>
+                <Link href="/" className="button-link">
+                  <span>LEARN MORE</span>
+                  <Image
+                    src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                    alt="Link Arrow"
+                    width={20}
+                    height={20}
+                    className="button-arrow"
+                  />
+                </Link>
+              </div>
+            </div>
+          </div>
+
+          {/* Card 3 */}
+          <div className="card-container">
+            <div className="card card3">
+              <div className="overlay"></div>
+              <div className="card-content">
+                <h2>Mage Quest Tournament</h2>
+                <p>2.22.2021</p>
+                <Link href="/" className="button-link">
+                  <span>LEARN MORE</span>
+                  <Image
+                    src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                    alt="Link Arrow"
+                    width={20}
+                    height={20}
+                    className="button-arrow"
+                  />
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="newsletter">
+        <div className="newsletter-content">
+          <p>NEWSLETTER</p>
+          <h2>Stay on top of upcoming events</h2>
+          <input
+            type="email"
+            placeholder="Enter your email"
+            className="newsletter-input"
+          />
+          <button className="newsletter-button">SIGN UP</button>
+        </div>
+      </div>
+    </>
   );
 }
