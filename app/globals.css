@@ -5,5 +5,7 @@ body {
   width: 100%;
   overflow-x: hidden;
   background-color: #251d3e;
-  cursor: none; /* ✅ stops side scroll */
+  cursor: none;
+  font-family: "Inter", sans-serif;
+  /* ✅ stops side scroll */
 }

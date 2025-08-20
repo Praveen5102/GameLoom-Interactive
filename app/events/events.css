@@ -147,10 +147,17 @@
   left: 0;
   width: 100%;
   height: 60%;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0));
+  background: linear-gradient(
+    to top,
+    #251d3e 0%,
+    /* exact page background */ rgba(37, 29, 62, 0.95) 20%,
+    rgba(37, 29, 62, 0.6) 40%,
+    rgba(37, 29, 62, 0.3) 70%,
+    rgba(37, 29, 62, 0) 100%
+  );
   z-index: 1;
+  pointer-events: none;
 }
-
 .card .card-content {
   position: relative;
   z-index: 2;
@@ -204,9 +211,6 @@
 
 .button-link:hover .button-arrow {
   transform: translateX(5px);
-}
-
-.card:hover {
 }
 
 /* Unique Backgrounds */
