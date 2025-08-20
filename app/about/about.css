@@ -1,0 +1,391 @@
+.about-container {
+  background-image: url("/images/loginbackground.jpeg");
+  background-size: cover;
+  background-position: center;
+  max-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 100px 50px 0;
+  box-sizing: border-box;
+  overflow: hidden; /* Changed from overflow-x: hidden; to overflow: hidden; */
+}
+.about-container .text-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  background-color: #251d3e;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  width: auto;
+  box-sizing: border-box;
+  margin-top: 400px;
+  margin-left: 10%;
+}
+.about-container .text-container h1 {
+  font-size: 72px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  letter-spacing: -3px;
+  margin-bottom: 1rem;
+  margin-left: 1rem;
+}
+.about-content {
+  background-image: url("/images/background.png");
+  background-size: 700px;
+  background-position: right;
+  background-repeat: no-repeat;
+  position: relative;
+  min-height: 80vh;
+  width: 100%;
+  padding: 60px 5vw;
+  box-sizing: border-box;
+  margin-left: 10%;
+}
+.about-content h2 {
+  margin-top: 30px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #f0f0f0;
+  letter-spacing: -2px;
+  margin-left: 1rem;
+}
+.about-content h1 {
+  font-size: 72px;
+  font-weight: 800;
+  margin-top: 0;
+  margin-bottom: 20px;
+  letter-spacing: -3px;
+  color: white;
+}
+.about-content p {
+  max-width: 800px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #f0f0f0;
+  margin-top: 20px;
+  margin-left: 1rem;
+}
+/* =========================
+  Values Section
+========================= */
+.values-block {
+  background-color: #5636ae;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 80px 0;
+  box-sizing: border-box;
+}
+
+.values-content {
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+  color: white;
+}
+
+/* Title */
+.values-title {
+  font-size: clamp(2.2rem, 6vw, 4.5rem);
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  margin-bottom: 60px;
+}
+.card1 .text-content h2 {
+  margin-bottom: 15px;
+  font-size: 48px;
+  line-height: 105%;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+.card2 .text-content h2 {
+  margin-bottom: 15px;
+  font-size: 48px;
+  line-height: 105%;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+.card3 .text-content h2 {
+  margin-bottom: 15px;
+  font-size: 48px;
+  line-height: 105%;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+.card1 .text-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #e5e0f7;
+}
+.card2 .text-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #e5e0f7;
+}
+.card3 .text-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #e5e0f7;
+}
+.card1 .value-icon {
+  width: 146px;
+  height: 97px;
+}
+.card2 .value-icon {
+  width: 146px;
+  height: 97px;
+}
+.card3 .value-icon {
+  width: 146px;
+  height: 97px;
+}
+
+/* Grid - 3 equal parts on desktop */
+.values-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 100%;
+  min-height: 80vh;
+  height: 100%;
+}
+@media (min-width: 900px) {
+  .values-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Card base */
+.value-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 24px;
+  text-align: center;
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Individual background colors */
+
+.card2 {
+  background-color: #805de4; /* mid purple */
+}
+.card3 {
+  background-color: #251d3e; /* dark purple */
+}
+
+/* Icon */
+.value-icon {
+  width: 90px;
+  height: 90px;
+  margin-bottom: 24px;
+}
+
+/* Headings */
+.value-card h2 {
+  font-size: clamp(1.25rem, 2.5vw, 2rem);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* Text */
+.value-card p {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  font-weight: 400;
+  line-height: 1.6;
+  color: #e5e0f7;
+}
+
+/* =========================
+  Careers Section
+========================= */
+.careers-block {
+  background-image: url("/images/Both Sides-min.png");
+  background-color: #805de4;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  min-height: 60vh;
+  width: 100%;
+  color: white;
+  text-align: center;
+  padding: 60px 5vw;
+  box-sizing: border-box;
+}
+
+.careers-content {
+  margin-top: 10%;
+}
+
+.careers-content h1 {
+  font-size: clamp(2.2rem, 7vw, 4.5rem);
+  margin-bottom: 16px;
+  font-weight: 900;
+  letter-spacing: -0.07em;
+}
+
+.careers-content p {
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  line-height: 1.5;
+  margin: 0 0 30px;
+  font-weight: 400;
+}
+
+.careers-link {
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  color: #251d3e;
+  background-color: white;
+  padding: 14px 24px;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: none;
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s;
+}
+.careers-link:hover {
+  background: #e5e0f7;
+  color: #4a3b7d;
+}
+/* Responsive Styles */
+@media (max-width: 1200px) {
+  .about-container .text-container,
+  .about-content,
+  .values-content,
+  .careers-content {
+    margin-left: 0;
+    padding-left: 2vw;
+    padding-right: 2vw;
+  }
+  .about-content {
+    background-size: 400px;
+  }
+}
+
+@media (max-width: 900px) {
+  .about-container {
+    padding: 60px 10px 0;
+  }
+  .about-container .text-container {
+    margin-top: 200px;
+    margin-left: 0;
+    width: 90%;
+    padding: 8px;
+  }
+  .about-container .text-container h1,
+  .about-content h1 {
+    font-size: 40px;
+    margin-left: 0.5rem;
+  }
+  .about-content {
+    padding: 40px 2vw;
+    background-size: 250px;
+    margin-left: 0;
+  }
+  .about-content h2 {
+    font-size: 22px;
+    margin-left: 0.5rem;
+  }
+  .about-content p {
+    font-size: 16px;
+    margin-left: 0.5rem;
+  }
+  .values-title {
+    font-size: 2rem;
+    margin-bottom: 40px;
+  }
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+  .value-card {
+    padding: 32px 10px;
+  }
+  .value-card h2 {
+    font-size: 1.2rem;
+  }
+  .value-icon {
+    width: 60px;
+    height: 60px;
+  }
+  .careers-block {
+    padding: 40px 2vw;
+    min-height: 40vh;
+  }
+  .careers-content {
+    margin-top: 5%;
+  }
+  .careers-content h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-container {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 30px 5px 0;
+    min-height: 50vh;
+    margin-top: 40%;
+  }
+  .about-container .text-container {
+    margin-top: auto;
+    width: 100%;
+    padding: 6px;
+    border-radius: 3px;
+  }
+  .about-container .text-container h1,
+  .about-content h1 {
+    font-size: 28px;
+    margin-left: 0.25rem;
+  }
+  .about-content {
+    padding: 20px 2vw;
+    background-size: 120px;
+    min-height: unset;
+  }
+  .about-content h2 {
+    font-size: 16px;
+    margin-left: 0.25rem;
+  }
+  .about-content p {
+    font-size: 14px;
+    margin-left: 0.25rem;
+  }
+  .values-title {
+    font-size: 1.3rem;
+    margin-bottom: 24px;
+  }
+  .value-card {
+    padding: 18px 4px;
+  }
+  .value-card h2 {
+    font-size: 1rem;
+  }
+  .value-icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 12px;
+  }
+  .careers-block {
+    padding: 20px 2vw;
+    min-height: unset;
+  }
+  .careers-content h1 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+  }
+  .careers-link {
+    padding: 10px 14px;
+    font-size: 1rem;
+  }
+}
