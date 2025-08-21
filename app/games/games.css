@@ -1,0 +1,122 @@
+/* ================================
+    Games Newsletter Section
+================================ */
+.games-posts {
+  background-image: url("/images/background.png");
+  background-color: #8b5cf6;
+  background-size: 700px;
+  background-position: right;
+  background-repeat: no-repeat;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.games-news {
+  background-image: url("/images/Both Sides-min.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.games-news h1 {
+  font-size: 54px;
+  font-weight: bold;
+  letter-spacing: -3px;
+  margin-bottom: 10px;
+}
+
+.games-news h2 {
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: -10px;
+}
+
+.games-news p {
+  font-size: 18px;
+  margin-bottom: 40px;
+  max-width: 600px;
+}
+
+/* ================================
+    Form Styling
+================================ */
+.w-form {
+  width: 100%;
+  max-width: 600px;
+}
+
+.form-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px; /* reduced gap between input & button */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-cell {
+  flex: 1;
+}
+
+.light-form-field {
+  width: 90%;
+  padding: 20px 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: Inter, sans-serif;
+  background: #fff;
+  color: #000;
+  box-sizing: border-box;
+  cursor: none;
+}
+
+.light-form-field:focus {
+  outline: none;
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.3);
+}
+
+.button-cell {
+  flex: 0;
+}
+
+.dark-submit-button {
+  background: #5636ae;
+  color: #fff;
+  padding: 20px 30px;
+  border-radius: 6px;
+  font-size: 16px;
+  border: none;
+  cursor: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.dark-submit-button:hover {
+  background: rgb(55, 36, 110);
+}
+
+/* Responsive: Stack vertically on mobile */
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .dark-submit-button {
+    width: 100%;
+    text-align: center;
+  }
+}

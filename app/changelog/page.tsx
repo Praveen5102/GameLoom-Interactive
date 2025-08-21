@@ -1,8 +1,14 @@
+import "./changelog.css";
 export default function changelogPage() {
   return (
-    <div style={{ padding: "2rem" }}>
+    <div className="changelog-page">
       <h1>Changelog</h1>
-      <p>Welcome to the changelog page.</p>
+      <div className="release">
+        <h2>March 1, 2021</h2>
+        <ul>
+          <li>Juniper is released</li>
+        </ul>
+      </div>
     </div>
   );
 }

@@ -1,21 +1,23 @@
 import "./Card.css";
+import Link from "next/link";
+import Image from "next/image";
+
 export default function Card() {
   const previews = [
     {
       title: "Dark Version",
-      logo: "https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/60cc626e9fee237f63b6d591_Logo Imverse.png",
-      previewImg:
-        "https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/60cc7ab546fc80686f8b0d9a_Dark Preview.jpeg",
-      href: "home.html",
+      logo: "/images/noname.png",
+      previewImg: "/images/Dark Preview-p-800.jpeg",
+      href: "/", // ✅ unique route
     },
     {
       title: "Light Version",
-      logo: "https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/60cc626e9fee237f63b6d591_Logo Imverse.png",
-      previewImg:
-        "https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/60cc6d96e50f532fba9d5275_Light Preview.jpeg",
-      href: "light-option/home.html",
+      logo: "/images/noname.png",
+      previewImg: "/images/Light Preview-p-800.jpeg",
+      href: "/light-home", // ✅ unique route
     },
   ];
+
   return (
     <section className="preview-section">
       <div className="preview-inner-wrapper">
@@ -24,18 +26,33 @@ export default function Card() {
             <div
               className={i === 0 ? "dark-colour-card" : "primary-colour-card"}
             >
-              <img src={preview.logo} alt="Logo" className="utility-logo" />
+              {/* Logo */}
+              <Image
+                src={preview.logo}
+                alt="Logo"
+                width={160}
+                height={60}
+                className="utility-logo"
+              />
+
+              {/* Title */}
               <h2>{preview.title}</h2>
+
+              {/* Preview Image */}
               <div className="preview-wrapper">
-                <img
+                <Image
                   src={preview.previewImg}
                   alt={`${preview.title} Preview`}
+                  width={600}
+                  height={350}
                   className="preview-image"
                 />
               </div>
-              <a href={preview.href} className="white-button w-inline-block">
-                <div>EXPLORE</div>
-              </a>
+
+              {/* Explore Button */}
+              <Link href={preview.href} className="white-button">
+                EXPLORE
+              </Link>
             </div>
           </div>
         ))}

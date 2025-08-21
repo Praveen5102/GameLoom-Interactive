@@ -34,6 +34,9 @@ export default function Navbar() {
 
           {/* Desktop Menu */}
           <nav className="nav-menu desktop">
+            <Link href="/games" className="white-nav-link" onClick={closeMenu}>
+              Games
+            </Link>
             <Link href="/events" className="white-nav-link">
               Events
             </Link>
@@ -74,6 +77,9 @@ export default function Navbar() {
       {/* Mobile Fullscreen Overlay (kept in DOM for smooth close animation) */}
       <div className={`mobile-menu-overlay ${isMenuOpen ? "open" : ""}`}>
         <div className="mobile-menu-content">
+          <Link href="/games" className="white-nav-link" onClick={closeMenu}>
+            Games
+          </Link>
           <Link href="/events" className="white-nav-link" onClick={closeMenu}>
             Events
           </Link>

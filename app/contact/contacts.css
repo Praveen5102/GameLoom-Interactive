@@ -1,0 +1,183 @@
+/* ================================
+   Contact Page Background Wrapper
+================================ */
+.contact-wrapper {
+  background-image: url("/images/Spaceship.jpeg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 100px;
+  padding-left: 250px;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+/* ================================
+   Container + Box
+================================ */
+.contact-container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+}
+
+.contact-box {
+  max-width: 420px;
+  width: 100%;
+  padding: 20px;
+}
+
+/* ================================
+   Card
+================================ */
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  min-width: 460px;
+  height: 560px;
+  padding: 48px 48px 64px;
+  border-radius: 12px;
+  background-color: #805de4;
+  color: #fff;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.contact-card h1 {
+  font-family: Inter, sans-serif;
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 145%;
+  letter-spacing: -5px;
+  margin: 0 0 10px 0;
+}
+
+/* ================================
+   Form
+================================ */
+.contact-form-block {
+  width: 100%;
+}
+
+.contact-form-row {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.contact-form-cell {
+  width: 100%;
+}
+
+.contact-input {
+  width: 100%;
+  padding: 20px 24px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 18px;
+  font-family: Inter, sans-serif;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.contact-input:focus {
+  outline: none;
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.3);
+}
+
+.contact-textarea {
+  width: 100%;
+  padding: 20px 24px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 18px;
+  font-family: Inter, sans-serif;
+  background: #fff;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.contact-textarea:focus {
+  outline: none;
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.3);
+}
+
+/* Submit Button */
+.contact-submit {
+  background: #251d3e;
+  color: white;
+  padding: 18px;
+  border-radius: 6px;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  font-weight: 600;
+  display: block;
+}
+
+.contact-submit:hover {
+  background: #5636ae;
+}
+
+/* Success & Error */
+.contact-success,
+.contact-error {
+  display: none;
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.contact-success {
+  background: rgba(0, 255, 0, 0.1);
+  color: #22c55e;
+}
+
+.contact-error {
+  background: rgba(255, 0, 0, 0.1);
+  color: #ef4444;
+}
+
+/* ================================
+   Mobile screens
+================================ */
+@media (max-width: 768px) {
+  .contact-wrapper {
+    flex-direction: column;
+    align-items: center;
+    padding-left: 0;
+    padding-top: 60px;
+  }
+
+  .contact-container {
+    justify-content: center;
+    padding: 50px 16px;
+  }
+
+  .contact-card {
+    max-width: 100%;
+    padding: 32px 20px;
+    min-width: auto;
+  }
+
+  .contact-card h1 {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .contact-submit {
+    width: 100%;
+    text-align: center;
+  }
+}

@@ -1,0 +1,146 @@
+/* ================================
+    Licenses Page Wrapper
+================================ */
+.license-page {
+  background-color: #251d3e;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  padding: 100px 24px; /* Increased padding */
+}
+
+.license-content {
+  margin-left: 15%;
+  max-width: 1100px;
+  padding: 32px 0; /* Added vertical padding for better spacing */
+}
+
+/* ================================
+    Section Title
+================================ */
+.license-page h1 {
+  font-size: clamp(2.5rem, 7vw, 5rem); /* Slightly larger */
+  font-weight: 950; /* Increased weight */
+  margin-bottom: 36px; /* More gap */
+  letter-spacing: -1px; /* Slightly less negative for clarity */
+}
+
+.license-page > p {
+  font-size: clamp(1.1rem, 2.2vw, 1.3rem);
+  font-weight: 500; /* Increased weight */
+  line-height: 1.7;
+  margin-bottom: 70px; /* More gap */
+  color: #d1cde3;
+  letter-spacing: 0.04em; /* Added letter spacing */
+}
+
+/* ================================
+    Section Layout
+================================ */
+.license-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px; /* Increased gap */
+  margin-bottom: 100px; /* More gap between sections */
+}
+
+.license-section-text {
+  flex: 1;
+  padding-right: 24px; /* Added space between text and media */
+}
+
+.license-section h2 {
+  font-size: clamp(1.5rem, 3.5vw, 2.3rem); /* Larger */
+  font-weight: 900; /* Increased weight */
+  margin-bottom: 18px; /* More gap */
+  letter-spacing: 0.03em; /* Added letter spacing */
+}
+
+.license-section p {
+  font-size: clamp(1rem, 1.7vw, 1.2rem); /* Slightly larger */
+  margin-bottom: 22px; /* More gap */
+  color: #c7c2de;
+  letter-spacing: 0.02em; /* Added letter spacing */
+}
+
+/* ================================
+    Media (Icons, Images, etc.)
+================================ */
+.license-section-media {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; /* Increased gap */
+  justify-content: flex-start;
+}
+
+/* Icons */
+.license-icons img {
+  margin-top: 60px;
+  height: 70px; /* Increased size */
+  width: auto;
+  filter: brightness(1.1);
+  margin-right: 18px; /* Added gap between icons */
+}
+
+/* Images & Illustrations */
+.license-images img,
+.license-illustrations img {
+  width: 150px; /* Larger */
+  height: 130px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.28);
+  transition: transform 0.3s ease;
+  margin-bottom: 12px; /* Added gap below images */
+}
+
+.license-images img:hover,
+.license-illustrations img:hover {
+  transform: translateY(-6px) scale(1.04); /* Slightly more effect */
+}
+
+/* Typography */
+.license-typography {
+  align-items: center;
+}
+
+.license-typography .font-preview {
+  font-size: 2.3rem;
+  font-weight: 700; /* Increased weight */
+  letter-spacing: 0.05em; /* Added letter spacing */
+}
+
+/* ================================
+    Responsive
+================================ */
+@media (max-width: 768px) {
+  .license-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+    margin-bottom: 60px;
+  }
+
+  .license-content {
+    margin-left: 5%;
+    padding: 16px 0;
+  }
+
+  .license-section-media {
+    justify-content: flex-start;
+    gap: 20px;
+  }
+
+  .license-images img,
+  .license-illustrations img {
+    width: 100%;
+    max-width: 320px; /* Larger max width */
+    height: auto;
+  }
+
+  .license-icons img {
+    height: 70px; /* Larger on mobile too */
+    margin-right: 12px;
+  }
+}

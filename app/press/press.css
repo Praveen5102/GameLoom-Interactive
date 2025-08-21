@@ -1,0 +1,75 @@
+.press-page {
+  background-image: url("/images/background.png");
+  background-size: 700px;
+  background-repeat: no-repeat;
+  background-position: right;
+  padding: 40px 5vw;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+}
+.press-page h1 {
+  margin-top: 10%;
+  margin-left: 15%;
+  font-size: clamp(2rem, 6vw, 4.5rem);
+  margin-bottom: 30px; /* tighter */
+  letter-spacing: -2px;
+  font-weight: 900;
+  text-align: left;
+}
+.vertical-card-content {
+  display: flex;
+  flex-direction: row; /* evenly spread left & right */
+  align-items: center;
+  gap: 20px;
+
+  /* Alignment fix */
+  max-width: 1200px;
+  margin-left: 9%;
+  margin-bottom: 40px; /* centered, no hardcoded 14% */
+  padding: 0 5vw; /* responsive side padding */
+}
+
+.vertical-card-content h2 {
+  font-family: "Inter", sans-serif;
+  font-size: 36px;
+  font-weight: 800;
+  margin: 0 0 8px;
+  letter-spacing: -3px;
+  line-height: 145%;
+  color: #fff;
+}
+
+.vertical-card-content p {
+  font-size: 18px;
+  font-weight: 400;
+  color: #ccc;
+  line-height: 145%;
+  margin: 0 0 20px;
+}
+
+.vertical-card-content .vertical-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 18px;
+  font-weight: 400;
+  color: #fff;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.vertical-card-content .vertical-link:hover {
+  color: #8772bf;
+}
+
+.vertical-card-content .button-arrow {
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.vertical-card-content .vertical-link:hover .button-arrow {
+  transform: translateX(5px);
+}
