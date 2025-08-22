@@ -48,7 +48,7 @@ export default function GamesPage() {
         <div className="game-types-container">
           <div className="game-types-header">
             <h1>Discover our games</h1>
-            <Link href="/games" className="game-types-link">
+            <Link href="/media" className="game-types-link">
               SEE ALL GAMES
             </Link>
           </div>
@@ -61,7 +61,7 @@ export default function GamesPage() {
                 <div className="game-type-content">
                   <h2>Mage Quest</h2>
                   <p>Immersive story-driven experiences.</p>
-                  <Link href="/games/rpg" className="game-type-button">
+                  <Link href="/games/mage-quest" className="game-type-button">
                     SEE MORE
                     <Image
                       src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
@@ -130,10 +130,13 @@ export default function GamesPage() {
               Suspendisse varius enim in eros elementum tristique.
             </p>
             <div className="promo-buttons">
-              <Link href="/" className="promo-btn primary">
+              <Link
+                href="https://store.steampowered.com/"
+                className="promo-btn primary"
+              >
                 PLAY NOW
               </Link>
-              <Link href="/" className="promo-btn secondary">
+              <Link href="/media" className="promo-btn secondary">
                 SEE MORE
                 <Image
                   src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
@@ -152,9 +155,56 @@ export default function GamesPage() {
       <div className="blogs-section">
         <div className="game-types-header">
           <h1>What&apos;s happening</h1>
-          <Link href="/games" className="game-types-link">
+          <Link href="/blog" className="game-types-link">
             SEE MORE
           </Link>
+        </div>
+        <div className="game-types-cards">
+          {/* RPG Card */}
+          <div className="game-type-card-wrapper1">
+            <div className="game-type-card game-blog2">
+              <div className="game-type-overlay"></div>
+              <div className="game-type-content">
+                <h2>How to improve Web Design Process</h2>
+                <p>
+                  Repellat doloribus est. Culpa et autem placeat. Vero
+                  architecto sit.
+                </p>
+                <Link href="/games/rpg" className="game-type-button">
+                  READ MORE
+                  <Image
+                    src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                    alt="Explore RPG"
+                    width={20}
+                    height={20}
+                    className="game-type-button-arrow"
+                  />
+                </Link>
+              </div>
+            </div>
+          </div>
+          <div className="game-type-card-wrapper1">
+            <div className="game-type-card game-blog1">
+              <div className="game-type-overlay"></div>
+              <div className="game-type-content">
+                <h2>7 Ways To Improve Website Usability And Accessibility</h2>
+                <p>
+                  Sit nihil officia sunt et placeat tempore quae rem. Distinctio
+                  velit at ut at odit nihil aut tempore
+                </p>
+                <Link href="/games/rpg" className="game-type-button">
+                  READ MORE
+                  <Image
+                    src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                    alt="Explore RPG"
+                    width={20}
+                    height={20}
+                    className="game-type-button-arrow"
+                  />
+                </Link>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 

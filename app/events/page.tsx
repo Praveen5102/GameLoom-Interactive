@@ -17,7 +17,7 @@ export default function EventsPage() {
       <div className="image-container">
         <div className="text-container">
           <h1>Coming up</h1>
-          <Link href="/" className="event">
+          <Link href="/press" className="event">
             WATCH PAST EVENTS
           </Link>
         </div>
@@ -31,7 +31,7 @@ export default function EventsPage() {
               <div className="card-content">
                 <h2>E3</h2>
                 <p>5.19.2021</p>
-                <Link href="/" className="button-link">
+                <Link href="/events/e3" className="button-link">
                   <span>LEARN MORE</span>
                   <Image
                     src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
@@ -52,7 +52,10 @@ export default function EventsPage() {
               <div className="card-content">
                 <h2>Global Open Tournament</h2>
                 <p>3.18.2021</p>
-                <Link href="/" className="button-link">
+                <Link
+                  href="/events/global-open-tournament"
+                  className="button-link"
+                >
                   <span>LEARN MORE</span>
                   <Image
                     src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
@@ -73,7 +76,10 @@ export default function EventsPage() {
               <div className="card-content">
                 <h2>Mage Quest Tournament</h2>
                 <p>2.22.2021</p>
-                <Link href="/" className="button-link">
+                <Link
+                  href="/events/mage-quest-tournament"
+                  className="button-link"
+                >
                   <span>LEARN MORE</span>
                   <Image
                     src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"

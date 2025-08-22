@@ -1,0 +1,78 @@
+.blog-page {
+  margin-top: 100px;
+  color: white;
+  overflow-x: hidden;
+  font-family: "Inter", sans-serif; /* ✅ clean, modern font */
+}
+
+.blog-page .blog-header {
+  display: flex;
+  margin: 150px auto; /* ✅ centered margin */
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-position: 50% 50%;
+  margin-bottom: 200px; /* ✅ slightly reduced for balance */
+  text-align: center; /* ✅ aligns heading nicely */
+}
+
+.blog-header h1 {
+  margin-left: 0; /* ✅ removed offset, centered looks cleaner */
+  font-size: 72px;
+  font-weight: 900;
+  letter-spacing: -3px; /* ✅ slight improvement */
+  line-height: 1.2; /* ✅ better readability */
+  margin: 10%;
+  margin-bottom: 0; /* ✅ makes header more striking */
+}
+.blog-header p {
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.blog-content h1 {
+  margin: 0 25%; /* ✅ simplified margin shorthand */
+  font-size: 48px;
+  letter-spacing: -2px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin-bottom: 24px; /* ✅ better spacing below */
+  text-align: center; /* ✅ looks more polished */
+}
+
+.blog-content p {
+  margin: 0 25% 24px; /* ✅ balanced bottom spacing */
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.7; /* ✅ more readable line spacing */
+  color: #ddd; /* ✅ softer contrast for body text */
+}
+
+.blog-content .vertical-image {
+  margin-top: 50px;
+  margin-left: 25%;
+  border-radius: 12px; /* ✅ rounded corners make it modern */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4); /* ✅ subtle depth */
+}
+
+.author-content {
+  display: flex;
+  flex-direction: row;
+  gap: 40px; /* ✅ slightly tighter gap */
+  margin: 50px 25%; /* ✅ aligned with blog text */
+  align-items: center; /* ✅ vertically aligned */
+}
+
+.author-name {
+  display: flex;
+  flex-direction: column;
+  gap: 6px; /* ✅ clean spacing between name & extra info */
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.author-name span {
+  font-size: 16px;
+  font-weight: 400;
+  color: #aaa; /* ✅ subtle secondary text */
+}

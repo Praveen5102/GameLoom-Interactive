@@ -8,7 +8,10 @@ export default function Blog() {
       <div className="blog-content">
         <h1>How we designed an open world for our game</h1>
         <p>GAME,PLACES</p>
-        <Link href="/blog/1" className="blog-link">
+        <Link
+          href="/blog/10-web-design-blogs-you-cant-miss"
+          className="blog-link"
+        >
           <span>LEARN MORE</span>
           <Image
             src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"

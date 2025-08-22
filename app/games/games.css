@@ -56,6 +56,7 @@
   transition: all 0.3s ease;
   display: inline-block;
   border: none;
+  cursor: none;
 }
 
 .play-button:hover {
@@ -135,6 +136,7 @@
   overflow: hidden;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   margin-bottom: 100px;
+  cursor: none;
 }
 
 .game-type-card:hover {
@@ -185,6 +187,7 @@
   text-decoration: none;
   text-transform: uppercase;
   transition: color 0.3s ease;
+  cursor: none;
 }
 
 .game-type-button:hover {
@@ -293,7 +296,7 @@
   background-position: right;
   background-size: 700px;
   background-repeat: no-repeat;
-  height: 100vh;
+  height: 130vh;
   width: 100%;
   margin-top: -60px;
 }
@@ -358,4 +361,15 @@
 
 .contact-submit:hover {
   background: #5636ae;
+}
+.game-type-card-wrapper1 {
+  flex: 1 1 calc(33.333% - 32px);
+  min-width: 280px;
+  max-width: 480px;
+}
+.game-blog1 {
+  background-image: url("/images/blog3.jpeg");
+}
+.game-blog2 {
+  background-image: url("/images/blog4.jpeg");
 }
