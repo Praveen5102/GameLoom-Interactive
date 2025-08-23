@@ -44,7 +44,7 @@
 }
 
 /* Play button */
-.play-button {
+.play-button1 {
   width: clamp(60px, 7vw, 90px); /* responsive scaling */
   height: clamp(60px, 7vw, 90px);
   margin-bottom: clamp(16px, 3vw, 24px);

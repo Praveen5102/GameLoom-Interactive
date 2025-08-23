@@ -1,36 +1,33 @@
-import "./e3.css";
+import "../styles/event-post.css";
 import Link from "next/link";
-export default function e3Page() {
+
+export default function E3Page() {
   return (
-    <div className="e3-page">
+    <div className="event-wrapper">
       <div
-        className="header-container"
+        className="event-hero"
         style={{ backgroundImage: 'url("/images/eventsbackground.jpeg")' }}
       >
-        <div className="text-container">
-          <p> MAY 19, 2021</p>
-          <h1>E3</h1>
-          <div className="buttons">
-            <Link href="/aut/sign-up" className="button1">
+        <div className="event-info">
+          <p>May 19, 2021</p>
+          <h1>E3 Expo</h1>
+          <div className="event-buttons">
+            <Link href="/aut/sign-up" className="event-btn-primary">
               SIGN UP
             </Link>
-            <Link href="/" className="button2">
-              ADD TO CALENDER
+            <Link href="/" className="event-btn-secondary">
+              ADD TO CALENDAR
             </Link>
           </div>
         </div>
       </div>
-      <div className="event-content">
-        <h1>About the event</h1>
+      <div className="event-details">
+        <h1>About the Event</h1>
         <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, but I do not
-          fall into the time of the emod labor and obesity. In order for your
-          pardon, any exercise any nostrud of labor, except that the aliquip
-          from the advantage of the problem. Homework autem irretur pain in
-          criticizing the the pleasure of the pain of football he wishes to be a
-          hair, he may flee, there is no birth. Excepteur are blacks he desires
-          not to be, they are in the fault of those who are the duties of the
-          soul, that is, they cease to soften the snacks.
+          The E3 Expo is the world’s premier gaming event, bringing together
+          developers, publishers, and gamers to showcase the future of
+          interactive entertainment. From blockbuster announcements to indie
+          breakthroughs, E3 is where gaming’s biggest moments happen.
         </p>
       </div>
     </div>

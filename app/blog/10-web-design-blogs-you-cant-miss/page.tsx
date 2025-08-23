@@ -1,4 +1,4 @@
-import "./web-design.css";
+import "../styles/blog-post.css";
 import Image from "next/image";
 export default function post1() {
   return (
@@ -36,7 +36,7 @@ export default function post1() {
         </p>
         <div className="author-content">
           <Image
-            src="/images/member3.jpeg"
+            src="/images/member4.jpeg"
             alt="Vertical Card Image"
             width={180}
             height={180}

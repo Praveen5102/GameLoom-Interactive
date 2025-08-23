@@ -1,36 +1,33 @@
-import "./global.css";
+import "../styles/event-post.css";
 import Link from "next/link";
-export default function global() {
+
+export default function GlobalTournamentPage() {
   return (
-    <div className="Global-page">
+    <div className="event-wrapper">
       <div
-        className="header-container1"
+        className="event-hero"
         style={{ backgroundImage: 'url("/images/eventbackground2.jpeg")' }}
       >
-        <div className="text-container1">
-          <p> MAY 18, 2021</p>
+        <div className="event-info">
+          <p>May 18, 2021</p>
           <h1>Global Open Tournament</h1>
-          <div className="buttons">
-            <Link href="/aut/sign-up" className="button1">
+          <div className="event-buttons">
+            <Link href="/aut/sign-up" className="event-btn-primary">
               SIGN UP
             </Link>
-            <Link href="/" className="button2">
-              ADD TO CALENDER
+            <Link href="/" className="event-btn-secondary">
+              ADD TO CALENDAR
             </Link>
           </div>
         </div>
       </div>
-      <div className="event-content">
-        <h1>About the event</h1>
+      <div className="event-details">
+        <h1>About the Event</h1>
         <p>
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, but I do not
-          fall into the time of the emod labor and obesity. In order for your
-          pardon, any exercise any nostrud of labor, except that the aliquip
-          from the advantage of the problem. Homework autem irretur pain in
-          criticizing the the pleasure of the pain of football he wishes to be a
-          hair, he may flee, there is no birth. Excepteur are blacks he desires
-          not to be, they are in the fault of those who are the duties of the
-          soul, that is, they cease to soften the snacks.
+          The Global Open Tournament gathers competitive players from around the
+          world in a battle for glory and recognition. Featuring multiple game
+          categories and international participation, it is the ultimate stage
+          for esports excellence.
         </p>
       </div>
     </div>

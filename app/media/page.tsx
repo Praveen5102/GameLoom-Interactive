@@ -16,7 +16,7 @@ export default function TrailerSection() {
           <Image
             src="/images/play-button.png"
             alt="Play"
-            className="play-button"
+            className="play-button1"
             width={90}
             height={90}
           />
@@ -36,7 +36,7 @@ export default function TrailerSection() {
           <Image
             src="/images/play-button.png"
             alt="Play"
-            className="play-button"
+            className="play-button1"
             width={90}
             height={90}
           />
@@ -53,7 +53,7 @@ export default function TrailerSection() {
           <Image
             src="/images/play-button.png"
             alt="Play"
-            className="play-button"
+            className="play-button1"
             width={90}
             height={90}
           />
@@ -73,7 +73,7 @@ export default function TrailerSection() {
           <Image
             src="/images/play-button.png"
             alt="Play"
-            className="play-button"
+            className="play-button1"
             width={90}
             height={90}
           />
@@ -90,7 +90,7 @@ export default function TrailerSection() {
           <Image
             src="/images/play-button.png"
             alt="Play"
-            className="play-button"
+            className="play-button1"
             width={90}
             height={90}
           />
