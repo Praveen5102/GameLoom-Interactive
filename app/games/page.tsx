@@ -1,6 +1,5 @@
 "use client";
 
-import MuxPlayer from "@mux/mux-player-react";
 import "./games.css";
 import Link from "next/link";
 import Image from "next/image";
@@ -10,29 +9,17 @@ export default function GamesPage() {
     <div className="games-page">
       {/* ===== Hero Section with Background Video ===== */}
       <div className="games-header">
-        <MuxPlayer
+        <video
           className="bg-video"
-          playbackId="Nvskf5gTwUxBKLqubH9xoWoAyJ9LsK01aVp2RO6eDS3g"
-          autoPlay="muted"
+          autoPlay
           muted
           loop
           playsInline
-          streamType="on-demand"
-          style={{
-            position: "absolute",
-            top: 0,
-            left: 0,
-            width: "100%",
-            height: "100%",
-            zIndex: -1,
-            objectFit: "cover",
-          }}
-          metadata={{
-            video_id: "video-id-54321",
-            video_title: "Test video title",
-            viewer_user_id: "user-id-007",
-          }}
-        />
+          preload="auto"
+        >
+          <source src="/_next-video/HeroSection.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
 
         <div className="games-header-content">
           <p>LATEST RELEASE</p>
@@ -64,7 +51,7 @@ export default function GamesPage() {
                   <Link href="/games/mage-quest" className="game-type-button">
                     SEE MORE
                     <Image
-                      src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                      src="/images/right-arrow.svg"
                       alt="Explore RPG"
                       width={20}
                       height={20}
@@ -85,7 +72,7 @@ export default function GamesPage() {
                   <Link href="/games/starfleet" className="game-type-button">
                     SEE MORE
                     <Image
-                      src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                      src="/images/right-arrow.svg"
                       alt="Explore Shooter"
                       width={20}
                       height={20}
@@ -109,7 +96,7 @@ export default function GamesPage() {
                   >
                     SEE MORE
                     <Image
-                      src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                      src="/images/right-arrow.svg"
                       alt="Explore Adventure"
                       width={20}
                       height={20}
@@ -142,7 +129,7 @@ export default function GamesPage() {
               <Link href="/media" className="promo-btn secondary">
                 SEE MORE
                 <Image
-                  src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                  src="/images/right-arrow.svg"
                   alt="Arrow"
                   width={20}
                   height={20}
@@ -163,7 +150,7 @@ export default function GamesPage() {
           </Link>
         </div>
         <div className="game-types-cards">
-          {/* RPG Card */}
+          {/* Blog Card 1 */}
           <div className="game-type-card-wrapper1">
             <div className="game-type-card game-blog2">
               <div className="game-type-overlay"></div>
@@ -176,7 +163,7 @@ export default function GamesPage() {
                 <Link href="/games/rpg" className="game-type-button">
                   READ MORE
                   <Image
-                    src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                    src="/images/right-arrow.svg"
                     alt="Explore RPG"
                     width={20}
                     height={20}
@@ -186,19 +173,21 @@ export default function GamesPage() {
               </div>
             </div>
           </div>
+
+          {/* Blog Card 2 */}
           <div className="game-type-card-wrapper1">
             <div className="game-type-card game-blog1">
               <div className="game-type-overlay"></div>
               <div className="game-type-content">
-                <h2>7 Ways To Improve Website Usability And Accessibility</h2>
+                <h2>7 Ways To Improve Website Usability</h2>
                 <p>
                   Sit nihil officia sunt et placeat tempore quae rem. Distinctio
-                  velit at ut at odit nihil aut tempore
+                  velit at ut at odit nihil aut tempore.
                 </p>
                 <Link href="/games/rpg" className="game-type-button">
                   READ MORE
                   <Image
-                    src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                    src="/images/right-arrow.svg"
                     alt="Explore RPG"
                     width={20}
                     height={20}

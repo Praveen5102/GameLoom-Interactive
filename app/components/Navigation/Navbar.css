@@ -96,6 +96,8 @@
   flex-direction: column;
   min-width: 150px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  z-index: 2000;
+  cursor: none;
 }
 
 .dropdown-link {
@@ -187,6 +189,10 @@
 /* ================================
    Mobile Overlay
 =================================== */
+.mobile-menu-overlay {
+  display: none;
+}
+
 @media (max-width: 900px) {
   .nav-menu.desktop,
   .navbar-button-container.desktop {
@@ -219,24 +225,50 @@
     pointer-events: auto;
   }
 
+  .close-button {
+    font-size: 32px;
+    color: white;
+    align-self: flex-end;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    margin-bottom: 20px;
+  }
+
   .mobile-menu-content {
     display: flex;
     flex-direction: column;
     gap: 20px;
   }
 
-  /* ✅ Buttons same style as desktop (side by side, auto width) */
+  /* ✅ Mobile buttons like desktop */
   .navbar-button-container.mobile {
     display: flex;
-    flex-direction: row; /* side by side */
+    flex-direction: row;
     justify-content: flex-start;
-    align-items: center;
     gap: 16px;
     margin-top: 20px;
   }
 
   .navbar-button-container.mobile a {
-    flex: 0; /* don’t stretch full width */
-    width: auto; /* auto width, same as desktop */
+    flex: 0;
+    width: auto;
   }
+
+  /* Dropdown in mobile */
+  .dropdown-menu.mobile {
+    position: static;
+    background: transparent;
+    box-shadow: none;
+    padding-left: 10px;
+  }
+
+  .dropdown-link {
+    font-size: 15px;
+  }
+}
+
+/* Scroll lock */
+body.menu-open {
+  overflow: hidden;
 }

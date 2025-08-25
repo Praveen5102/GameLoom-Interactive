@@ -10,6 +10,8 @@ import GL_Logo from "@/public/images/GL_LOGO.png";
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isGamesDropdownOpen, setIsGamesDropdownOpen] = useState(false);
+  const [isMobileGamesDropdownOpen, setIsMobileGamesDropdownOpen] =
+    useState(false);
   const pathname = usePathname();
 
   useEffect(() => {
@@ -17,7 +19,6 @@ export default function Navbar() {
   }, [isMenuOpen]);
 
   const closeMenu = () => setIsMenuOpen(false);
-  const toggleGamesDropdown = () => setIsGamesDropdownOpen((prev) => !prev);
 
   return (
     <div className="navbar-dark">
@@ -49,7 +50,7 @@ export default function Navbar() {
               </Link>
               <button
                 className="down-arrow-btn"
-                onClick={toggleGamesDropdown}
+                onClick={() => setIsGamesDropdownOpen((prev) => !prev)}
                 aria-label="Toggle games dropdown"
               >
                 <Image
@@ -155,16 +156,69 @@ export default function Navbar() {
 
       {/* Mobile Fullscreen Overlay */}
       <div className={`mobile-menu-overlay ${isMenuOpen ? "open" : ""}`}>
+        <button className="close-button" onClick={closeMenu}>
+          ✕
+        </button>
         <div className="mobile-menu-content">
-          <Link
-            href="/games"
-            className={`white-nav-link ${
-              pathname.startsWith("/games") ? "active" : ""
-            }`}
-            onClick={closeMenu}
-          >
-            Games
-          </Link>
+          <div className="games-menu">
+            <Link
+              href="/games"
+              className={`white-nav-link ${
+                pathname.startsWith("/games") ? "active" : ""
+              }`}
+              onClick={closeMenu}
+            >
+              Games
+            </Link>
+            <button
+              className="down-arrow-btn"
+              onClick={() => setIsMobileGamesDropdownOpen((prev) => !prev)}
+              aria-label="Toggle mobile games dropdown"
+            >
+              <Image
+                src="/images/down-arrow.png"
+                alt="down-arrow"
+                width={18}
+                height={18}
+                className={`game-type-button-arrow ${
+                  isMobileGamesDropdownOpen ? "rotated" : ""
+                }`}
+              />
+            </button>
+
+            {isMobileGamesDropdownOpen && (
+              <div className="dropdown-menu mobile">
+                <Link
+                  href="/games/action"
+                  className={`dropdown-link ${
+                    pathname === "/games/action" ? "active" : ""
+                  }`}
+                  onClick={closeMenu}
+                >
+                  Action
+                </Link>
+                <Link
+                  href="/games/adventure"
+                  className={`dropdown-link ${
+                    pathname === "/games/adventure" ? "active" : ""
+                  }`}
+                  onClick={closeMenu}
+                >
+                  Adventure
+                </Link>
+                <Link
+                  href="/games/rpg"
+                  className={`dropdown-link ${
+                    pathname === "/games/rpg" ? "active" : ""
+                  }`}
+                  onClick={closeMenu}
+                >
+                  RPG
+                </Link>
+              </div>
+            )}
+          </div>
+
           <Link
             href="/events"
             className={`white-nav-link ${
