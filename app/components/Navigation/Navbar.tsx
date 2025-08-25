@@ -2,19 +2,22 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 
 import "./Navbar.css";
 import GL_Logo from "@/public/images/GL_LOGO.png";
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isGamesDropdownOpen, setIsGamesDropdownOpen] = useState(false);
+  const pathname = usePathname();
 
-  // lock body scroll when menu is open
   useEffect(() => {
     document.body.classList.toggle("menu-open", isMenuOpen);
   }, [isMenuOpen]);
 
   const closeMenu = () => setIsMenuOpen(false);
+  const toggleGamesDropdown = () => setIsGamesDropdownOpen((prev) => !prev);
 
   return (
     <div className="navbar-dark">
@@ -34,19 +37,95 @@ export default function Navbar() {
 
           {/* Desktop Menu */}
           <nav className="nav-menu desktop">
-            <Link href="/games" className="white-nav-link" onClick={closeMenu}>
-              Games
-            </Link>
-            <Link href="/events" className="white-nav-link">
+            <div className="games-menu">
+              <Link
+                href="/games"
+                className={`white-nav-link ${
+                  pathname.startsWith("/games") ? "active" : ""
+                }`}
+                onClick={closeMenu}
+              >
+                Games
+              </Link>
+              <button
+                className="down-arrow-btn"
+                onClick={toggleGamesDropdown}
+                aria-label="Toggle games dropdown"
+              >
+                <Image
+                  src="/images/down-arrow.png"
+                  alt="down-arrow"
+                  width={18}
+                  height={18}
+                  className={`game-type-button-arrow ${
+                    isGamesDropdownOpen ? "rotated" : ""
+                  }`}
+                />
+              </button>
+
+              {isGamesDropdownOpen && (
+                <div className="dropdown-menu">
+                  <Link
+                    href="/games/action"
+                    className={`dropdown-link ${
+                      pathname === "/games/action" ? "active" : ""
+                    }`}
+                    onClick={closeMenu}
+                  >
+                    Action
+                  </Link>
+                  <Link
+                    href="/games/adventure"
+                    className={`dropdown-link ${
+                      pathname === "/games/adventure" ? "active" : ""
+                    }`}
+                    onClick={closeMenu}
+                  >
+                    Adventure
+                  </Link>
+                  <Link
+                    href="/games/rpg"
+                    className={`dropdown-link ${
+                      pathname === "/games/rpg" ? "active" : ""
+                    }`}
+                    onClick={closeMenu}
+                  >
+                    RPG
+                  </Link>
+                </div>
+              )}
+            </div>
+
+            <Link
+              href="/events"
+              className={`white-nav-link ${
+                pathname === "/events" ? "active" : ""
+              }`}
+            >
               Events
             </Link>
-            <Link href="/media" className="white-nav-link">
+            <Link
+              href="/media"
+              className={`white-nav-link ${
+                pathname === "/media" ? "active" : ""
+              }`}
+            >
               Media
             </Link>
-            <Link href="/blog" className="white-nav-link">
+            <Link
+              href="/blog"
+              className={`white-nav-link ${
+                pathname === "/blog" ? "active" : ""
+              }`}
+            >
               Blog
             </Link>
-            <Link href="/team" className="white-nav-link">
+            <Link
+              href="/team"
+              className={`white-nav-link ${
+                pathname === "/team" ? "active" : ""
+              }`}
+            >
               Team
             </Link>
           </nav>
@@ -74,22 +153,48 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* Mobile Fullscreen Overlay (kept in DOM for smooth close animation) */}
+      {/* Mobile Fullscreen Overlay */}
       <div className={`mobile-menu-overlay ${isMenuOpen ? "open" : ""}`}>
         <div className="mobile-menu-content">
-          <Link href="/games" className="white-nav-link" onClick={closeMenu}>
+          <Link
+            href="/games"
+            className={`white-nav-link ${
+              pathname.startsWith("/games") ? "active" : ""
+            }`}
+            onClick={closeMenu}
+          >
             Games
           </Link>
-          <Link href="/events" className="white-nav-link" onClick={closeMenu}>
+          <Link
+            href="/events"
+            className={`white-nav-link ${
+              pathname === "/events" ? "active" : ""
+            }`}
+            onClick={closeMenu}
+          >
             Events
           </Link>
-          <Link href="/media" className="white-nav-link" onClick={closeMenu}>
+          <Link
+            href="/media"
+            className={`white-nav-link ${
+              pathname === "/media" ? "active" : ""
+            }`}
+            onClick={closeMenu}
+          >
             Media
           </Link>
-          <Link href="/blog" className="white-nav-link" onClick={closeMenu}>
+          <Link
+            href="/blog"
+            className={`white-nav-link ${pathname === "/blog" ? "active" : ""}`}
+            onClick={closeMenu}
+          >
             Blog
           </Link>
-          <Link href="/team" className="white-nav-link" onClick={closeMenu}>
+          <Link
+            href="/team"
+            className={`white-nav-link ${pathname === "/team" ? "active" : ""}`}
+            onClick={closeMenu}
+          >
             Team
           </Link>
 

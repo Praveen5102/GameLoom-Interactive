@@ -9,7 +9,6 @@
   color: white;
   font-family: Inter, sans-serif;
   z-index: 1000;
-  overflow-x: hidden;
 }
 
 .horizontal-centred-space-between-container {
@@ -35,7 +34,9 @@
   cursor: none;
 }
 
-/* Desktop Nav Menu */
+/* ================================
+   Desktop Nav Menu
+=================================== */
 .nav-menu.desktop {
   display: flex;
   gap: 20px;
@@ -46,18 +47,79 @@
   color: #9e97af;
   text-decoration: none;
   font-weight: 500;
-  font-size: 1.1rem;
-  margin-left: 20px;
+  font-size: 18px;
   transition: color 0.3s ease;
   cursor: none;
 }
 
-.white-nav-link.active {
-  color: rgb(148, 75, 75);
-  font-weight: 900;
+.white-nav-link:hover {
+  color: white;
 }
 
-/* Buttons */
+.white-nav-link.active {
+  color: white !important;
+  font-weight: 600;
+}
+
+/* Games Dropdown */
+.games-menu {
+  display: flex;
+  align-items: center;
+  position: relative;
+  gap: 6px;
+}
+
+.down-arrow-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  cursor: none;
+}
+
+.game-type-button-arrow {
+  transition: transform 0.2s ease;
+}
+.game-type-button-arrow.rotated {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: #312352;
+  border-radius: 6px;
+  padding: 10px 0;
+  display: flex;
+  flex-direction: column;
+  min-width: 150px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.dropdown-link {
+  padding: 10px 16px;
+  color: #9e97af;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background 0.2s, color 0.2s;
+  cursor: none;
+}
+
+.dropdown-link:hover {
+  background: #3a2d5a;
+  color: white;
+}
+
+.dropdown-link.active {
+  color: white;
+  font-weight: 600;
+}
+
+/* ================================
+   Buttons
+=================================== */
 .light-button,
 .primary-button {
   padding: 12px 26px;
@@ -65,9 +127,9 @@
   font-weight: 500;
   font-size: 1.05rem;
   text-decoration: none;
-  display: inline-block;
   transition: all 0.3s ease;
 }
+
 .light-button {
   border: 2px solid white;
   color: #8b5cf6;
@@ -76,8 +138,8 @@
 .light-button:hover {
   background: transparent;
   color: white;
-  border-color: white;
 }
+
 .primary-button {
   background: #8b5cf6;
   color: white;
@@ -98,14 +160,12 @@
    Hamburger
 =================================== */
 .menu-button {
-  display: none; /* hidden on desktop */
+  display: none;
   flex-direction: column;
   gap: 6px;
-  cursor: pointer;
-  z-index: 10001;
+  cursor: none;
   background: transparent;
   border: 0;
-  padding: 0;
 }
 .menu-line {
   width: 28px;
@@ -114,8 +174,6 @@
   background: white;
   transition: all 0.3s ease;
 }
-
-/* Animate Hamburger -> X */
 .menu-button.active .menu-line:nth-child(1) {
   transform: rotate(45deg) translate(6px, 6px);
 }
@@ -126,13 +184,8 @@
   transform: rotate(-45deg) translate(6px, -6px);
 }
 
-/* Ensure no duplicate overlay on desktop */
-.mobile-menu-overlay {
-  display: none;
-} /* <- key fix */
-
 /* ================================
-   Mobile Fullscreen Overlay
+   Mobile Overlay
 =================================== */
 @media (max-width: 900px) {
   .nav-menu.desktop,
@@ -145,23 +198,18 @@
   }
 
   .mobile-menu-overlay {
-    display: flex; /* shown on mobile only */
+    display: flex;
     position: fixed;
     inset: 0;
     background-color: #312352;
     z-index: 9999;
     flex-direction: column;
     padding: 30px 20px;
-
-    /* Animation defaults (clone-like) */
     opacity: 0;
-    visibility: hidden; /* prevents “glitch” */
+    visibility: hidden;
     transform: translateY(-20px);
     pointer-events: none;
-    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
-      opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.35s step-end;
-    will-change: transform, opacity;
-    backface-visibility: hidden;
+    transition: transform 0.35s, opacity 0.35s, visibility 0.35s;
   }
 
   .mobile-menu-overlay.open {
@@ -169,76 +217,26 @@
     visibility: visible;
     transform: translateY(0);
     pointer-events: auto;
-    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
-      opacity 0.35s cubic-bezier(0.4, 0, 0.2, 1), visibility 0s step-start;
-  }
-
-  .close-button {
-    font-size: 36px;
-    color: white;
-    align-self: flex-end;
-    cursor: pointer;
-    margin-bottom: 20px;
-    background: transparent;
-    border: 0;
-    line-height: 1;
   }
 
   .mobile-menu-content {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
     gap: 20px;
   }
 
-  /* Trigger item animation only when open */
-  .mobile-menu-overlay.open .mobile-menu-content {
-    animation: fadeInUp 0.45s ease forwards;
-  }
-
+  /* ✅ Buttons same style as desktop (side by side, auto width) */
   .navbar-button-container.mobile {
     display: flex;
-    flex-direction: column;
+    flex-direction: row; /* side by side */
+    justify-content: flex-start;
+    align-items: center;
     gap: 16px;
     margin-top: 20px;
   }
-}
 
-/* Game Dropdown toggle (unchanged) */
-.game-dropdown.desktop {
-  display: flex;
-}
-.game-dropdown.mobile {
-  display: none;
-}
-@media (max-width: 768px) {
-  .game-dropdown.desktop {
-    display: none;
+  .navbar-button-container.mobile a {
+    flex: 0; /* don’t stretch full width */
+    width: auto; /* auto width, same as desktop */
   }
-  .game-dropdown.mobile {
-    display: flex;
-  }
-}
-
-/* Keyframes */
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Scroll lock when menu open */
-body.menu-open {
-  overflow: hidden;
-}
-/* Ensure active nav link is always white */
-.white-nav-link.active,
-.white-nav-link[aria-current="page"] {
-  color: white !important;
-  font-weight: 600;
 }

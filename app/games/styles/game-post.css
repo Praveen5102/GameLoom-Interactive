@@ -1,0 +1,263 @@
+.game {
+  color: white;
+  overflow-x: hidden;
+}
+.game-hero {
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 150px 50px 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.game-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: #251d3e;
+  color: white;
+  padding: 24px;
+  border-radius: 6px;
+  height: auto;
+  width: 480px;
+  margin-top: 250px;
+  overflow: hidden;
+  margin-left: 8%;
+}
+.game-info p {
+  font-size: 24px;
+  font-weight: 400;
+  margin: 0;
+}
+.game-info h1 {
+  margin-top: 20px;
+  font-size: 72px;
+  font-weight: 900;
+  letter-spacing: -3px;
+}
+
+.game-buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.game-btn1,
+.game-btn2 {
+  max-height: 58px;
+  padding: 18px 24px;
+  font-size: 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  cursor: none;
+}
+.game-btn1 {
+  background-color: white;
+  color: black;
+}
+.game-btn1:hover {
+  background-color: rgb(149, 139, 139);
+}
+.game-btn2 {
+  gap: 10px;
+  background-color: #8772bf;
+  color: white;
+}
+.game-btn2:hover {
+  background-color: #4b3b78;
+}
+.game-available {
+  margin-top: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  margin-bottom: 400px;
+}
+.game-available h3 {
+  font-size: 24px;
+  font-weight: 500;
+}
+.available-list {
+  display: flex;
+  flex-direction: row;
+  gap: 60px;
+}
+.game-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  margin-left: 40px;
+  margin-right: 40px;
+  gap: 60px;
+  margin-bottom: 200px;
+}
+.content-box h2 {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+.content-box p {
+  font-size: 18px;
+  font-weight: 400;
+}
+.reviews-section {
+  /* ✅ matches dark background */
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+  font-family: "Inter", sans-serif;
+}
+
+.reviews-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+}
+
+/* Metacritic Highlight */
+.metacritic-highlight {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 60px;
+}
+
+.metacritic-highlight .score {
+  background-color: #6c3;
+  padding: 12px 14px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 30px;
+  color: white;
+}
+
+/* Reviews Grid */
+.reviews-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.review-card {
+  background: transparent;
+  border: 1px solid rgb(166, 157, 157);
+  border-radius: 10px;
+  padding: 24px;
+  width: 490px;
+  height: auto;
+  text-align: left;
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.review-header .score-box {
+  background-color: #6c3;
+  padding: 12px 12px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 30px;
+  color: white;
+}
+
+.review-header h3 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.review-card p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  color: #ddd;
+}
+
+.review-date {
+  font-size: 18px;
+  color: #aaa;
+}
+
+/* More Reviews Link */
+.more-reviews {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  cursor: none;
+}
+
+.more-reviews:hover {
+  color: #9f84ff;
+}
+
+.all-games {
+  background-image: url("/images/Both Sides-min.png");
+  background-color: #805de4;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  min-height: 70vh;
+  width: 100%;
+  color: white;
+  text-align: center;
+  padding: 60px 5vw;
+  box-sizing: border-box;
+}
+
+.all-games-content {
+  margin-top: 5%;
+}
+
+.all-games-content h1 {
+  font-size: clamp(2.2rem, 7vw, 4.5rem);
+  margin-bottom: 16px;
+  font-weight: 900;
+  letter-spacing: -0.07em;
+}
+
+.all-games-content p {
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  line-height: 1.5;
+  margin: 0 0 30px;
+  font-weight: 400;
+}
+
+.games-link {
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  color: #251d3e;
+  background-color: white;
+  padding: 14px 24px;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: none;
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s;
+}
+.games-link:hover {
+  background: #e5e0f7;
+  color: #4a3b7d;
+}

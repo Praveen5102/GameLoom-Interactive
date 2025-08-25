@@ -82,7 +82,7 @@ export default function GamesPage() {
                 <div className="game-type-content">
                   <h2>Starfleet</h2>
                   <p>Fast-paced competitive gameplay.</p>
-                  <Link href="/games/shooter" className="game-type-button">
+                  <Link href="/games/starfleet" className="game-type-button">
                     SEE MORE
                     <Image
                       src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
@@ -103,7 +103,10 @@ export default function GamesPage() {
                 <div className="game-type-content">
                   <h2>Dungeon Runner</h2>
                   <p>Discover new worlds and challenges.</p>
-                  <Link href="/games/adventure" className="game-type-button">
+                  <Link
+                    href="/games/dungeon-runner"
+                    className="game-type-button"
+                  >
                     SEE MORE
                     <Image
                       src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
