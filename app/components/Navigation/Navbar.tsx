@@ -19,6 +19,9 @@ export default function Navbar() {
   }, [isMenuOpen]);
 
   const closeMenu = () => setIsMenuOpen(false);
+  const closeDropdown = () => {
+    setIsGamesDropdownOpen(false);
+  };
 
   return (
     <div className="navbar-dark">
@@ -65,34 +68,51 @@ export default function Navbar() {
               </button>
 
               {isGamesDropdownOpen && (
-                <div className="dropdown-menu">
-                  <Link
-                    href="/games/action"
-                    className={`dropdown-link ${
-                      pathname === "/games/action" ? "active" : ""
-                    }`}
-                    onClick={closeMenu}
-                  >
-                    Action
-                  </Link>
-                  <Link
-                    href="/games/adventure"
-                    className={`dropdown-link ${
-                      pathname === "/games/adventure" ? "active" : ""
-                    }`}
-                    onClick={closeMenu}
-                  >
-                    Adventure
-                  </Link>
-                  <Link
-                    href="/games/rpg"
-                    className={`dropdown-link ${
-                      pathname === "/games/rpg" ? "active" : ""
-                    }`}
-                    onClick={closeMenu}
-                  >
-                    RPG
-                  </Link>
+                <div className="mega-dropdown">
+                  <div className="mega-header">
+                    <h1>Games</h1>
+                    <p>
+                      Lorem ipsum dolor sit amet, consec tetur adipisicing elit.
+                    </p>
+                  </div>
+
+                  <div className="mega-games">
+                    <Link
+                      href="/games/mage-quest"
+                      className="mega-game"
+                      onClick={closeDropdown}
+                    >
+                      <h2>Mage Quest</h2>
+                      <p>
+                        Lorem ipsum dolor sit amet, consec tetur adipiscing
+                        elit.
+                      </p>
+                    </Link>
+
+                    <Link
+                      href="/games/starfleet"
+                      className="mega-game"
+                      onClick={closeDropdown}
+                    >
+                      <h2>Starfleet</h2>
+                      <p>
+                        Lorem ipsum dolor sit amet, consec tetur adipiscing
+                        elit.
+                      </p>
+                    </Link>
+
+                    <Link
+                      href="/games/dungeon-runner"
+                      className="mega-game"
+                      onClick={closeDropdown}
+                    >
+                      <h2>Dungeon Runner</h2>
+                      <p>
+                        Lorem ipsum dolor sit amet, consec tetur adipiscing
+                        elit.
+                      </p>
+                    </Link>
+                  </div>
                 </div>
               )}
             </div>

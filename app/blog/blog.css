@@ -377,6 +377,7 @@
   .blog-title h1 {
     font-size: 18px;
     margin-bottom: 8px;
+    letter-spacing: 0;
   }
   .blog-title p {
     font-size: 11px;
@@ -395,11 +396,12 @@
   .card {
     height: 180px;
     margin-bottom: 16px;
+    letter-spacing: -1px;
   }
   .card h2,
   .vertical-card-content h2 {
     font-size: 16px;
-    letter-spacing: -1px;
+    letter-spacing: 0;
     margin-bottom: 4px;
   }
   .card p,

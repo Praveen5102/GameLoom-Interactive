@@ -17,7 +17,10 @@ export default function pressPage() {
           <div className="vertical-card-content-text">
             <h2>7 Ways To Imporve Website Usability And Accessibility</h2>
             <p>TECHNOLOGY, PLAY, TOURNAMENT</p>
-            <Link href="/" className="vertical-link">
+            <Link
+              href="/blog/7-ways-to-improve-website"
+              className="vertical-link"
+            >
               <span>READ MORE</span>
               <Image
                 src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
@@ -40,7 +43,10 @@ export default function pressPage() {
           <div className="vertical-card-content-text">
             <h2>How to improve Web Design Process</h2>
             <p>GAME,TOURNAMENT</p>
-            <Link href="/" className="vertical-link">
+            <Link
+              href="/blog/how-to-improve-web-design-process"
+              className="vertical-link"
+            >
               <span>READ MORE</span>
               <Image
                 src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"

@@ -39,3 +39,8 @@
   line-height: 1.4;
   color: #ddd;
 }
+@media (max-width: 768px) {
+  .changelog-page {
+    padding-top: 100px;
+  }
+}

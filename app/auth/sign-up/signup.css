@@ -163,6 +163,7 @@
   font-weight: 500;
   text-decoration: none;
   transition: color 0.3s ease;
+  cursor: none;
 }
 
 .white-text-button:hover {
@@ -206,6 +207,7 @@
   .primary-colour-card h1 {
     font-size: 32px;
     text-align: center;
+    letter-spacing: -1px;
   }
 
   .form-block,

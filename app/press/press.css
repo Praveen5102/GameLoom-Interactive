@@ -73,3 +73,66 @@
 .vertical-card-content .vertical-link:hover .button-arrow {
   transform: translateX(5px);
 }
+/* 📱 Responsive for Tablets & Mobile */
+@media (max-width: 768px) {
+  .press-page {
+    background-size: 400px; /* shrink background image */
+    background-position: top right;
+    padding: 100px 20px; /* tighter padding for mobile */
+    text-align: center; /* center align everything */
+  }
+
+  .press-page h1 {
+    margin-top: 20px;
+    margin-left: 0;
+    font-size: clamp(1.8rem, 5vw, 3rem); /* responsive headline */
+    margin-bottom: 20px;
+    text-align: center;
+    line-height: 120%;
+  }
+
+  .vertical-card-content {
+    flex-direction: column; /* stack vertically */
+    align-items: center;
+    text-align: center;
+    margin: 0 auto 40px;
+    padding: 0 15px;
+    gap: 15px; /* smaller gap for tighter look */
+  }
+
+  .vertical-card-content h2 {
+    font-size: 28px;
+    line-height: 130%;
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+  }
+
+  .vertical-card-content p {
+    font-size: 16px;
+    line-height: 150%;
+    color: #ddd; /* lighter gray for readability */
+    margin: 0 0 16px;
+    max-width: 90%;
+  }
+
+  .vertical-card-content .vertical-link {
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border: 1px solid #fff; /* button-like appearance */
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+  }
+
+  .vertical-card-content .vertical-link:hover {
+    background: #8772bf;
+    border-color: #8772bf;
+    color: #fff;
+  }
+
+  .vertical-card-content .button-arrow {
+    font-size: 18px;
+  }
+}

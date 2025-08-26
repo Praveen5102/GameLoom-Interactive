@@ -9,18 +9,15 @@ export default function GamesPage() {
     <div className="games-page">
       {/* ===== Hero Section with Background Video ===== */}
       <div className="games-header">
-        <video
-          className="bg-video"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-        >
-          <source src="/_next-video/HeroSection.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-
+        <div className="background-video-container">
+          <video
+            src="/video/latersection.mp4"
+            autoPlay
+            loop
+            muted
+            playsInline
+          />
+        </div>
         <div className="games-header-content">
           <p>LATEST RELEASE</p>
           <h1>MAGE QUEST</h1>
@@ -51,7 +48,7 @@ export default function GamesPage() {
                   <Link href="/games/mage-quest" className="game-type-button">
                     SEE MORE
                     <Image
-                      src="/images/right-arrow.svg"
+                      src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
                       alt="Explore RPG"
                       width={20}
                       height={20}
@@ -72,7 +69,7 @@ export default function GamesPage() {
                   <Link href="/games/starfleet" className="game-type-button">
                     SEE MORE
                     <Image
-                      src="/images/right-arrow.svg"
+                      src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
                       alt="Explore Shooter"
                       width={20}
                       height={20}
@@ -96,7 +93,7 @@ export default function GamesPage() {
                   >
                     SEE MORE
                     <Image
-                      src="/images/right-arrow.svg"
+                      src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
                       alt="Explore Adventure"
                       width={20}
                       height={20}
@@ -112,6 +109,15 @@ export default function GamesPage() {
 
       {/* ===== Promo Section ===== */}
       <div className="later-section">
+        <div className="background-video-container">
+          <video
+            src="/video/latersection.mp4"
+            autoPlay
+            loop
+            muted
+            playsInline
+          />
+        </div>
         <div className="promo-card">
           <div className="promo-content">
             <h2>Join the fight</h2>
@@ -129,7 +135,7 @@ export default function GamesPage() {
               <Link href="/media" className="promo-btn secondary">
                 SEE MORE
                 <Image
-                  src="/images/right-arrow.svg"
+                  src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
                   alt="Arrow"
                   width={20}
                   height={20}
@@ -163,7 +169,7 @@ export default function GamesPage() {
                 <Link href="/games/rpg" className="game-type-button">
                   READ MORE
                   <Image
-                    src="/images/right-arrow.svg"
+                    src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
                     alt="Explore RPG"
                     width={20}
                     height={20}
@@ -187,7 +193,7 @@ export default function GamesPage() {
                 <Link href="/games/rpg" className="game-type-button">
                   READ MORE
                   <Image
-                    src="/images/right-arrow.svg"
+                    src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
                     alt="Explore RPG"
                     width={20}
                     height={20}

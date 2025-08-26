@@ -90,7 +90,7 @@ export default function Team() {
         <div className="careers-content">
           <h1>Join the family</h1>
           <p>The customer is very important, the customer will be followed</p>
-          <Link href="/careers" className="careers-link">
+          <Link href="/job-post" className="careers-link">
             CAREERS
           </Link>
         </div>

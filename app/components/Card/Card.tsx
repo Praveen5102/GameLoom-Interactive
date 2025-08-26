@@ -8,7 +8,7 @@ export default function Card() {
       title: "Dark Version",
       logo: "/images/noname.png",
       previewImg: "/images/Dark Preview-p-800.jpeg",
-      href: "/", // ✅ unique route
+      href: "/home", // ✅ unique route
     },
     {
       title: "Light Version",

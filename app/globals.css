@@ -3,9 +3,14 @@ body {
   margin: 0;
   padding: 0;
   width: 100%;
+  height: 100%;
   overflow-x: hidden;
   background-color: #251d3e;
   cursor: none;
   font-family: "Inter", sans-serif;
   /* ✅ stops side scroll */
+}
+.styleguide-page {
+  background-color: white;
+  color: #251d3e;
 }

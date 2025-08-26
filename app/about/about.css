@@ -274,10 +274,10 @@
 
 @media (max-width: 900px) {
   .about-container {
-    padding: 60px 10px 0;
+    padding: 80px 10px 0;
   }
   .about-container .text-container {
-    margin-top: 200px;
+    margin-top: 220px;
     margin-left: 0;
     width: 90%;
     padding: 8px;
@@ -286,6 +286,7 @@
   .about-content h1 {
     font-size: 40px;
     margin-left: 0.5rem;
+    padding-top: 20px;
   }
   .about-content {
     padding: 40px 2vw;
@@ -309,6 +310,10 @@
   }
   .value-card {
     padding: 32px 10px;
+  }
+  .card {
+    background-color: #251d3e;
+    width: 100%;
   }
   .value-card h2 {
     font-size: 1.2rem;
@@ -367,6 +372,7 @@
   }
   .value-card {
     padding: 18px 4px;
+    background-color: #251d3e;
   }
   .value-card h2 {
     font-size: 1rem;
