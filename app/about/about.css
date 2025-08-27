@@ -17,7 +17,6 @@
   justify-content: flex-start;
   align-items: flex-start;
   background-color: #251d3e;
-  color: white;
   padding: 10px;
   border-radius: 5px;
   width: auto;
@@ -43,15 +42,13 @@
   width: 100%;
   padding: 60px 5vw;
   box-sizing: border-box;
-  margin-left: 10%;
 }
 .about-content h2 {
   margin-top: 30px;
   font-size: 28px;
   font-weight: 700;
-  color: #f0f0f0;
+  margin-left: 15%;
   letter-spacing: -2px;
-  margin-left: 1rem;
 }
 .about-content h1 {
   font-size: 72px;
@@ -59,16 +56,16 @@
   margin-top: 0;
   margin-bottom: 20px;
   letter-spacing: -3px;
-  color: white;
+  margin-left: 15%;
 }
 .about-content p {
   max-width: 800px;
   font-size: 18px;
   font-weight: 400;
   line-height: 1.6;
-  color: #f0f0f0;
+
   margin-top: 20px;
-  margin-left: 1rem;
+  margin-left: 15%;
 }
 /* =========================
   Values Section
@@ -87,7 +84,6 @@
   width: 100%;
   max-width: 100%;
   text-align: center;
-  color: white;
 }
 
 /* Title */
@@ -218,14 +214,13 @@
   position: relative;
   min-height: 60vh;
   width: 100%;
-  color: white;
   text-align: center;
   padding: 60px 5vw;
   box-sizing: border-box;
 }
 
 .careers-content {
-  margin-top: 10%;
+  margin-top: 5%;
 }
 
 .careers-content h1 {

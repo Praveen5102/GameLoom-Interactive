@@ -82,6 +82,7 @@ export default function dungeon() {
             alt="Metacritic"
             width={220}
             height={70}
+            className="platform-icon"
           />
         </div>
 

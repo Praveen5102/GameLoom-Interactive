@@ -37,14 +37,12 @@
   line-height: 105%;
   font-weight: 900;
   letter-spacing: -3px;
-  color: #ffffff;
 }
 
 .section-header.vertical p {
   font-size: 18px;
   line-height: 145%;
   font-weight: 400;
-  color: hsla(0, 0%, 100%, 0.9);
   margin: 0 0 16px;
   width: 100%;
   text-align: left;
@@ -83,7 +81,6 @@
   .section-header.vertical p {
     font-size: 18px;
     line-height: 145%;
-    color: #ffffff;
   }
 }
 

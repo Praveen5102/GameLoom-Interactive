@@ -2,8 +2,6 @@
     Licenses Page Wrapper
 ================================ */
 .license-page {
-  background-color: #251d3e;
-  color: #fff;
   font-family: "Inter", sans-serif;
   padding: 100px 24px; /* Increased padding */
 }
@@ -29,7 +27,6 @@
   font-weight: 500; /* Increased weight */
   line-height: 1.7;
   margin-bottom: 70px; /* More gap */
-  color: #d1cde3;
   letter-spacing: 0.04em; /* Added letter spacing */
 }
 
@@ -59,7 +56,7 @@
 .license-section p {
   font-size: clamp(1rem, 1.7vw, 1.2rem); /* Slightly larger */
   margin-bottom: 22px; /* More gap */
-  color: #c7c2de;
+
   letter-spacing: 0.02em; /* Added letter spacing */
 }
 

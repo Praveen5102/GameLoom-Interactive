@@ -176,6 +176,8 @@
   flex-direction: column;
   justify-content: center;
   align-items: left;
+}
+.home-news-content {
   margin-left: 15%;
 }
 
@@ -201,7 +203,7 @@
   border-radius: 6px;
   border: none;
   outline: none;
-  width: 25%;
+  width: 20%;
   box-sizing: border-box;
   margin-right: 10px;
   cursor: none;
@@ -333,171 +335,73 @@
   font-weight: 400;
   cursor: none;
 }
+/* ---------- Responsive Styles ---------- */
 
-/* TABLET LAYOUT - 768px to 1024px */
-@media screen and (max-width: 1024px) and (min-width: 768px) {
-  .main-blog {
-    padding-top: 80px;
-    height: 90vh;
-  }
-
+/* Tablets (up to 1024px) */
+@media (max-width: 1024px) {
   .main-content {
-    margin-top: 50vh;
-    margin-left: 8%;
+    margin-top: 40vh;
+    margin-left: 5%;
   }
 
   .main-content h1 {
+    font-size: 36px;
     width: 60%;
-    font-size: 40px;
-    letter-spacing: -2px;
   }
 
   .main-content p {
     font-size: 16px;
   }
 
-  .main-content a {
-    font-size: 18px;
-  }
-
-  /* Cards for Tablet */
-  .dual-cards-wrapper {
-    padding: 0 4%;
-  }
-
-  .dual-card-container {
-    flex: 1 1 50%;
-    max-width: 50%;
-  }
-
   .dual-card {
-    height: 480px;
-    border-radius: 10px;
-  }
-
-  .dual-card-content {
-    padding: 20px;
+    height: 450px;
   }
 
   .dual-card-content h2 {
     font-size: 28px;
-    letter-spacing: -2px;
   }
 
   .dual-card-content p {
     font-size: 16px;
-    margin: 0 0 16px;
-  }
-
-  .dual-button-link {
-    font-size: 16px;
-  }
-
-  /* Newsletter Section */
-  .home-newsletter {
-    height: 70vh;
-    margin-left: 8%;
-    background-size: 600px;
-  }
-
-  .home-news-content h3 {
-    font-size: 20px;
   }
 
   .home-news-content h1 {
-    font-size: 44px;
-    letter-spacing: -2px;
+    font-size: 42px;
   }
 
-  .home-news-content p {
-    font-size: 16px;
-  }
-
-  .newsletter-input {
-    width: 35%;
-    padding: 16px 18px;
-    font-size: 16px;
-  }
-
-  .newsletter-button {
-    font-size: 16px;
-    padding: 16px 24px;
-  }
-
-  /* Join Fight Section */
-  .join-fight .fight-content {
-    width: 400px;
-    margin-right: 6%;
-  }
-
-  .fight-content h1 {
-    font-size: 40px;
-    letter-spacing: -1px;
-  }
-
-  .fight-content p {
-    font-size: 16px;
-  }
-
-  .promo-btn {
-    padding: 10px 20px;
-    font-size: 16px;
-  }
-
-  /* Final Section */
   .finalsection-content {
-    margin-left: 8%;
-    width: 40%;
+    width: 60%;
   }
 
   .finalsection-content h1 {
-    font-size: 44px;
-    letter-spacing: -2px;
-  }
-
-  .finalsection-content p {
-    font-size: 16px;
-  }
-
-  .finalsection-content a {
-    font-size: 18px;
+    font-size: 42px;
   }
 }
 
-/* MOBILE LAYOUT - Below 768px */
-@media screen and (max-width: 767px) {
+/* Mobiles (up to 768px) */
+@media (max-width: 768px) {
   .main-blog {
-    padding-top: 60px;
-    height: 80vh;
+    padding-top: 80px;
+    height: auto;
+    justify-content: flex-end;
   }
 
   .main-content {
-    margin-top: 40vh;
-    margin-left: 6%;
-    margin-right: 6%;
+    margin-top: 20vh;
+    margin-left: 5%;
   }
 
   .main-content h1 {
-    width: 90%;
     font-size: 28px;
-    letter-spacing: -1px;
-    line-height: 1.3;
+    width: 90%;
   }
 
   .main-content p {
     font-size: 14px;
-    margin: 12px 0;
   }
 
-  .main-content a {
-    font-size: 16px;
-  }
-
-  /* Cards for Mobile - Stack Vertically */
   .dual-cards-wrapper {
     flex-direction: column;
-    padding: 0 6%;
-    gap: 16px;
   }
 
   .dual-card-container {
@@ -506,47 +410,23 @@
   }
 
   .dual-card {
-    height: 320px;
-    border-radius: 8px;
-  }
-
-  .dual-card-content {
-    padding: 16px;
+    height: 350px;
   }
 
   .dual-card-content h2 {
-    font-size: 22px;
-    letter-spacing: -1px;
-    margin: 0 0 8px;
+    font-size: 24px;
   }
 
   .dual-card-content p {
     font-size: 14px;
-    margin: 0 0 12px;
   }
 
-  .dual-button-link {
-    font-size: 14px;
-    gap: 4px;
-  }
-
-  /* Newsletter Section */
-  .home-newsletter {
-    height: 60vh;
-    margin-left: 6%;
-    margin-right: 6%;
-    background-size: 400px;
-    background-position: center right;
-  }
-
-  .home-news-content h3 {
-    font-size: 16px;
+  .home-news-content {
+    margin-left: 5%;
   }
 
   .home-news-content h1 {
     font-size: 32px;
-    letter-spacing: -1px;
-    line-height: 1.2;
   }
 
   .home-news-content p {
@@ -554,95 +434,56 @@
   }
 
   .newsletter-input {
-    width: 100%;
-    padding: 14px 16px;
-    font-size: 14px;
-    margin-bottom: 12px;
-    margin-right: 0;
+    width: 60%;
+    font-size: 16px;
   }
 
   .newsletter-button {
-    font-size: 14px;
-    padding: 14px 20px;
-    width: 100%;
-    margin-top: 0;
-  }
-
-  /* Join Fight Section */
-  .join-fight {
-    align-items: center;
-    padding: 0 6%;
+    font-size: 16px;
+    padding: 14px 22px;
   }
 
   .join-fight .fight-content {
-    width: 100%;
-    max-width: 400px;
-    margin-right: 0;
-    padding: 20px;
-    border-radius: 8px;
+    width: 90%;
+    margin-right: 5%;
   }
 
   .fight-content h1 {
-    font-size: 28px;
-    letter-spacing: 0;
-    margin-left: 0;
-    text-align: center;
+    font-size: 32px;
   }
 
   .fight-content p {
     font-size: 14px;
-    margin-left: 0;
-    text-align: center;
-  }
-
-  .promo-buttons {
-    margin-left: 0;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
   }
 
   .promo-btn {
-    padding: 12px 20px;
-    font-size: 14px;
-    width: 100%;
-    text-align: center;
-    max-width: 200px;
-  }
-
-  /* Final Section */
-  .home-finalsection {
-    height: 80vh;
-    align-items: center;
-    padding: 0 6%;
+    font-size: 16px;
+    padding: 10px 18px;
   }
 
   .finalsection-content {
-    margin-left: 0;
-    width: 100%;
-    max-width: 400px;
-    text-align: center;
+    width: 80%;
+    margin-left: 5%;
   }
 
   .finalsection-content h1 {
     font-size: 32px;
-    letter-spacing: -1px;
-    line-height: 1.2;
   }
 
   .finalsection-content p {
     font-size: 14px;
   }
-
-  .finalsection-content a {
-    font-size: 16px;
-  }
 }
 
-/* SMALL MOBILE LAYOUT - Below 480px */
-@media screen and (max-width: 479px) {
+/* Small Mobiles (up to 480px) */
+@media (max-width: 480px) {
   .main-content h1 {
-    font-size: 24px;
+    font-size: 22px;
+    width: 100%;
+  }
+
+  .main-content p {
+    font-size: 12px;
   }
 
   .dual-card {
@@ -650,7 +491,7 @@
   }
 
   .dual-card-content h2 {
-    font-size: 18px;
+    font-size: 20px;
   }
 
   .dual-card-content p {
@@ -658,18 +499,36 @@
   }
 
   .home-news-content h1 {
-    font-size: 28px;
+    font-size: 24px;
+  }
+
+  .home-news-content p {
+    font-size: 12px;
+  }
+
+  .newsletter-input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .newsletter-button {
+    width: 100%;
+    text-align: center;
   }
 
   .fight-content h1 {
     font-size: 24px;
   }
 
-  .finalsection-content h1 {
-    font-size: 28px;
+  .fight-content p {
+    font-size: 12px;
   }
 
-  .home-newsletter {
-    background-size: 300px;
+  .finalsection-content h1 {
+    font-size: 24px;
+  }
+
+  .finalsection-content p {
+    font-size: 12px;
   }
 }

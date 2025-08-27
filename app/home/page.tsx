@@ -123,7 +123,7 @@ export default function Homepage() {
               alt="Link Arrow"
               width={20}
               height={20}
-              className="dual-button-arrow"
+              className="button-arrow"
             />
           </Link>
         </div>

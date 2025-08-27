@@ -5,7 +5,6 @@
   background-position: right;
   height: 90vh;
   padding: 40px 5vw;
-  color: #fff;
   font-family: "Inter", sans-serif;
 }
 .changelog-page h1 {
@@ -37,7 +36,6 @@
   margin-bottom: 4px; /* reduced */
   font-weight: 600;
   line-height: 1.4;
-  color: #ddd;
 }
 @media (max-width: 768px) {
   .changelog-page {

@@ -4,7 +4,6 @@
   background-repeat: no-repeat;
   background-position: right;
   padding: 40px 5vw;
-  color: #fff;
   font-family: "Inter", sans-serif;
 }
 
@@ -44,7 +43,6 @@
   margin-bottom: 4px; /* reduced */
   font-weight: 400;
   line-height: 1.4;
-  color: #ddd;
 }
 
 /* Read more link */
@@ -54,7 +52,6 @@
   gap: 6px;
   font-size: clamp(0.9rem, 2vw, 1.05rem);
   font-weight: 500;
-  color: #fff;
   border-radius: 4px;
   letter-spacing: 0.5px;
   text-decoration: none;

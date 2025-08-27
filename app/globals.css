@@ -1,16 +1,268 @@
-html,
-body {
+body.dark {
+  background-color: #251d3e;
+  color: white;
+  transition: background-color 0.3s, color 0.3s;
   margin: 0;
   padding: 0;
   width: 100%;
   height: 100%;
   overflow-x: hidden;
-  background-color: #251d3e;
   cursor: none;
   font-family: "Inter", sans-serif;
-  /* ✅ stops side scroll */
+  padding-top: 90px;
+  .more-reviews {
+    color: white;
+  }
 }
-.styleguide-page {
+body.light {
   background-color: white;
   color: #251d3e;
+  font-family: Inter, sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  cursor: none;
+  .horizontal-centred-space-between-container {
+    background-color: white;
+  }
+  .menu-line {
+    background-color: #805de4;
+  }
+  .mobile-menu-overlay {
+    background-color: white;
+  }
+  .light-button {
+    color: #8b5cf6;
+    background: rgb(211, 205, 205);
+  }
+  .light-button:hover {
+    background-color: rgb(143, 144, 144);
+  }
+  .dropdown-link {
+    color: #50359a;
+  }
+  .dropdown-link:hover {
+    color: #251d3e;
+  }
+  .white-nav-link {
+    color: #805de4;
+  }
+  .white-nav-link:hover {
+    color: #331e6c;
+  }
+  .white-nav-link.active {
+    color: rgb(55, 51, 139) !important;
+    font-weight: 600;
+  }
+  .close-button {
+    color: #805de4;
+    cursor: none;
+  }
+  .game-type-button-arrow {
+    color: rgb(171, 44, 44); /* text arrow will become black */
+    transition: transform 0.2s ease;
+  }
+  .footer {
+    color: black;
+  }
+  .white-footer-link {
+    color: black;
+  }
+  .social-link img {
+    filter: brightness(0) saturate(100%) invert(21%) sepia(98%) saturate(7436%)
+      hue-rotate(261deg) brightness(88%) contrast(103%);
+  }
+  .copyright-text {
+    color: black;
+  }
+  .hero-section {
+    color: black;
+  }
+  .home-news-content h1 {
+    color: black;
+  }
+  .home-news-content p {
+    color: black;
+  }
+  .home-news-content h3 {
+    color: black;
+  }
+  .home-newsletter {
+    background-color: #eeecf4;
+  }
+  .finalsection-content {
+    color: black;
+  }
+  .finalsection-content a {
+    color: black;
+  }
+  .home-finalsection {
+    background-color: #eeecf4;
+  }
+  .join-fight .fight-content {
+    background-color: #eeecf4;
+    color: black;
+  }
+  .promo-btn.secondary {
+    background: transparent;
+    color: black;
+  }
+  .button-arrow {
+    filter: brightness(0) saturate(100%);
+  }
+  .down-arrow-btn {
+    filter: brightness(0) saturate(100%);
+  }
+  .games-header {
+    color: black;
+  }
+  .play-button {
+    background-color: #251d3e;
+    color: white;
+  }
+  .promo-card {
+    background-color: #eeecf4;
+  }
+  .container {
+    background-color: white;
+    color: black;
+  }
+  .text-container .event {
+    background-color: #805de4;
+    color: white;
+  }
+  .newsletter {
+    background-color: #eeecf4;
+  }
+  .newsletter-button {
+    background-color: #805de4;
+  }
+  .blog-container {
+    background-color: #eeecf4;
+  }
+  .team-cta {
+    background-color: #805de4;
+    color: white;
+  }
+  .careers-block {
+    background-color: #eeecf4;
+  }
+  .careers-link {
+    background-color: #805de4;
+    color: white;
+  }
+  .blog-content {
+    background-color: #eeecf4;
+  }
+  .event-info {
+    background-color: white;
+  }
+  .event-btn-primary {
+    background-color: #eeecf4;
+    color: #805de4;
+  }
+  .game-info {
+    background-color: white;
+  }
+  .game-btn1 {
+    background-color: #eeecf4;
+    color: #805de4;
+  }
+  .more-reviews {
+    color: black;
+  }
+  .all-games {
+    background-color: #eeecf4;
+  }
+  .games-link {
+    background-color: #805de4;
+    color: white;
+  }
+  .platform-icon {
+    filter: brightness(0) saturate(100%) invert(21%) sepia(98%) saturate(7436%)
+      hue-rotate(261deg) brightness(88%) contrast(103%);
+  }
+  .mega-dropdown {
+    background: #eeecf4;
+  }
+  .mega-header h1 {
+    color: black;
+  }
+  .mega-header p {
+    color: black;
+  }
+  .mega-game h2 {
+    color: black;
+  }
+  .mega-game p {
+    color: black;
+  }
+  .about-container .text-container {
+    background-color: #eeecf4;
+  }
+  .about-content {
+    background-color: #eeecf4;
+  }
+  .values-block {
+    background-color: white;
+    color: black;
+  }
+  .card1 {
+    background-color: #eeecf4;
+  }
+  .card3 {
+    background-color: #eeecf4;
+  }
+  .card1 .text-content {
+    color: black;
+  }
+  .card1 .text-content p {
+    color: black;
+  }
+  .card3 .text-content {
+    color: black;
+  }
+  .card3 .text-content p {
+    color: black;
+  }
+  .card2 {
+    background-color: white;
+  }
+  .card2 .text-content {
+    color: black;
+  }
+  .card2 .text-content p {
+    color: black;
+  }
+  .jobs-page {
+    background-color: #eeecf4;
+  }
+  .job-posts span {
+    color: black;
+  }
+  .press-page {
+    background-color: #eeecf4;
+  }
+  .contact-card {
+    background-color: #eeecf4;
+  }
+  .contact-submit {
+    background-color: #805de4;
+  }
+  .primary-colour-card {
+    background-color: #eeecf4;
+  }
+  .dark-submit-button {
+    background-color: #805de4;
+    color: white;
+  }
+  .changelog-page {
+    background-color: #eeecf4;
+  }
+  .license-page {
+    background-color: #eeecf4;
+  }
 }

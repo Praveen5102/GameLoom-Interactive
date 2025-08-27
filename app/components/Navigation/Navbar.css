@@ -1,14 +1,17 @@
-/* ================================
-   Navbar Base
-=================================== */
 .navbar-dark {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
+  height: 90px; /* 👈 set the real navbar height */
   color: white;
   font-family: Inter, sans-serif;
   z-index: 1000;
+}
+
+/* Push page content below navbar */
+body {
+  padding-top: 90px; /* 👈 same as navbar height */
 }
 
 .horizontal-centred-space-between-container {
@@ -93,7 +96,7 @@
   top: 90px;
   left: 0;
   width: 100%;
-  height: 50vh;
+  height: 40vh;
   background: #5636ae;
   background-image: url("/images/gamebackground.jpg");
   background-size: cover;
@@ -108,15 +111,16 @@
 
 /* Header */
 .mega-header h1 {
-  margin-top: 0;
+  margin-top: -40;
   font-size: 72px;
   font-weight: 900;
   letter-spacing: -3px;
   color: #fff;
-  margin-bottom: 10px;
+  margin-bottom: 0px;
 }
 
 .mega-header p {
+  margin-top: 0;
   font-size: 18px;
   font-weight: 400;
   color: #ddd;
@@ -200,7 +204,7 @@
 
 .dropdown-link {
   padding: 10px 16px;
-  color: #9e97af;
+  color: #251d3e;
   text-decoration: none;
   font-size: 16px;
   transition: background 0.2s, color 0.2s;
@@ -331,6 +335,7 @@
     background: transparent;
     border: none;
     margin-bottom: 20px;
+    cursor: none;
   }
 
   .mobile-menu-content {

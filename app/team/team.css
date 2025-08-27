@@ -4,8 +4,6 @@
 .team-page {
   width: 100%;
   min-height: 100vh;
-  background-color: #251d3e;
-  color: white;
   overflow-x: hidden;
   font-family: "Inter", sans-serif;
 }
@@ -169,7 +167,6 @@
   position: relative;
   min-height: 60vh;
   width: 100%;
-  color: white;
   text-align: center;
   padding: 60px 5vw;
   box-sizing: border-box;

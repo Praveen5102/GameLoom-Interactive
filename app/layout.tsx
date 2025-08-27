@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "./components/Navigation/Navbar";
 import Footer from "./components/Footer/Footer";
 import Cursor from "./components/cursor/cursor";
+import { ThemeProvider } from "./context/ThemeContext";
 
 export const metadata: Metadata = {
   title: "GameLoom Interactive - Game and Interactive App Development",
@@ -17,10 +18,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <Cursor />
-        <Navbar />
-        {children}
-        <Footer />
+        <ThemeProvider>
+          <Cursor />
+          <Navbar />
+          {children}
+          <Footer />
+        </ThemeProvider>
       </body>
     </html>
   );

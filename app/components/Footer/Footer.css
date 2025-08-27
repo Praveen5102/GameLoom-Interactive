@@ -110,6 +110,7 @@
   font-weight: 600;
   transition: color 0.3s;
   cursor: none;
+  border: none;
 }
 
 .white-footer-link:hover {
@@ -175,6 +176,7 @@
   text-decoration: none;
   font-weight: 500;
   transition: color 0.3s ease;
+  cursor: none;
 }
 
 .copyright-text a:hover {

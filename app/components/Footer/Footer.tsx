@@ -1,6 +1,10 @@
+"use client";
 import Link from "next/link";
 import "./Footer.css";
+import { useTheme } from "../../context/ThemeContext";
+
 export default function Footer() {
+  const { theme, toggleTheme } = useTheme();
   return (
     <footer className="footer">
       <div className="footer-container">
@@ -76,9 +80,16 @@ export default function Footer() {
               <Link href="/changelog" className="white-footer-link">
                 Changelog
               </Link>
-              <Link href="theme/lightversion" className="white-footer-link">
-                Light Version
-              </Link>
+              <a
+                href="#"
+                className="white-footer-link"
+                onClick={(e) => {
+                  e.preventDefault();
+                  toggleTheme();
+                }}
+              >
+                {theme === "light" ? "Dark" : "Light"} version
+              </a>
             </div>
           </div>
 
