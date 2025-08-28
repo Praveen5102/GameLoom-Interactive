@@ -22,7 +22,27 @@ export const ThemeProvider = ({ children }: { children: ReactNode }) => {
   const [theme, setTheme] = useState<Theme>("light");
 
   useEffect(() => {
-    document.body.className = theme; // apply theme class globally
+    // ✅ Detect system preference
+    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)");
+
+    // Set initial theme
+    setTheme(prefersDark.matches ? "dark" : "light");
+
+    // Listen for changes (if user switches system theme)
+    const handleChange = (e: MediaQueryListEvent) => {
+      setTheme(e.matches ? "dark" : "light");
+    };
+
+    prefersDark.addEventListener("change", handleChange);
+
+    return () => {
+      prefersDark.removeEventListener("change", handleChange);
+    };
+  }, []);
+
+  useEffect(() => {
+    // ✅ Apply theme globally to <body>
+    document.body.className = theme;
   }, [theme]);
 
   const toggleTheme = () => {
