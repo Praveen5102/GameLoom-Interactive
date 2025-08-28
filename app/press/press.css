@@ -106,7 +106,7 @@
   .vertical-card-content p {
     font-size: 16px;
     line-height: 150%;
-    color: #ddd; /* lighter gray for readability */
+    /* lighter gray for readability */
     margin: 0 0 16px;
     max-width: 90%;
   }

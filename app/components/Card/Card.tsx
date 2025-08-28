@@ -1,20 +1,24 @@
+"use client";
+
 import "./Card.css";
-import Link from "next/link";
 import Image from "next/image";
+import { useTheme } from "../../context/ThemeContext";
 
 export default function Card() {
+  const { theme, toggleTheme } = useTheme(); // ✅ use global theme context
+
   const previews = [
     {
       title: "Dark Version",
       logo: "/images/noname.png",
       previewImg: "/images/Dark Preview-p-800.jpeg",
-      href: "/home", // ✅ unique route
+      mode: "dark", // ✅ force dark theme
     },
     {
       title: "Light Version",
       logo: "/images/noname.png",
       previewImg: "/images/Light Preview-p-800.jpeg",
-      href: "/light-home", // ✅ unique route
+      mode: "light", // ✅ force light theme
     },
   ];
 
@@ -49,10 +53,20 @@ export default function Card() {
                 />
               </div>
 
-              {/* Explore Button */}
-              <Link href={preview.href} className="white-button">
+              {/* Both Buttons show EXPLORE but control theme */}
+              <a
+                href="/home"
+                className="white-button"
+                onClick={(e) => {
+                  e.preventDefault();
+                  // ✅ force specific theme instead of toggling
+                  if (theme !== preview.mode) {
+                    toggleTheme();
+                  }
+                }}
+              >
                 EXPLORE
-              </Link>
+              </a>
             </div>
           </div>
         ))}

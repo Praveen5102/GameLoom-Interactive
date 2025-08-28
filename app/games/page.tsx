@@ -166,7 +166,10 @@ export default function GamesPage() {
                   Repellat doloribus est. Culpa et autem placeat. Vero
                   architecto sit.
                 </p>
-                <Link href="/games/rpg" className="game-type-button">
+                <Link
+                  href="/blog/how-to-improve-web-design-process"
+                  className="game-type-button"
+                >
                   READ MORE
                   <Image
                     src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
@@ -190,7 +193,10 @@ export default function GamesPage() {
                   Sit nihil officia sunt et placeat tempore quae rem. Distinctio
                   velit at ut at odit nihil aut tempore.
                 </p>
-                <Link href="/games/rpg" className="game-type-button">
+                <Link
+                  href="/blog/7-ways-to-improve-website"
+                  className="game-type-button"
+                >
                   READ MORE
                   <Image
                     src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"

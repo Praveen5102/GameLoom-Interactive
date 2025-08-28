@@ -265,7 +265,10 @@
 }
 
 /* Make sure cards don't overflow on small screens */
-@media (max-width: 599px) {
+@media (max-width: 500px) {
+  .team-header {
+    margin-top: 100px;
+  }
   .member-info {
     padding: 16px;
   }

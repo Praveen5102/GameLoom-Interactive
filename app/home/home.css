@@ -480,6 +480,7 @@
   .main-content h1 {
     font-size: 22px;
     width: 100%;
+    letter-spacing: -1px;
   }
 
   .main-content p {
@@ -491,6 +492,7 @@
   }
 
   .dual-card-content h2 {
+    letter-spacing: -1px;
     font-size: 20px;
   }
 
