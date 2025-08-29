@@ -51,16 +51,18 @@
 
 .light-button,
 .primary-button {
-  padding: 14px;
-  width: auto;
   max-height: 58px;
+  padding: 16px 24px;
   border-radius: 4px;
-  font-weight: 500;
-  font-size: 1.05rem;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  cursor: none;
+  transition: all 0.3s ease;
   text-decoration: none;
   display: inline-block;
   transition: all 0.3s ease;
-  cursor: none; /* PRESERVED */
 }
 
 .light-button {
