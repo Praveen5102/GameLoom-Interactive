@@ -190,10 +190,11 @@ export default function Navbar() {
             >
               Games
             </Link>
+            {/* Mobile Games Dropdown */}
             <button
               className="down-arrow-btn"
-              onClick={() => setIsGamesDropdownOpen((prev) => !prev)}
-              aria-label="Toggle games dropdown"
+              onClick={() => setIsMobileGamesDropdownOpen((prev) => !prev)}
+              aria-label="Toggle mobile games dropdown"
             >
               <Image
                 src="/images/down-arrow.png"
@@ -201,12 +202,12 @@ export default function Navbar() {
                 width={18}
                 height={18}
                 className={`game-type-button-arrow ${
-                  isGamesDropdownOpen ? "rotated" : ""
+                  isMobileGamesDropdownOpen ? "rotated" : ""
                 }`}
               />
             </button>
 
-            {isGamesDropdownOpen && (
+            {isMobileGamesDropdownOpen && (
               <div className="mega-dropdown">
                 <div className="mega-header">
                   <h1>Games</h1>
@@ -219,29 +220,27 @@ export default function Navbar() {
                   <Link
                     href="/games/mage-quest"
                     className="mega-game"
-                    onClick={closeDropdown}
+                    onClick={closeMenu}
                   >
                     <h2>Mage Quest</h2>
                     <p>
                       Lorem ipsum dolor sit amet, consec tetur adipiscing elit.
                     </p>
                   </Link>
-
                   <Link
                     href="/games/starfleet"
                     className="mega-game"
-                    onClick={closeDropdown}
+                    onClick={closeMenu}
                   >
                     <h2>Starfleet</h2>
                     <p>
                       Lorem ipsum dolor sit amet, consec tetur adipiscing elit.
                     </p>
                   </Link>
-
                   <Link
                     href="/games/dungeon-runner"
                     className="mega-game"
-                    onClick={closeDropdown}
+                    onClick={closeMenu}
                   >
                     <h2>Dungeon Runner</h2>
                     <p>

@@ -189,7 +189,7 @@
 /* Responsive styles - ONLY LAYOUT CHANGES */
 @media (max-width: 1024px) {
   .horizontal-space-between-container {
-    gap: 40px;
+    gap: 20px;
   }
 
   .footer-wrapper {
@@ -198,20 +198,6 @@
 
   .right-margin-80 {
     margin-right: 60px;
-  }
-}
-
-@media (max-width: 900px) {
-  .horizontal-space-between-container {
-    gap: 30px;
-  }
-
-  .right-margin-80 {
-    margin-right: 40px;
-  }
-
-  .social {
-    margin-right: 5%;
   }
 }
 

@@ -52,17 +52,17 @@
    Responsive Adjustments
 =================================== */
 @media (max-width: 991px) {
-  .section-header.vertical h1 {
+  .section-header.vertical {
     font-size: 54px;
     line-height: 115%;
     letter-spacing: -1px;
+    margin-left: -100;
   }
 }
 
 @media (max-width: 768px) {
   .hero-inner-wrapper {
     align-items: flex-start; /* stays left */
-    margin-left: -20px;
     text-align: left;
     padding: 0, 20px;
   }
