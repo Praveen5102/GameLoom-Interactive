@@ -51,8 +51,8 @@
 
 .light-button,
 .primary-button {
-  padding: 16px 24px;
-  min-width: 76px;
+  padding: 14px;
+  width: auto;
   max-height: 58px;
   border-radius: 4px;
   font-weight: 500;
@@ -243,7 +243,7 @@
 
   /* Buttons stay horizontal but below logo */
   .button-container {
-    flex-direction: row;
+    flex-direction: column;
     gap: 20px;
     padding-bottom: 0;
     width: auto;
@@ -299,7 +299,7 @@
 
   .light-button,
   .primary-button {
-    width: 180px; /* Fixed width for consistency */
+    width: auto; /* Fixed width for consistency */
   }
 
   .footer-wrapper {

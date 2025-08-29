@@ -3,11 +3,11 @@ import Image from "next/image";
 export default function post1() {
   return (
     <div className="blog-page">
-      <div className="blog-header">
+      <div className="blog-header reveal">
         <h1>Patch 2.3 for game</h1>
         <p>Game, Patches</p>
       </div>
-      <div className="blog-content">
+      <div className="blog-content reveal">
         <h1>
           Suscipit sed enim labore libero eos aut temporibus nesciunt minus.
         </h1>
@@ -43,7 +43,7 @@ export default function post1() {
             className="vertical-image"
           />
 
-          <div className="author-name">
+          <div className="author-name reveal">
             <h3>Written by</h3>
             <h2>Irma Marz</h2>
           </div>

@@ -192,8 +192,8 @@ export default function Navbar() {
             </Link>
             <button
               className="down-arrow-btn"
-              onClick={() => setIsMobileGamesDropdownOpen((prev) => !prev)}
-              aria-label="Toggle mobile games dropdown"
+              onClick={() => setIsGamesDropdownOpen((prev) => !prev)}
+              aria-label="Toggle games dropdown"
             >
               <Image
                 src="/images/down-arrow.png"
@@ -201,40 +201,54 @@ export default function Navbar() {
                 width={18}
                 height={18}
                 className={`game-type-button-arrow ${
-                  isMobileGamesDropdownOpen ? "rotated" : ""
+                  isGamesDropdownOpen ? "rotated" : ""
                 }`}
               />
             </button>
 
-            {isMobileGamesDropdownOpen && (
-              <div className="dropdown-menu mobile">
-                <Link
-                  href="/games/action"
-                  className={`dropdown-link ${
-                    pathname === "/games/action" ? "active" : ""
-                  }`}
-                  onClick={closeMenu}
-                >
-                  Action
-                </Link>
-                <Link
-                  href="/games/adventure"
-                  className={`dropdown-link ${
-                    pathname === "/games/adventure" ? "active" : ""
-                  }`}
-                  onClick={closeMenu}
-                >
-                  Adventure
-                </Link>
-                <Link
-                  href="/games/rpg"
-                  className={`dropdown-link ${
-                    pathname === "/games/rpg" ? "active" : ""
-                  }`}
-                  onClick={closeMenu}
-                >
-                  RPG
-                </Link>
+            {isGamesDropdownOpen && (
+              <div className="mega-dropdown">
+                <div className="mega-header">
+                  <h1>Games</h1>
+                  <p>
+                    Lorem ipsum dolor sit amet, consec tetur adipisicing elit.
+                  </p>
+                </div>
+
+                <div className="mega-games">
+                  <Link
+                    href="/games/mage-quest"
+                    className="mega-game"
+                    onClick={closeDropdown}
+                  >
+                    <h2>Mage Quest</h2>
+                    <p>
+                      Lorem ipsum dolor sit amet, consec tetur adipiscing elit.
+                    </p>
+                  </Link>
+
+                  <Link
+                    href="/games/starfleet"
+                    className="mega-game"
+                    onClick={closeDropdown}
+                  >
+                    <h2>Starfleet</h2>
+                    <p>
+                      Lorem ipsum dolor sit amet, consec tetur adipiscing elit.
+                    </p>
+                  </Link>
+
+                  <Link
+                    href="/games/dungeon-runner"
+                    className="mega-game"
+                    onClick={closeDropdown}
+                  >
+                    <h2>Dungeon Runner</h2>
+                    <p>
+                      Lorem ipsum dolor sit amet, consec tetur adipiscing elit.
+                    </p>
+                  </Link>
+                </div>
               </div>
             )}
           </div>

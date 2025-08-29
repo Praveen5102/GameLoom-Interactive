@@ -381,3 +381,25 @@
     text-align: center;
   }
 }
+@media (max-width: 400px) {
+  .container h1 {
+    font-size: 48px;
+  }
+  .container {
+    margin-left: 0;
+
+    width: 50vh;
+    height: auto;
+  }
+  .text-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .text-container h1 {
+    font-size: 42px;
+  }
+  .text-container .event {
+    margin-left: 20%;
+  }
+}

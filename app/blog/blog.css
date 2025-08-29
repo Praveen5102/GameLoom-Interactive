@@ -278,7 +278,7 @@
   align-items: center;
   gap: 20px;
   max-width: min(1200px, calc(100vw - 100px));
-  margin-left: 9%;
+  margin-left: 13%;
   margin-bottom: 40px;
   padding: 0 20px;
   cursor: none;
@@ -350,10 +350,10 @@
   }
 
   .blog-title {
-    width: 90%;
+    width: 100%;
     height: 320px;
     padding: 20px;
-    margin-left: 6%;
+    margin-left: 0;
     margin-bottom: 32px;
     cursor: none;
   }
@@ -428,7 +428,7 @@
   }
 
   .blog-container > h1 {
-    font-size: 28px;
+    font-size: 42px;
     margin-left: 0;
     margin-top: 20%;
     margin-bottom: 18px;
@@ -436,12 +436,12 @@
   }
 
   .blog-title {
-    width: 100%;
+    width: 100vh;
     height: 180px;
-    padding: 10px;
-    margin-left: 0;
     margin-bottom: 18px;
     cursor: none;
+    margin-left: 0;
+    padding-right: 12%;
   }
 
   .blog-title h1 {

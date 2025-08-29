@@ -48,6 +48,12 @@ body.dark {
   .vertical-link {
     color: white;
   }
+  .trailer-tag {
+    color: white;
+  }
+  .trailer-title {
+    color: white;
+  }
 }
 body.light {
   background-color: white;

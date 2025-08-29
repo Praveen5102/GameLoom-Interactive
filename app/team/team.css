@@ -13,51 +13,50 @@
 ========================= */
 .team-header {
   background-image: url("/images/background.png");
-  background-size: 700px;
-  background-position: right;
+  background-size: cover;
+  background-position: center;
   background-repeat: no-repeat;
   position: relative;
-  min-height: 80vh;
+  min-height: 60vh;
   width: 100%;
-  padding: 60px 5vw;
+  padding: 4vw 5vw;
   box-sizing: border-box;
 }
 
 .team-header-content {
-  margin-top: 5%;
+  margin-top: 3%;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  margin-bottom: 40px;
-  margin-left: 60px;
-  margin-right: 60px;
+  margin: 0 3vw;
+  margin-left: 10%;
+  margin-right: 10%;
 }
 
 .team-title {
-  font-size: 72px;
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
   margin-bottom: 0;
   margin-top: auto;
   font-weight: 900;
-  letter-spacing: -3px;
+  letter-spacing: -2px;
 }
 
 .team-cta {
-  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-size: clamp(0.875rem, 1.5vw, 1rem);
   border-radius: 4px;
-  margin-top: 40px;
-  margin-right: 0;
-  max-height: 58px;
+  margin-top: 2rem;
+  padding: 0.875rem 1.5rem;
+  max-height: 3rem;
   background-color: white;
-  padding: 14px 24px;
   text-decoration: none;
   font-weight: 600;
   color: #251d3e;
   text-align: center;
   letter-spacing: 0.5px;
   text-transform: uppercase;
-  cursor: none;
+  cursor: pointer;
   transition: background 0.2s, color 0.2s;
 }
 .team-cta:hover {
@@ -69,18 +68,17 @@
 ========================= */
 .team-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 32px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: clamp(1rem, 2vw, 1.5rem);
   justify-content: center;
-  max-width: 1200px;
+  max-width: 90%;
   margin: 0 auto;
-  width: 100%;
-  padding: 32px 5vw;
+  padding: clamp(1.5rem, 3vw, 2rem) 5vw;
   box-sizing: border-box;
 }
 
 .member-card {
-  width: 320;
+  width: 100%;
   position: relative;
   border-radius: 12px;
   overflow: hidden;
@@ -89,7 +87,7 @@
   align-items: stretch;
   transition: transform 0.2s;
   cursor: none;
-  min-height: 480;
+  min-height: clamp(360px, 50vw, 400px);
 }
 .member-card:hover .member-bg {
   transform: scale(1.025);
@@ -108,7 +106,7 @@
   display: flex;
   justify-content: flex-end;
   flex-direction: column;
-  cursor: none;
+  cursor: pointer;
   transition: transform 0.3s, box-shadow 0.3s;
 }
 
@@ -134,26 +132,26 @@
 .member-info {
   position: relative;
   z-index: 2;
-  gap: 16px;
-  padding: 24px;
+  gap: 1rem;
+  padding: clamp(1rem, 2vw, 1.5rem);
   text-align: left;
 }
 
 .member-info h2 {
-  font-size: clamp(1.3rem, 4vw, 2.25rem);
+  font-size: clamp(1.1rem, 3vw, 1.75rem);
   font-weight: 800;
-  margin: 0 0 8px;
+  margin: 0 0 0.5rem;
   letter-spacing: -0.06em;
   line-height: 1.3;
   color: #fff;
 }
 
 .member-info p {
-  font-size: clamp(1rem, 2vw, 1.15rem);
+  font-size: clamp(0.875rem, 1.5vw, 1rem);
   font-weight: 400;
   color: #ccc;
   line-height: 1.45;
-  margin: 0 0 20px;
+  margin: 0 0 1rem;
 }
 
 /* =========================
@@ -166,35 +164,35 @@
   background-position: center;
   background-repeat: no-repeat;
   position: relative;
-  min-height: 60vh;
+  min-height: 50vh;
   width: 100%;
   text-align: center;
-  padding: 60px 5vw;
+  padding: 4vw 5vw;
   box-sizing: border-box;
 }
 
 .careers-content h1 {
-  font-size: clamp(2.2rem, 7vw, 4.5rem);
-  margin-bottom: 16px;
+  font-size: clamp(1.75rem, 5vw, 3rem);
+  margin-bottom: 1rem;
   font-weight: 900;
   letter-spacing: -0.07em;
 }
 
 .careers-content p {
-  font-size: clamp(1rem, 2vw, 1.15rem);
+  font-size: clamp(0.875rem, 1.5vw, 1rem);
   line-height: 1.5;
-  margin: 0 0 30px;
+  margin: 0 0 1.5rem;
   font-weight: 400;
 }
 
 .careers-link {
-  font-size: clamp(1rem, 2vw, 1.15rem);
+  font-size: clamp(0.875rem, 1.5vw, 1rem);
   color: #251d3e;
   background-color: white;
-  padding: 14px 24px;
+  padding: 0.875rem 1.5rem;
   text-decoration: none;
   font-weight: 600;
-  cursor: none;
+  cursor: pointer;
   border-radius: 4px;
   transition: background 0.2s, color 0.2s;
 }
@@ -226,59 +224,107 @@
 }
 
 /* =========================
-  Responsive Layouts
+  Media Queries for Smaller Screens
 ========================= */
-@media (min-width: 600px) {
-  .team-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .team-header,
-  .careers-block {
-    padding: 80px 8vw;
-  }
-  .member-info {
-    padding: 32px;
-  }
-}
-
-@media (min-width: 900px) {
-  .team-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-  .team-header,
-  .careers-block {
-    padding: 100px 50px;
-  }
-  .team-header-content {
-    flex-direction: row;
-    gap: 0;
-  }
-  .team-title {
-    margin-left: 10%;
-  }
-  .team-cta {
-    margin-right: 10%;
-  }
-}
-
-/* Make sure cards don't overflow on small screens */
-@media (max-width: 500px) {
+@media (max-width: 768px) {
   .team-header {
-    margin-top: 100px;
+    min-height: 50vh;
+    padding: 3vw 4vw;
   }
-  .member-info {
-    padding: 16px;
-  }
-  .team-header,
-  .careers-block {
-    display: flex;
-    flex-direction: column;
-    padding: 40px 2vw;
-  }
+
   .team-header-content {
-    margin-top: 15%;
     flex-direction: column;
     align-items: center;
-    gap: 24px;
+    margin: 0 2vw;
+  }
+
+  .team-title {
+    font-size: clamp(2rem, 8vw, 3rem);
+    letter-spacing: -1.5px;
+  }
+
+  .team-cta {
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.25rem;
+    font-size: clamp(0.75rem, 2vw, 0.875rem);
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.5rem 4vw;
+  }
+
+  .member-card {
+    min-height: 300px;
+  }
+
+  .careers-block {
+    min-height: 40vh;
+    padding: 3vw 4vw;
+  }
+
+  .careers-content h1 {
+    font-size: clamp(1.5rem, 6vw, 2.5rem);
+  }
+
+  .careers-content p {
+    font-size: clamp(0.75rem, 2vw, 0.875rem);
+  }
+
+  .careers-link {
+    padding: 0.75rem 1.25rem;
+    font-size: clamp(0.75rem, 2vw, 0.875rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .team-header {
+    min-height: 40vh;
+    padding: 2vw 3vw;
+  }
+
+  .team-title {
+    font-size: clamp(1.5rem, 7vw, 2rem);
+    letter-spacing: -1px;
+  }
+
+  .team-cta {
+    margin-top: 1rem;
+    padding: 0.625rem 1rem;
+    font-size: clamp(0.625rem, 2.5vw, 0.75rem);
+  }
+
+  .team-grid {
+    padding: 1rem 3vw;
+  }
+
+  .member-card {
+    min-height: 260px;
+  }
+
+  .member-info {
+    padding: 0.75rem;
+  }
+
+  .member-info h2 {
+    font-size: clamp(0.875rem, 2.5vw, 1.25rem);
+  }
+
+  .member-info p {
+    font-size: clamp(0.625rem, 2vw, 0.75rem);
+  }
+
+  .careers-block {
+    min-height: 30vh;
+    padding: 2vw 3vw;
+  }
+
+  .careers-content h1 {
+    font-size: clamp(1.25rem, 5vw, 2rem);
+  }
+
+  .careers-content p {
+    font-size: clamp(0.625rem, 2vw, 0.75rem);
   }
 }
