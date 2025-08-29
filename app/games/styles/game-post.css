@@ -21,7 +21,7 @@
   padding: 24px;
   border-radius: 6px;
   height: auto;
-  width: 480px;
+  width: auto;
   margin-top: auto;
   overflow: hidden;
   margin-left: 8%;
@@ -41,7 +41,7 @@
 .game-buttons {
   display: flex;
   flex-direction: row;
-  gap: 20px;
+  gap: 10;
   flex-wrap: wrap;
   margin-top: 20px;
 }
@@ -109,8 +109,6 @@
   font-weight: 400;
 }
 .reviews-section {
-  /* ✅ matches dark background */
-
   text-align: center;
   padding: 80px 20px;
   font-family: "Inter", sans-serif;
@@ -139,6 +137,16 @@
   font-weight: 700;
   font-size: 30px;
   color: white;
+}
+
+/* Metacritic Logo - MOVED TO CSS */
+.metric-logo {
+  width: 264px;
+  height: 62px;
+  background-image: url("/images/Metacritics Logo.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
 }
 
 /* Reviews Grid */
@@ -253,7 +261,8 @@
   background: #e5e0f7;
   color: #4a3b7d;
 }
-/* ===== MOBILE VIEW (<= 480px) ===== */
+
+/* ===== MOBILE VIEW (<= 768px) ===== */
 @media screen and (max-width: 768px) {
   /* GAME CONTENT */
   .game-info h1 {
@@ -276,6 +285,7 @@
     flex-direction: column;
     gap: 40px;
     margin: 40px 20px;
+    justify-content: center;
   }
 
   .content-box h2 {
@@ -286,5 +296,11 @@
 
   .content-box p {
     font-size: 14px;
+  }
+
+  /* Mobile responsive for Metacritic logo */
+  .metric-logo {
+    width: 200px;
+    height: 47px;
   }
 }

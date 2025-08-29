@@ -30,16 +30,17 @@
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 32px;
   margin-bottom: 40px;
+  margin-left: 60px;
+  margin-right: 60px;
 }
 
 .team-title {
-  font-size: clamp(2.2rem, 7vw, 4.5rem);
+  font-size: 72px;
   margin-bottom: 0;
   margin-top: auto;
   font-weight: 900;
-  letter-spacing: -0.07em;
+  letter-spacing: -3px;
 }
 
 .team-cta {
@@ -79,8 +80,7 @@
 }
 
 .member-card {
-  min-width: 0;
-  max-width: 100%;
+  width: 320;
   position: relative;
   border-radius: 12px;
   overflow: hidden;
@@ -89,6 +89,7 @@
   align-items: stretch;
   transition: transform 0.2s;
   cursor: none;
+  min-height: 480;
 }
 .member-card:hover .member-bg {
   transform: scale(1.025);
@@ -170,10 +171,6 @@
   text-align: center;
   padding: 60px 5vw;
   box-sizing: border-box;
-}
-
-.careers-content {
-  margin-top: 10%;
 }
 
 .careers-content h1 {

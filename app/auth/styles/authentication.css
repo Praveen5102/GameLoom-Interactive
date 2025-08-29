@@ -1,0 +1,256 @@
+/* ================================
+   Main Container - Shared Styles
+=================================== */
+.utility-image-container {
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 100px 0 0 250px;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+/* Page-specific background overrides */
+.utility-image-container.signup {
+  background-image: url("/images/signupbackground.jpeg");
+}
+
+.utility-image-container.login {
+  background-image: url("/images/loginbackground.jpeg");
+}
+
+.utility-image-container.forgot-password {
+  background-image: url("/images/forgotpasswordbackground.jpeg");
+}
+
+/* ================================
+   Card - Shared
+=================================== */
+/* ================================
+   Card with Animation
+=================================== */
+.primary-colour-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  padding: 48px 48px 64px;
+  border-radius: 12px;
+  background-color: #805de4;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.25);
+  gap: 10px;
+  margin-bottom: 10%;
+  transform-style: preserve-3d;
+}
+
+/* Logo */
+.utility-logo {
+  width: 100px;
+  height: 100px;
+  background-image: url("https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601b0486a59a0338c0ef3fe9_logo.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin: 0 0 20px 0;
+  display: block;
+}
+
+.primary-colour-card h1 {
+  margin-top: 0;
+  margin-bottom: 24px;
+  font-size: 72px;
+  line-height: 105%;
+  font-weight: 900;
+  letter-spacing: -3px;
+}
+
+/* ================================
+   Form
+=================================== */
+.form-block {
+  margin-top: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-row {
+  margin-bottom: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.light-form-field {
+  height: auto;
+  max-height: 58px;
+  margin-bottom: 0;
+  padding: 16px;
+  width: 100%;
+  border: 1px none #000;
+  border-radius: 4px;
+  background-color: #fff;
+  transition: background-color 300ms ease;
+  color: #251d3e;
+  font-size: 18px;
+  line-height: 145%;
+  font-weight: 400;
+  cursor: none;
+  box-sizing: border-box;
+}
+
+.light-form-field:focus {
+  outline: none;
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.3);
+}
+
+/* Submit Button */
+.dark-submit-button {
+  background: #251d3e;
+  color: white;
+  padding: 16px;
+  max-height: 58px;
+  width: auto;
+  border-radius: 6px;
+  font-size: 1.05rem;
+  border: none;
+  cursor: none;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  font-weight: 600;
+  text-align: center;
+  display: block;
+  box-sizing: border-box;
+}
+
+.dark-submit-button:hover {
+  background: #5636ae;
+}
+
+/* Success & Error */
+.white-success-message,
+.white-error-message {
+  display: none;
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.white-success-message {
+  background: rgba(0, 255, 0, 0.1);
+  color: #22c55e;
+}
+
+.white-error-message {
+  background: rgba(255, 0, 0, 0.1);
+  color: #ef4444;
+}
+
+/* ================================
+   Footer Links
+=================================== */
+.white-text-button {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  text-align: left;
+  margin-top: 24px;
+  font-size: 1.3rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  cursor: none;
+}
+
+.white-text-button:hover {
+  color: #000;
+}
+
+.button-arrow {
+  margin-left: 8px;
+  transition: transform 0.3s ease;
+}
+
+.white-text-button:hover .button-arrow {
+  transform: translateX(4px);
+}
+
+/* ================================
+   Responsive
+=================================== */
+/* Base (desktop/tablet) stays same, only change small screens */
+
+@media (max-width: 700px) {
+  .utility-image-container {
+    flex-direction: column; /* stack vertically */
+    justify-content: flex-start; /* push content to top */
+    align-items: center; /* center card */
+    padding: 0; /* remove big desktop padding */
+    min-height: auto;
+    /* let height adjust naturally */
+  }
+
+  /* Background image section (only image visible on top) */
+  .utility-image-container::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 400px; /* adjust height for mobile hero image */
+    background-image: inherit; /* use same bg as container */
+    background-size: cover;
+    background-position: center;
+  }
+
+  /* Remove bg from container itself so only ::before shows */
+  .utility-image-container {
+    background-image: none;
+  }
+
+  /* Card comes below */
+  .primary-colour-card {
+    width: 100%;
+    max-width: 100%;
+    margin: 0; /* remove top/bottom margins */
+    border-radius: 0; /* full-width card for mobile */
+    padding: 24px 16px;
+    box-shadow: none;
+    justify-content: center;
+  }
+
+  /* Logo smaller */
+  .utility-logo {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 16px;
+    margin-left: 10%;
+  }
+
+  /* Heading smaller */
+  .primary-colour-card h1 {
+    font-size: 32px;
+    letter-spacing: -1px;
+    margin-left: 10%;
+  }
+  .light-form-field {
+    margin-left: 10%;
+    width: 80%;
+  }
+  .dark-submit-button {
+    margin-left: 10%;
+  }
+
+  /* Buttons full width */
+  .white-text-button {
+    font-size: 1rem;
+    margin-left: 10%;
+  }
+}

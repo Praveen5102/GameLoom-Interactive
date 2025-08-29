@@ -6,7 +6,7 @@ export default function BetaTestingPage() {
       <div className="utility-image-container">
         <div className="container utility">
           <div className="content-box small">
-            <div className="primary-colour-card">
+            <div className="primary-colour-card reveal">
               <Image
                 src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601b0486a59a0338c0ef3fe9_logo.svg"
                 alt="Logo"
@@ -17,7 +17,7 @@ export default function BetaTestingPage() {
 
               <h1>Become a beta tester</h1>
 
-              <div className="form-block">
+              <div className="form-block reveal">
                 <form id="email-form" className="w-form">
                   <div className="form-row">
                     <div className="form-cell">

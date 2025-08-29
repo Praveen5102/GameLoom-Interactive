@@ -8,7 +8,7 @@ export default function GlobalTournamentPage() {
         className="event-hero"
         style={{ backgroundImage: 'url("/images/eventbackground2.jpeg")' }}
       >
-        <div className="event-info">
+        <div className="event-info reveal">
           <p>May 18, 2021</p>
           <h1>Global Open Tournament</h1>
           <div className="event-buttons">
@@ -21,7 +21,7 @@ export default function GlobalTournamentPage() {
           </div>
         </div>
       </div>
-      <div className="event-details">
+      <div className="event-details reveal">
         <h1>About the Event</h1>
         <p>
           The Global Open Tournament gathers competitive players from around the

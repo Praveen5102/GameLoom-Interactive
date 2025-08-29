@@ -3,7 +3,7 @@ import Link from "next/link";
 import "./press.css";
 export default function pressPage() {
   return (
-    <div className="press-page">
+    <div className="press-page reveal">
       <h1>Press</h1>
       <div className="press-posts">
         <div className="vertical-card-content">
@@ -14,7 +14,7 @@ export default function pressPage() {
             height={180}
             className="vertical-image"
           />
-          <div className="vertical-card-content-text">
+          <div className="vertical-card-content-text reveal">
             <h2>7 Ways To Imporve Website Usability And Accessibility</h2>
             <p>TECHNOLOGY, PLAY, TOURNAMENT</p>
             <Link
@@ -40,7 +40,7 @@ export default function pressPage() {
             height={180}
             className="vertical-image"
           />
-          <div className="vertical-card-content-text">
+          <div className="vertical-card-content-text reveal">
             <h2>How to improve Web Design Process</h2>
             <p>GAME,TOURNAMENT</p>
             <Link

@@ -4,6 +4,7 @@ import Navbar from "./components/Navigation/Navbar";
 import Footer from "./components/Footer/Footer";
 import Cursor from "./components/cursor/cursor";
 import { ThemeProvider } from "./context/ThemeContext";
+import RevealScript from "./reveal-script";
 
 export const metadata: Metadata = {
   title: "GameLoom Interactive - Game and Interactive App Development",
@@ -19,6 +20,7 @@ export default function RootLayout({
     <html lang="en">
       <body>
         <ThemeProvider>
+          <RevealScript />
           <Cursor />
           <Navbar />
           {children}

@@ -4,9 +4,9 @@ import "./TrailerSection.css";
 
 export default function TrailerSection() {
   return (
-    <section className="trailer-section">
+    <section className="trailer-section reveal">
       {/* Top Single Trailer */}
-      <div className="trailer-top">
+      <div className="trailer-top reveal">
         <Link
           href="https://www.youtube.com/watch?v=BO8lX3hDU30"
           target="_blank"
@@ -20,8 +20,8 @@ export default function TrailerSection() {
             width={90}
             height={90}
           />
-          <div className="trailer-tag">Trailer</div>
-          <h2 className="trailer-title">Mage Quest</h2>
+          <div className="trailer-tag reveal">Trailer</div>
+          <h2 className="trailer-title reveal">Mage Quest</h2>
         </Link>
       </div>
 
@@ -40,8 +40,8 @@ export default function TrailerSection() {
             width={90}
             height={90}
           />
-          <div className="trailer-tag">Trailer</div>
-          <h2 className="trailer-title">Dungeon Runner</h2>
+          <div className="trailer-tag reveal">Trailer</div>
+          <h2 className="trailer-title reveal">Dungeon Runner</h2>
         </Link>
 
         <Link
@@ -57,8 +57,8 @@ export default function TrailerSection() {
             width={90}
             height={90}
           />
-          <div className="trailer-tag">Trailer</div>
-          <h2 className="trailer-title">Mobile Play</h2>
+          <div className="trailer-tag reveal">Trailer</div>
+          <h2 className="trailer-title reveal">Mobile Play</h2>
         </Link>
       </div>
 
@@ -77,8 +77,8 @@ export default function TrailerSection() {
             width={90}
             height={90}
           />
-          <div className="trailer-tag">Trailer</div>
-          <h2 className="trailer-title">Mobile Play</h2>
+          <div className="trailer-tag reveal">Trailer</div>
+          <h2 className="trailer-title reveal">Mobile Play</h2>
         </Link>
 
         <Link
@@ -94,8 +94,8 @@ export default function TrailerSection() {
             width={90}
             height={90}
           />
-          <div className="trailer-tag">Trailer</div>
-          <h2 className="trailer-title">Dungeon Runner</h2>
+          <div className="trailer-tag reveal">Trailer</div>
+          <h2 className="trailer-title reveal">Dungeon Runner</h2>
         </Link>
       </div>
     </section>

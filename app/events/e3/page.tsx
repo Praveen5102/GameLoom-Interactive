@@ -8,7 +8,7 @@ export default function E3Page() {
         className="event-hero"
         style={{ backgroundImage: 'url("/images/eventsbackground.jpeg")' }}
       >
-        <div className="event-info">
+        <div className="event-info reveal">
           <p>May 19, 2021</p>
           <h1>E3 Expo</h1>
           <div className="event-buttons">
@@ -21,7 +21,7 @@ export default function E3Page() {
           </div>
         </div>
       </div>
-      <div className="event-details">
+      <div className="event-details reveal">
         <h1>About the Event</h1>
         <p>
           The E3 Expo is the world’s premier gaming event, bringing together

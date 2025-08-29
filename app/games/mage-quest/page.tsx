@@ -8,7 +8,7 @@ export default function mage_quest() {
         className="game-hero"
         style={{ backgroundImage: 'url("/images/signupbackground.jpeg")' }}
       >
-        <div className="game-info">
+        <div className="game-info reveal">
           <p>Lorem ipsum dolor sit amet, consec tetur adipiscing elit.</p>
           <h1>Mage Quest</h1>
           <div className="game-buttons">
@@ -28,7 +28,7 @@ export default function mage_quest() {
           </div>
         </div>
       </div>
-      <div className="game-available">
+      <div className="game-available reveal">
         <h3>AVAILABLE ON</h3>
         <div className="available-list">
           <Image
@@ -54,7 +54,7 @@ export default function mage_quest() {
           />
         </div>
       </div>
-      <div className="game-content">
+      <div className="game-content reveal">
         <div className="content-box">
           <h2>Defeat intimidating bosses</h2>
           <p>Lorem ipsum dolor sit amet,consec tetur adipiscing elit.</p>
@@ -68,24 +68,19 @@ export default function mage_quest() {
           <p>Lorem ipsum dolor sit amet,consec tetur adipiscing elit.</p>
         </div>
       </div>
-      <div className="reviews-section">
+      <div className="reviews-section reveal">
         {/* Section Title */}
         <h2 className="reviews-title">WHAT THEY SAY</h2>
 
         {/* Metacritic Highlight */}
         <div className="metacritic-highlight">
           <span className="score">78</span>
-          <Image
-            src="/images/Metacritics Logo.png" // 🔄 replace with actual logo path
-            alt="Metacritic"
-            width={220}
-            height={70}
-          />
+          <div className="metric-logo"></div>
         </div>
 
         {/* Reviews Grid */}
         <div className="reviews-grid">
-          <div className="review-card">
+          <div className="review-card reveal">
             <div className="review-header">
               <span className="score-box">86</span>
               <h3>The Games Machine</h3>
@@ -97,7 +92,7 @@ export default function mage_quest() {
             <span className="review-date">February 12, 2021</span>
           </div>
 
-          <div className="review-card">
+          <div className="review-card reveal">
             <div className="review-header">
               <span className="score-box">90</span>
               <h3>RPG Crew</h3>
@@ -111,7 +106,10 @@ export default function mage_quest() {
         </div>
 
         {/* More Reviews Link */}
-        <Link href="https://www.metacritic.com/" className="more-reviews">
+        <Link
+          href="https://www.metacritic.com/"
+          className="more-reviews reveal"
+        >
           <span>MORE REVIEWS</span>{" "}
           <Image
             src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
@@ -123,7 +121,7 @@ export default function mage_quest() {
         </Link>
       </div>
       <section className="all-games">
-        <div className="all-games-content">
+        <div className="all-games-content reveal">
           <h1>See more games</h1>
           <p>The customer is very important, the customer will be followed</p>
           <Link href="/games" className="games-link">

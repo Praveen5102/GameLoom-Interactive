@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import "../styles/game-post.css";
+
 export default function starfleet() {
   return (
     <div className="game">
@@ -10,7 +11,7 @@ export default function starfleet() {
           backgroundImage: 'url("/images/forgotpasswordbackground.jpeg")',
         }}
       >
-        <div className="game-info">
+        <div className="game-info reveal">
           <p>Lorem ipsum dolor sit amet, consec tetur adipiscing elit.</p>
           <h1>Starfleet</h1>
           <div className="game-buttons">
@@ -30,7 +31,7 @@ export default function starfleet() {
           </div>
         </div>
       </div>
-      <div className="game-available">
+      <div className="game-available reveal">
         <h3>AVAILABLE ON</h3>
         <div className="available-list">
           <Image
@@ -56,7 +57,7 @@ export default function starfleet() {
           />
         </div>
       </div>
-      <div className="game-content">
+      <div className="game-content reveal">
         <div className="content-box">
           <h2>Defeat intimidating bosses</h2>
           <p>Lorem ipsum dolor sit amet,consec tetur adipiscing elit.</p>
@@ -70,43 +71,38 @@ export default function starfleet() {
           <p>Lorem ipsum dolor sit amet,consec tetur adipiscing elit.</p>
         </div>
       </div>
-      <div className="reviews-section">
+      <div className="reviews-section reveal">
         {/* Section Title */}
         <h2 className="reviews-title">WHAT THEY SAY</h2>
 
-        {/* Metacritic Highlight */}
+        {/* Metacritic Highlight - MOVED TO CSS */}
         <div className="metacritic-highlight">
           <span className="score">78</span>
-          <Image
-            src="/images/Metacritics Logo.png" // 🔄 replace with actual logo path
-            alt="Metacritic"
-            width={220}
-            height={70}
-          />
+          <div className="metric-logo"></div>
         </div>
 
         {/* Reviews Grid */}
         <div className="reviews-grid">
-          <div className="review-card">
+          <div className="review-card reveal">
             <div className="review-header">
               <span className="score-box">86</span>
               <h3>The Games Machine</h3>
             </div>
             <p>
-              “Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-              Suspendisse varius enim in eros elementum tristique...”
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Suspendisse varius enim in eros elementum tristique...
             </p>
             <span className="review-date">February 12, 2021</span>
           </div>
 
-          <div className="review-card">
+          <div className="review-card reveal">
             <div className="review-header">
               <span className="score-box">90</span>
               <h3>RPG Crew</h3>
             </div>
             <p>
-              “Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-              Suspendisse varius enim in eros elementum tristique...”
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+              Suspendisse varius enim in eros elementum tristique...
             </p>
             <span className="review-date">December 15, 2020</span>
           </div>
@@ -125,7 +121,7 @@ export default function starfleet() {
         </Link>
       </div>
       <section className="all-games">
-        <div className="all-games-content">
+        <div className="all-games-content reveal">
           <h1>See more games</h1>
           <p>The customer is very important, the customer will be followed</p>
           <Link href="/games" className="games-link">

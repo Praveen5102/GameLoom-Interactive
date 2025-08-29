@@ -3,9 +3,9 @@ import Image from "next/image";
 import "./blog.css";
 export default function Blog() {
   return (
-    <div className="blog-container">
+    <div className="blog-container reveal">
       <h1>Blog</h1>
-      <div className="blog-title">
+      <div className="blog-title reveal">
         <h1>How we designed an open world for our game</h1>
         <p>GAME,PLACES</p>
         <Link
@@ -18,7 +18,7 @@ export default function Blog() {
             alt="Link Arrow"
             width={20}
             height={20}
-            className="button-arrow"
+            className="card-arrow"
           />
         </Link>
       </div>
@@ -27,7 +27,7 @@ export default function Blog() {
         <div className="card-container">
           <div className="card card1">
             <div className="overlay"></div>
-            <div className="card-content">
+            <div className="card-content reveal">
               <h2>Patch 2.3 for game</h2>
               <p>GAME, PATCHES</p>
               <Link href="/blog/patch-2.3" className="button-link">
@@ -37,7 +37,7 @@ export default function Blog() {
                   alt="Link Arrow"
                   width={20}
                   height={20}
-                  className="button-arrow"
+                  className="card-arrow"
                 />
               </Link>
             </div>
@@ -47,7 +47,7 @@ export default function Blog() {
         <div className="card-container">
           <div className="card card2">
             <div className="overlay"></div>
-            <div className="card-content">
+            <div className="card-content reveal">
               <h2>Designers Who Changed the Web</h2>
               <p>GAME, TOURNAMENT</p>
               <Link
@@ -60,7 +60,7 @@ export default function Blog() {
                   alt="Link Arrow"
                   width={20}
                   height={20}
-                  className="button-arrow"
+                  className="card-arrow"
                 />
               </Link>
             </div>
@@ -68,7 +68,7 @@ export default function Blog() {
         </div>
       </div>
       <div className="vertical-card">
-        <div className="vertical-card-content">
+        <div className="vertical-card-content ">
           <Image
             src="/images/blog3.jpeg"
             alt="Vertical Card Image"
@@ -76,7 +76,7 @@ export default function Blog() {
             height={180}
             className="vertical-image"
           />
-          <div className="vertical-card-content-text">
+          <div className="vertical-card-content-text reveal">
             <h2>7 Ways To Imporve Website Usability And Accessibility</h2>
             <p>TECHNOLOGY, PLAY, TOURNAMENT</p>
             <Link
@@ -102,7 +102,7 @@ export default function Blog() {
             height={180}
             className="vertical-image"
           />
-          <div className="vertical-card-content-text">
+          <div className="vertical-card-content-text reveal">
             <h2>How to improve Web Design Process</h2>
             <p>GAME,TOURNAMENT</p>
             <Link

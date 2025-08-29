@@ -3,9 +3,9 @@ import Image from "next/image";
 import "./job.css";
 export default function JobsPage() {
   return (
-    <div className="jobs-page">
+    <div className="jobs-page reveal">
       <h1>Jobs</h1>
-      <div className="job-posts">
+      <div className="job-posts reveal">
         <h2>Game Designer</h2>
         <p>GAME DESIGN, STARFLEET</p>
         <Link href="/job-post/game-designer" className="read-more-link">
@@ -19,7 +19,7 @@ export default function JobsPage() {
           />
         </Link>
       </div>
-      <div className="job-posts">
+      <div className="job-posts reveal">
         <h2>Art Lead</h2>
         <p>ART, MAGE QUEST</p>
         <Link href="/job-post/game-designer">
@@ -33,7 +33,7 @@ export default function JobsPage() {
           />
         </Link>
       </div>
-      <div className="job-posts">
+      <div className="job-posts reveal">
         <h2>Game Designer</h2>
         <p>GAME DESIGN, STARFLEET</p>
         <Link href="/job-post/game-designer">

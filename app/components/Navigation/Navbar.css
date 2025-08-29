@@ -80,12 +80,10 @@ body {
   border: none;
   cursor: none;
 }
-
 .game-type-button-arrow {
-  transition: transform 0.2s ease;
-}
-.game-type-button-arrow.rotated {
-  transform: rotate(180deg);
+  filter: brightness(0) saturate(100%) invert(65%) sepia(10%) saturate(400%)
+    hue-rotate(230deg) brightness(95%) contrast(90%);
+  transition: transform 0.3s ease;
 }
 
 /* Mega Dropdown Full Width */

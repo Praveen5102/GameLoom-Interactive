@@ -8,7 +8,7 @@ export default function MageQuestPage() {
         className="event-hero"
         style={{ backgroundImage: 'url("/images/eventbackground3.jpeg")' }}
       >
-        <div className="event-info">
+        <div className="event-info reveal">
           <p>February 22, 2021</p>
           <h1>Mage Quest Tournament</h1>
           <div className="event-buttons">
@@ -21,7 +21,7 @@ export default function MageQuestPage() {
           </div>
         </div>
       </div>
-      <div className="event-details">
+      <div className="event-details reveal">
         <h1>About the Event</h1>
         <p>
           Step into the mystical world of Mage Quest in this thrilling

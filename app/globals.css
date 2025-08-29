@@ -1,3 +1,27 @@
+/* Slide-up animation */
+@keyframes slideUp {
+  from {
+    transform: translateY(80px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Initial hidden state */
+.reveal {
+  opacity: 0;
+  transform: translateY(80px);
+  transition: all 0.8s ease-out;
+}
+
+/* Triggered state */
+.reveal.active {
+  animation: slideUp 0.8s ease-out forwards;
+}
+
 body.dark {
   background-color: #251d3e;
   color: white;
@@ -11,6 +35,17 @@ body.dark {
   font-family: "Inter", sans-serif;
   padding-top: 90px;
   .more-reviews {
+    color: white;
+  }
+  .white-text-button {
+    color: white;
+  }
+  .game-type-button-arrow {
+    filter: brightness(0) saturate(100%) invert(65%) sepia(10%) saturate(400%)
+      hue-rotate(230deg) brightness(95%) contrast(90%);
+    transition: transform 0.3s ease;
+  }
+  .vertical-link {
     color: white;
   }
 }
@@ -60,10 +95,6 @@ body.light {
   .close-button {
     color: #805de4;
     cursor: none;
-  }
-  .game-type-button-arrow {
-    color: rgb(171, 44, 44); /* text arrow will become black */
-    transition: transform 0.2s ease;
   }
   .footer {
     color: black;
@@ -128,7 +159,6 @@ body.light {
   }
   .container {
     background-color: white;
-    color: black;
   }
   .text-container .event {
     background-color: #805de4;
@@ -264,5 +294,23 @@ body.light {
   }
   .license-page {
     background-color: #eeecf4;
+  }
+  .utility-logo {
+    filter: brightness(0) saturate(100%) invert(21%) sepia(98%) saturate(7436%)
+      hue-rotate(261deg) brightness(88%) contrast(103%);
+  }
+  .white-text-button {
+    color: black;
+  }
+  .metric-logo {
+    width: 264px;
+    height: 62px;
+    background-image: url("/images/Metacritic_Logo.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+  }
+  .vertical-link {
+    color: black;
   }
 }

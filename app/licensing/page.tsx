@@ -4,7 +4,7 @@ import "./Licenses.css";
 export default function Licenses() {
   return (
     <section className="license-page">
-      <div className="license-content">
+      <div className="license-content reveal">
         {/* Page Title */}
         <h1>Licenses</h1>
         <p>
@@ -17,7 +17,7 @@ export default function Licenses() {
             Icons Section
         ====================== */}
         <div className="license-section">
-          <div className="license-section-text">
+          <div className="license-section-text reveal">
             <h2>Icons</h2>
             <p>
               These icons were created by <a href="#">Daywork</a> and are free
@@ -56,7 +56,7 @@ export default function Licenses() {
             Images Section
         ====================== */}
         <div className="license-section">
-          <div className="license-section-text">
+          <div className="license-section-text reveal">
             <h2>Images</h2>
             <p>
               Juniper uses royalty-free images found on{" "}
@@ -96,7 +96,7 @@ export default function Licenses() {
             Illustrations Section
         ====================== */}
         <div className="license-section">
-          <div className="license-section-text">
+          <div className="license-section-text reveal">
             <h2>Illustrations</h2>
             <p>Custom illustrations created specifically for this template.</p>
           </div>
@@ -120,7 +120,7 @@ export default function Licenses() {
             Typography Section
         ====================== */}
         <div className="license-section">
-          <div className="license-section-text">
+          <div className="license-section-text reveal">
             <h2>Typography</h2>
             <p>
               Juniper uses fonts from{" "}
@@ -131,7 +131,7 @@ export default function Licenses() {
             </p>
           </div>
           <div className="license-section-media license-typography">
-            <div className="font-preview">Aa</div>
+            <div className="font-preview reveal">Aa</div>
             <p>Inter</p>
           </div>
         </div>

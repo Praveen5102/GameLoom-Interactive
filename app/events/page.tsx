@@ -7,7 +7,7 @@ export default function EventsPage() {
     <>
       {/* Hero Section */}
       <div className="utility-image-container">
-        <div className="container">
+        <div className="container reveal">
           <h1>Events</h1>
           <p>The customer is very important, the customer will be followed</p>
         </div>
@@ -15,7 +15,7 @@ export default function EventsPage() {
 
       {/* Coming Up Section */}
       <div className="image-container">
-        <div className="text-container">
+        <div className="text-container reveal">
           <h1>Coming up</h1>
           <Link href="/press" className="event">
             WATCH PAST EVENTS
@@ -28,7 +28,7 @@ export default function EventsPage() {
           <div className="card-container">
             <div className="card card1">
               <div className="overlay"></div>
-              <div className="card-content">
+              <div className="card-content reveal">
                 <h2>E3</h2>
                 <p>5.19.2021</p>
                 <Link href="/events/e3" className="button-link">
@@ -38,7 +38,7 @@ export default function EventsPage() {
                     alt="Link Arrow"
                     width={20}
                     height={20}
-                    className="button-arrow"
+                    className="card-arrow"
                   />
                 </Link>
               </div>
@@ -49,7 +49,7 @@ export default function EventsPage() {
           <div className="card-container">
             <div className="card card2">
               <div className="overlay"></div>
-              <div className="card-content">
+              <div className="card-content reveal">
                 <h2>Global Open Tournament</h2>
                 <p>3.18.2021</p>
                 <Link
@@ -62,7 +62,7 @@ export default function EventsPage() {
                     alt="Link Arrow"
                     width={20}
                     height={20}
-                    className="button-arrow"
+                    className="card-arrow"
                   />
                 </Link>
               </div>
@@ -73,7 +73,7 @@ export default function EventsPage() {
           <div className="card-container">
             <div className="card card3">
               <div className="overlay"></div>
-              <div className="card-content">
+              <div className="card-content reveal">
                 <h2>Mage Quest Tournament</h2>
                 <p>2.22.2021</p>
                 <Link
@@ -86,7 +86,7 @@ export default function EventsPage() {
                     alt="Link Arrow"
                     width={20}
                     height={20}
-                    className="button-arrow"
+                    className="card-arrow"
                   />
                 </Link>
               </div>
@@ -95,7 +95,7 @@ export default function EventsPage() {
         </div>
       </div>
       <div className="newsletter">
-        <div className="newsletter-content">
+        <div className="newsletter-content reveal">
           <p>NEWSLETTER</p>
           <h2>Stay on top of upcoming events</h2>
           <input

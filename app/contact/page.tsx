@@ -5,7 +5,7 @@ export default function ContactPage() {
     <div className="contact-wrapper">
       <div className="contact-container">
         <div className="contact-box">
-          <div className="contact-card">
+          <div className="contact-card reveal">
             <h1>Contact</h1>
 
             <div className="contact-form-block">

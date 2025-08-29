@@ -18,7 +18,7 @@ export default function GamesPage() {
             playsInline
           />
         </div>
-        <div className="games-header-content">
+        <div className="games-header-content reveal">
           <p>LATEST RELEASE</p>
           <h1>MAGE QUEST</h1>
           <Link href="https://store.steampowered.com/" className="play-button">
@@ -30,7 +30,7 @@ export default function GamesPage() {
       {/* ===== Games Section ===== */}
       <div className="games-list">
         <div className="game-types-container">
-          <div className="game-types-header">
+          <div className="game-types-header reveal">
             <h1>Discover our games</h1>
             <Link href="/media" className="game-types-link">
               SEE ALL GAMES
@@ -42,7 +42,7 @@ export default function GamesPage() {
             <div className="game-type-card-wrapper">
               <div className="game-type-card game-type-rpg">
                 <div className="game-type-overlay"></div>
-                <div className="game-type-content">
+                <div className="game-type-content reveal">
                   <h2>Mage Quest</h2>
                   <p>Immersive story-driven experiences.</p>
                   <Link href="/games/mage-quest" className="game-type-button">
@@ -52,7 +52,7 @@ export default function GamesPage() {
                       alt="Explore RPG"
                       width={20}
                       height={20}
-                      className="game-type-button-arrow"
+                      className="card-arrow"
                     />
                   </Link>
                 </div>
@@ -63,7 +63,7 @@ export default function GamesPage() {
             <div className="game-type-card-wrapper">
               <div className="game-type-card game-type-shooter">
                 <div className="game-type-overlay"></div>
-                <div className="game-type-content">
+                <div className="game-type-content reveal">
                   <h2>Starfleet</h2>
                   <p>Fast-paced competitive gameplay.</p>
                   <Link href="/games/starfleet" className="game-type-button">
@@ -73,7 +73,7 @@ export default function GamesPage() {
                       alt="Explore Shooter"
                       width={20}
                       height={20}
-                      className="game-type-button-arrow"
+                      className="card-arrow"
                     />
                   </Link>
                 </div>
@@ -84,7 +84,7 @@ export default function GamesPage() {
             <div className="game-type-card-wrapper">
               <div className="game-type-card game-type-adventure">
                 <div className="game-type-overlay"></div>
-                <div className="game-type-content">
+                <div className="game-type-content reveal">
                   <h2>Dungeon Runner</h2>
                   <p>Discover new worlds and challenges.</p>
                   <Link
@@ -97,7 +97,7 @@ export default function GamesPage() {
                       alt="Explore Adventure"
                       width={20}
                       height={20}
-                      className="game-type-button-arrow"
+                      className="card-arrow"
                     />
                   </Link>
                 </div>
@@ -119,7 +119,7 @@ export default function GamesPage() {
           />
         </div>
         <div className="promo-card">
-          <div className="promo-content">
+          <div className="promo-content reveal">
             <h2>Join the fight</h2>
             <p>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit.
@@ -139,7 +139,7 @@ export default function GamesPage() {
                   alt="Arrow"
                   width={20}
                   height={20}
-                  className="button-arrow"
+                  className="card-arrow"
                 />
               </Link>
             </div>
@@ -149,7 +149,7 @@ export default function GamesPage() {
 
       {/* ===== Blogs Section ===== */}
       <div className="blogs-section">
-        <div className="game-types-header">
+        <div className="game-types-header reveal">
           <h1>What&apos;s happening</h1>
           <Link href="/blog" className="game-types-link">
             SEE MORE
@@ -160,7 +160,7 @@ export default function GamesPage() {
           <div className="game-type-card-wrapper1">
             <div className="game-type-card game-blog2">
               <div className="game-type-overlay"></div>
-              <div className="game-type-content">
+              <div className="game-type-content reveal">
                 <h2>How to improve Web Design Process</h2>
                 <p>
                   Repellat doloribus est. Culpa et autem placeat. Vero
@@ -176,7 +176,7 @@ export default function GamesPage() {
                     alt="Explore RPG"
                     width={20}
                     height={20}
-                    className="game-type-button-arrow"
+                    className="card-arrow"
                   />
                 </Link>
               </div>
@@ -187,7 +187,7 @@ export default function GamesPage() {
           <div className="game-type-card-wrapper1">
             <div className="game-type-card game-blog1">
               <div className="game-type-overlay"></div>
-              <div className="game-type-content">
+              <div className="game-type-content reveal">
                 <h2>7 Ways To Improve Website Usability</h2>
                 <p>
                   Sit nihil officia sunt et placeat tempore quae rem. Distinctio
@@ -203,7 +203,7 @@ export default function GamesPage() {
                     alt="Explore RPG"
                     width={20}
                     height={20}
-                    className="game-type-button-arrow"
+                    className="card-arrow"
                   />
                 </Link>
               </div>
@@ -214,12 +214,12 @@ export default function GamesPage() {
 
       {/* ===== Newsletter Section ===== */}
       <div className="last-section">
-        <div className="news-section">
+        <div className="news-section reveal">
           <h2>SIGN UP TO THE</h2>
           <h1>Newsletter</h1>
           <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
 
-          <form className="form">
+          <form className="form reveal">
             <input
               className="contact-input"
               maxLength={256}

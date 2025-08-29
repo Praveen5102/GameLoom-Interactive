@@ -5,11 +5,11 @@ export default function AboutPage() {
   return (
     <div className="about-page">
       <div className="about-container">
-        <div className="text-container">
+        <div className="text-container reveal">
           <h1>About us</h1>
         </div>
       </div>
-      <div className="about-content">
+      <div className="about-content reveal">
         <h2>OUR PHILOSOPHY</h2>
         <h1>Craft fun</h1>
         <p>
@@ -22,7 +22,7 @@ export default function AboutPage() {
       </div>
       <section className="values-block">
         <div className="values-content">
-          <h1 className="values-title">Our Values</h1>
+          <h1 className="values-title reveal">Our Values</h1>
 
           <div className="values-grid">
             {/* Card 1 */}
@@ -34,7 +34,7 @@ export default function AboutPage() {
                 height={97}
                 className="value-icon"
               />
-              <div className="text-content">
+              <div className="text-content reveal">
                 <h2>Play with the team</h2>
                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
               </div>
@@ -49,7 +49,7 @@ export default function AboutPage() {
                 height={97}
                 className="value-icon"
               />
-              <div className="text-content">
+              <div className="text-content reveal">
                 <h2>Play Games</h2>
                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
               </div>
@@ -64,7 +64,7 @@ export default function AboutPage() {
                 height={97}
                 className="value-icon"
               />
-              <div className="text-content">
+              <div className="text-content reveal">
                 <h2>Be Curious</h2>
                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
               </div>
@@ -74,7 +74,7 @@ export default function AboutPage() {
       </section>
 
       <section className="careers-block">
-        <div className="careers-content">
+        <div className="careers-content reveal">
           <h1>Join the family</h1>
           <p>The customer is very important, the customer will be followed</p>
           <Link href="/careers" className="careers-link">
