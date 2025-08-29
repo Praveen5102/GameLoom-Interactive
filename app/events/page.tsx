@@ -26,71 +26,70 @@ export default function EventsPage() {
         <div className="cards-wrapper">
           {/* Card 1 */}
           <div className="card-container">
-            <div className="card card1">
-              <div className="overlay"></div>
-              <div className="card-content reveal">
-                <h2>E3</h2>
-                <p>5.19.2021</p>
-                <Link href="/events/e3" className="button-link">
-                  <span>LEARN MORE</span>
-                  <Image
-                    src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
-                    alt="Link Arrow"
-                    width={20}
-                    height={20}
-                    className="card-arrow"
-                  />
-                </Link>
+            <Link href="/events/e3" className="card-link">
+              <div className="card card1">
+                <div className="overlay"></div>
+                <div className="card-content reveal">
+                  <h2>E3</h2>
+                  <p>5.19.2021</p>
+                  <span className="button-link">
+                    <span>LEARN MORE</span>
+                    <Image
+                      src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                      alt="Link Arrow"
+                      width={20}
+                      height={20}
+                      className="card-arrow"
+                    />
+                  </span>
+                </div>
               </div>
-            </div>
+            </Link>
           </div>
-
           {/* Card 2 */}
           <div className="card-container">
-            <div className="card card2">
-              <div className="overlay"></div>
-              <div className="card-content reveal">
-                <h2>Global Open Tournament</h2>
-                <p>3.18.2021</p>
-                <Link
-                  href="/events/global-open-tournament"
-                  className="button-link"
-                >
-                  <span>LEARN MORE</span>
-                  <Image
-                    src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
-                    alt="Link Arrow"
-                    width={20}
-                    height={20}
-                    className="card-arrow"
-                  />
-                </Link>
+            <Link href="/events/global-open-tournament" className="card-link">
+              <div className="card card2">
+                <div className="overlay"></div>
+                <div className="card-content reveal">
+                  <h2>Global Open Tournament</h2>
+                  <p>3.18.2021</p>
+                  <span className="button-link">
+                    <span>LEARN MORE</span>
+                    <Image
+                      src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                      alt="Link Arrow"
+                      width={20}
+                      height={20}
+                      className="card-arrow"
+                    />
+                  </span>
+                </div>
               </div>
-            </div>
+            </Link>
           </div>
 
           {/* Card 3 */}
           <div className="card-container">
-            <div className="card card3">
-              <div className="overlay"></div>
-              <div className="card-content reveal">
-                <h2>Mage Quest Tournament</h2>
-                <p>2.22.2021</p>
-                <Link
-                  href="/events/mage-quest-tournament"
-                  className="button-link"
-                >
-                  <span>LEARN MORE</span>
-                  <Image
-                    src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
-                    alt="Link Arrow"
-                    width={20}
-                    height={20}
-                    className="card-arrow"
-                  />
-                </Link>
+            <Link href="/events/mage-quest-tournament" className="card-link">
+              <div className="card card3">
+                <div className="overlay"></div>
+                <div className="card-content reveal">
+                  <h2>Mage Quest Tournament</h2>
+                  <p>2.22.2021</p>
+                  <span className="button-link">
+                    <span>LEARN MORE</span>
+                    <Image
+                      src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                      alt="Link Arrow"
+                      width={20}
+                      height={20}
+                      className="card-arrow"
+                    />
+                  </span>
+                </div>
               </div>
-            </div>
+            </Link>
           </div>
         </div>
       </div>

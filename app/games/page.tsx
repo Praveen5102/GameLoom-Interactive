@@ -40,68 +40,71 @@ export default function GamesPage() {
           <div className="game-types-cards">
             {/* RPG Card */}
             <div className="game-type-card-wrapper">
-              <div className="game-type-card game-type-rpg">
-                <div className="game-type-overlay"></div>
-                <div className="game-type-content reveal">
-                  <h2>Mage Quest</h2>
-                  <p>Immersive story-driven experiences.</p>
-                  <Link href="/games/mage-quest" className="game-type-button">
-                    SEE MORE
-                    <Image
-                      src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
-                      alt="Explore RPG"
-                      width={20}
-                      height={20}
-                      className="card-arrow"
-                    />
-                  </Link>
+              <Link href="/games/mage-quest" className="card-link">
+                <div className="game-type-card game-type-rpg">
+                  <div className="game-type-overlay"></div>
+                  <div className="game-type-content reveal">
+                    <h2>Mage Quest</h2>
+                    <p>Immersive story-driven experiences.</p>
+                    <span className="button-link">
+                      <span>LEARN MORE</span>
+                      <Image
+                        src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                        alt="Link Arrow"
+                        width={20}
+                        height={20}
+                        className="card-arrow"
+                      />
+                    </span>
+                  </div>
                 </div>
-              </div>
+              </Link>
             </div>
 
             {/* Shooter Card */}
             <div className="game-type-card-wrapper">
-              <div className="game-type-card game-type-shooter">
-                <div className="game-type-overlay"></div>
-                <div className="game-type-content reveal">
-                  <h2>Starfleet</h2>
-                  <p>Fast-paced competitive gameplay.</p>
-                  <Link href="/games/starfleet" className="game-type-button">
-                    SEE MORE
-                    <Image
-                      src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
-                      alt="Explore Shooter"
-                      width={20}
-                      height={20}
-                      className="card-arrow"
-                    />
-                  </Link>
+              <Link href="/games/starfleet" className="card-link">
+                <div className="game-type-card game-type-shooter">
+                  <div className="game-type-overlay"></div>
+                  <div className="game-type-content reveal">
+                    <h2>Starfleet</h2>
+                    <p>Fast-paced competitive gameplay.</p>
+                    <span className="button-link">
+                      <span>LEARN MORE</span>
+                      <Image
+                        src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                        alt="Link Arrow"
+                        width={20}
+                        height={20}
+                        className="card-arrow"
+                      />
+                    </span>
+                  </div>
                 </div>
-              </div>
+              </Link>
             </div>
 
             {/* Adventure Card */}
             <div className="game-type-card-wrapper">
-              <div className="game-type-card game-type-adventure">
-                <div className="game-type-overlay"></div>
-                <div className="game-type-content reveal">
-                  <h2>Dungeon Runner</h2>
-                  <p>Discover new worlds and challenges.</p>
-                  <Link
-                    href="/games/dungeon-runner"
-                    className="game-type-button"
-                  >
-                    SEE MORE
-                    <Image
-                      src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
-                      alt="Explore Adventure"
-                      width={20}
-                      height={20}
-                      className="card-arrow"
-                    />
-                  </Link>
+              <Link href="/games/dungeon-runner" className="card-link">
+                <div className="game-type-card game-type-adventure">
+                  <div className="game-type-overlay"></div>
+                  <div className="game-type-content reveal">
+                    <h2>Dungeon Runner</h2>
+                    <p>Discover new worlds and challenges.</p>
+                    <span className="button-link">
+                      <span>LEARN MORE</span>
+                      <Image
+                        src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                        alt="Link Arrow"
+                        width={20}
+                        height={20}
+                        className="card-arrow"
+                      />
+                    </span>
+                  </div>
                 </div>
-              </div>
+              </Link>
             </div>
           </div>
         </div>
@@ -158,56 +161,57 @@ export default function GamesPage() {
         <div className="game-types-cards">
           {/* Blog Card 1 */}
           <div className="game-type-card-wrapper1">
-            <div className="game-type-card game-blog2">
-              <div className="game-type-overlay"></div>
-              <div className="game-type-content reveal">
-                <h2>How to improve Web Design Process</h2>
-                <p>
-                  Repellat doloribus est. Culpa et autem placeat. Vero
-                  architecto sit.
-                </p>
-                <Link
-                  href="/blog/how-to-improve-web-design-process"
-                  className="game-type-button"
-                >
-                  READ MORE
-                  <Image
-                    src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
-                    alt="Explore RPG"
-                    width={20}
-                    height={20}
-                    className="card-arrow"
-                  />
-                </Link>
+            <Link
+              href="/blog/how-to-improve-web-design-process"
+              className="card-link"
+            >
+              <div className="game-type-card game-blog2">
+                <div className="game-type-overlay"></div>
+                <div className="game-type-content reveal">
+                  <h2>How to improve Web Design Process</h2>
+                  <p>
+                    Repellat doloribus est. Culpa et autem placeat. Vero
+                    architecto sit.
+                  </p>
+                  <span className="button-link">
+                    <span>READ MORE</span>
+                    <Image
+                      src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                      alt="Link Arrow"
+                      width={20}
+                      height={20}
+                      className="card-arrow"
+                    />
+                  </span>
+                </div>
               </div>
-            </div>
+            </Link>
           </div>
 
           {/* Blog Card 2 */}
           <div className="game-type-card-wrapper1">
-            <div className="game-type-card game-blog1">
-              <div className="game-type-overlay"></div>
-              <div className="game-type-content reveal">
-                <h2>7 Ways To Improve Website Usability</h2>
-                <p>
-                  Sit nihil officia sunt et placeat tempore quae rem. Distinctio
-                  velit at ut at odit nihil aut tempore.
-                </p>
-                <Link
-                  href="/blog/7-ways-to-improve-website"
-                  className="game-type-button"
-                >
-                  READ MORE
-                  <Image
-                    src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
-                    alt="Explore RPG"
-                    width={20}
-                    height={20}
-                    className="card-arrow"
-                  />
-                </Link>
+            <Link href="/blog/7-ways-to-improve-website" className="card-link">
+              <div className="game-type-card game-blog1">
+                <div className="game-type-overlay"></div>
+                <div className="game-type-content reveal">
+                  <h2>7 Ways To Improve Website Usability</h2>
+                  <p>
+                    Sit nihil officia sunt et placeat tempore quae rem.
+                    Distinctio velit at ut at odit nihil aut tempore.
+                  </p>
+                  <span className="button-link">
+                    <span>READ MORE</span>
+                    <Image
+                      src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                      alt="Link Arrow"
+                      width={20}
+                      height={20}
+                      className="card-arrow"
+                    />
+                  </span>
+                </div>
               </div>
-            </div>
+            </Link>
           </div>
         </div>
       </div>

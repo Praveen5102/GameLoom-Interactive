@@ -4,18 +4,31 @@
   background-position: right;
   background-repeat: no-repeat;
   position: relative;
-  min-height: 100vh;
+  min-height: 120vh;
   width: 100%;
+  max-width: 100vw;
   padding: 100px 50px 0;
   box-sizing: border-box;
   overflow-x: hidden;
+  cursor: none;
 }
 
 /* Blog title (top left) */
 .blog-container > h1 {
   font-size: 72px;
-  font-weight: 700;
-  margin: 20px 0 40px 14%; /* reduced bottom gap */
+  font-weight: 900;
+  letter-spacing: -3px;
+  margin: 20px 0 40px 14%;
+  cursor: none;
+}
+
+.blog-card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  width: 100%;
+  margin-bottom: 40px;
+  cursor: none;
 }
 
 /* Blog card */
@@ -25,19 +38,18 @@
   background-size: cover;
   background-position: center;
   border-radius: 12px;
-  width: 70%;
-  max-width: 1000px;
+  width: min(70%, 1000px);
+  max-width: calc(100vw - 100px);
   height: 420px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
   padding: 30px;
-  margin-left: 150px;
+  margin-left: 14%;
   color: #fff;
   overflow: hidden;
   transition: transform 0.4s ease, box-shadow 0.4s ease;
-  margin-bottom: 50px;
-  margin-left: 14%;
+  cursor: none;
 }
 
 /* Hover lift animation */
@@ -54,7 +66,7 @@
   background: linear-gradient(
     to top,
     rgba(26, 20, 51, 0.9) 0%,
-    /* deep merge with background */ rgba(0, 0, 0, 0.5) 40%,
+    rgba(0, 0, 0, 0.5) 40%,
     transparent 70%
   );
   z-index: 1;
@@ -66,7 +78,7 @@
   background: linear-gradient(
     to top,
     rgba(26, 20, 51, 1) 0%,
-    /* stronger merge effect */ rgba(0, 0, 0, 0.6) 40%,
+    rgba(0, 0, 0, 0.6) 40%,
     transparent 70%
   );
 }
@@ -74,10 +86,11 @@
 .blog-title h1 {
   position: relative;
   z-index: 2;
-  font-size: 42px;
+  font-size: 72px;
   letter-spacing: -3px;
   font-weight: 800;
   margin: 0 0 15px 0;
+  cursor: none;
 }
 
 .blog-title p {
@@ -87,9 +100,10 @@
   font-weight: 500;
   margin: 0 0 20px 0;
   opacity: 0.85;
+  cursor: none;
 }
 
-.blog-link {
+.blog-link-button {
   position: relative;
   z-index: 2;
   display: inline-flex;
@@ -104,24 +118,23 @@
   cursor: none;
 }
 
-.blog-link:hover {
+.blog-link-button:hover {
   opacity: 0.8;
 }
 
-.button-arrow {
-  filter: brightness(0) invert(1);
-}
 .cards-wrapper {
   display: flex;
   flex-wrap: wrap;
   gap: 50px;
   justify-content: center;
-  max-width: 1200px;
+  max-width: min(1200px, calc(100vw - 100px));
   margin: 0 auto;
   width: 100%;
+  cursor: none;
 }
+
 .card-container {
-  flex: 1 1 calc(33.333% - 32px); /* 3 per row desktop */
+  flex: 1 1 calc(33.333% - 32px);
   min-width: 280px;
   max-width: 490px;
   position: relative;
@@ -130,6 +143,16 @@
   display: flex;
   justify-content: center;
   align-items: stretch;
+  cursor: none;
+}
+
+.card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  width: 100%;
+  height: 100%;
+  cursor: none;
 }
 
 .card {
@@ -148,6 +171,7 @@
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   margin-bottom: 50px;
 }
+
 .card:hover {
   transform: translateY(-8px);
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6);
@@ -162,7 +186,7 @@
   background: linear-gradient(
     to top,
     #251d3e 0%,
-    /* exact page background */ rgba(37, 29, 62, 0.95) 20%,
+    rgba(37, 29, 62, 0.95) 20%,
     rgba(37, 29, 62, 0.6) 40%,
     rgba(37, 29, 62, 0.3) 70%,
     rgba(37, 29, 62, 0) 100%
@@ -170,22 +194,25 @@
   z-index: 1;
   pointer-events: none;
 }
+
 .card .card-content {
   position: relative;
   z-index: 2;
   gap: 16px;
   padding: 24px;
   text-align: left;
+  cursor: none;
 }
 
 .card h2 {
   font-family: "Inter", sans-serif;
-  font-size: 36px;
+  font-size: 48px;
   font-weight: 800;
   margin: 0 0 8px;
   letter-spacing: -3px;
   line-height: 145%;
   color: #fff;
+  cursor: none;
 }
 
 .card p {
@@ -194,6 +221,7 @@
   color: #ccc;
   line-height: 145%;
   margin: 0 0 20px;
+  cursor: none;
 }
 
 .button-link {
@@ -215,12 +243,20 @@
   color: #8772bf;
 }
 
-.button-arrow {
+.card-arrow {
   filter: brightness(0) invert(1);
+  transition: transform 0.3s ease;
+  cursor: none;
 }
 
-.button-link:hover .button-arrow {
+.button-link:hover .card-arrow {
   transform: translateX(5px);
+}
+
+.button-arrow {
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s ease;
+  cursor: none;
 }
 
 /* Unique Backgrounds */
@@ -232,17 +268,28 @@
   background-image: url("/images/blog2.jpeg");
 }
 
+.vertical-card {
+  cursor: none;
+}
+
 .vertical-card-content {
   display: flex;
-  flex-direction: row; /* evenly spread left & right */
+  flex-direction: row;
   align-items: center;
   gap: 20px;
-
-  /* Alignment fix */
-  max-width: 1200px;
+  max-width: min(1200px, calc(100vw - 100px));
   margin-left: 9%;
-  margin-bottom: 40px; /* centered, no hardcoded 14% */
-  padding: 0 5vw; /* responsive side padding */
+  margin-bottom: 40px;
+  padding: 0 20px;
+  cursor: none;
+}
+
+.vertical-image {
+  cursor: none;
+}
+
+.vertical-card-content-text {
+  cursor: none;
 }
 
 .vertical-card-content h2 {
@@ -252,23 +299,23 @@
   margin: 0 0 8px;
   letter-spacing: -3px;
   line-height: 145%;
+  cursor: none;
 }
 
 .vertical-card-content p {
   font-size: 18px;
   font-weight: 400;
-
   line-height: 145%;
   margin: 0 0 20px;
+  cursor: none;
 }
 
-.vertical-card-content .vertical-link {
+.vertical-link {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   font-size: 18px;
   font-weight: 400;
-
   border-radius: 4px;
   letter-spacing: 0.5px;
   text-decoration: none;
@@ -277,78 +324,97 @@
   cursor: none;
 }
 
-.vertical-card-content .vertical-link:hover {
+.vertical-link:hover {
   color: #8772bf;
 }
 
-.vertical-card-content .button-arrow {
-  color: white;
-  transition: transform 0.3s ease;
-}
-
-.vertical-card-content .vertical-link:hover .button-arrow {
+.vertical-link:hover .button-arrow {
   transform: translateX(5px);
 }
+
 /* Responsive styles for tablet and mobile */
 @media (max-width: 1024px) {
   .blog-container {
     padding: 60px 20px 0;
     background-size: 400px;
     background-position: top right;
+    cursor: none;
   }
+
   .blog-container > h1 {
     font-size: 48px;
     margin-top: 10%;
     margin-left: 6%;
     margin-bottom: 28px;
+    cursor: none;
   }
+
   .blog-title {
     width: 90%;
     height: 320px;
     padding: 20px;
     margin-left: 6%;
     margin-bottom: 32px;
+    cursor: none;
   }
+
   .blog-title h1 {
     font-size: 28px;
     letter-spacing: -1px;
+    cursor: none;
   }
+
   .blog-title p {
     font-size: 14px;
+    cursor: none;
   }
+
   .cards-wrapper {
     gap: 28px;
     max-width: 98vw;
+    cursor: none;
   }
+
   .card-container {
     flex: 1 1 100%;
     min-width: 220px;
     max-width: 100%;
+    cursor: none;
   }
+
   .card {
     height: 340px;
     margin-bottom: 32px;
+    cursor: none;
   }
+
   .card h2,
   .vertical-card-content h2 {
     font-size: 24px;
     letter-spacing: -2px;
+    cursor: none;
   }
+
   .card p,
   .vertical-card-content p {
     font-size: 14px;
     margin-bottom: 12px;
+    cursor: none;
   }
+
   .button-link,
-  .vertical-card-content .vertical-link {
+  .vertical-link {
     font-size: 14px;
+    cursor: none;
   }
+
   .vertical-card-content {
     flex-direction: column;
     align-items: flex-start;
     gap: 10px;
     margin-left: 0;
     padding: 0 2vw;
+    cursor: none;
   }
 }
 
@@ -358,60 +424,82 @@
     background-size: 180px;
     background-position: 98% 0;
     min-height: unset;
+    cursor: none;
   }
+
   .blog-container > h1 {
     font-size: 28px;
     margin-left: 0;
     margin-top: 20%;
     margin-bottom: 18px;
+    cursor: none;
   }
+
   .blog-title {
     width: 100%;
     height: 180px;
     padding: 10px;
     margin-left: 0;
     margin-bottom: 18px;
+    cursor: none;
   }
+
   .blog-title h1 {
     font-size: 18px;
     margin-bottom: 8px;
     letter-spacing: 0;
+    cursor: none;
   }
+
   .blog-title p {
     font-size: 11px;
     margin-bottom: 10px;
+    cursor: none;
   }
+
   .cards-wrapper {
     flex-direction: column;
     gap: 16px;
     padding: 0;
+    cursor: none;
   }
+
   .card-container {
     min-width: 100%;
     max-width: 100%;
     margin: 0;
+    cursor: none;
   }
+
   .card {
     height: 180px;
     margin-bottom: 16px;
     letter-spacing: -1px;
+    cursor: none;
   }
+
   .card h2,
   .vertical-card-content h2 {
     font-size: 16px;
     letter-spacing: 0;
     margin-bottom: 4px;
+    cursor: none;
   }
+
   .card p,
   .vertical-card-content p {
     font-size: 11px;
     margin-bottom: 8px;
+    cursor: none;
   }
+
   .button-link,
-  .vertical-card-content .vertical-link {
+  .vertical-link {
     font-size: 11px;
     gap: 3px;
+    cursor: none;
   }
+
   .vertical-card-content {
     flex-direction: column;
     align-items: flex-start;
@@ -419,5 +507,6 @@
     margin-left: 0;
     padding: 0 2vw;
     margin-bottom: 16px;
+    cursor: none;
   }
 }
