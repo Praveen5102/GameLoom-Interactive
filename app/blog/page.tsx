@@ -19,8 +19,8 @@ export default function Blog() {
             <Image
               src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
               alt="Link Arrow"
-              width={20}
-              height={20}
+              width={15}
+              height={15}
               className="card-arrow"
             />
           </div>
@@ -41,8 +41,8 @@ export default function Blog() {
                   <Image
                     src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
                     alt="Link Arrow"
-                    width={20}
-                    height={20}
+                    width={15}
+                    height={15}
                     className="card-arrow"
                   />
                 </span>
@@ -67,8 +67,8 @@ export default function Blog() {
                   <Image
                     src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
                     alt="Link Arrow"
-                    width={20}
-                    height={20}
+                    width={15}
+                    height={15}
                     className="card-arrow"
                   />
                 </span>
@@ -98,8 +98,8 @@ export default function Blog() {
               <Image
                 src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
                 alt="Link Arrow"
-                width={20}
-                height={20}
+                width={15}
+                height={15}
                 className="button-arrow"
               />
             </Link>
@@ -125,8 +125,8 @@ export default function Blog() {
               <Image
                 src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
                 alt="Link Arrow"
-                width={20}
-                height={20}
+                width={15}
+                height={15}
                 className="button-arrow"
               />
             </Link>

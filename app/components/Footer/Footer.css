@@ -16,13 +16,14 @@
   padding: 0 20px;
 }
 
-/* Layout - Fixed positioning only */
+/* Layout - Enhanced responsive positioning */
 .horizontal-space-between-container {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   width: 100%;
   gap: 50px;
+  flex-wrap: wrap;
 }
 
 .vertical-container {
@@ -32,6 +33,7 @@
   align-items: flex-start;
   max-width: 240px;
   width: 100%;
+  flex-shrink: 0;
 }
 
 /* Footer logo - PRESERVED ORIGINAL */
@@ -86,12 +88,15 @@
   background: #4d378b;
 }
 
-/* Footer links - PRESERVED ORIGINAL STYLES */
+/* Enhanced Footer links - RESPONSIVE FLEX LAYOUT */
 .footer-wrapper {
   display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  width: 100%;
+  gap: 40px;
+  flex-wrap: nowrap;
+  flex: 1;
+  min-width: 0;
+  justify-content: flex-start;
+  align-items: flex-start;
 }
 
 .footer-column {
@@ -99,6 +104,8 @@
   flex-direction: column;
   gap: 12px;
   padding-bottom: 0px;
+  flex-shrink: 0;
+  min-width: max-content;
 }
 
 .right-margin-80 {
@@ -113,8 +120,9 @@
   padding: 5px;
   font-weight: 600;
   transition: color 0.3s;
-  cursor: none; /* PRESERVED */
+  cursor: none;
   border: none;
+  white-space: nowrap;
 }
 
 .white-footer-link:hover {
@@ -124,10 +132,11 @@
 /* Social - PRESERVED ORIGINAL STYLES */
 .social {
   max-width: 200px;
-  width: 100%;
+  width: 200px;
   margin-right: 10%;
   margin-bottom: 20px;
   margin-top: -50px;
+  flex-shrink: 0;
 }
 
 .social h4 {
@@ -152,7 +161,7 @@
 .social-link img {
   width: 48px;
   height: 48px;
-  cursor: none; /* PRESERVED */
+  cursor: none;
 }
 
 /* Divider - PRESERVED ORIGINAL */
@@ -171,7 +180,7 @@
 /* Copyright - PRESERVED ORIGINAL */
 .copyright-text {
   font-family: sans-serif;
-  text-align: left;
+  text-align: center;
   font-size: 16px;
   color: #b0abbe;
 }
@@ -181,29 +190,52 @@
   text-decoration: none;
   font-weight: 500;
   transition: color 0.3s ease;
-  cursor: none; /* PRESERVED */
+  cursor: none;
 }
 
 .copyright-text a:hover {
   color: #4c30a1;
 }
 
-/* Responsive styles - ONLY LAYOUT CHANGES */
-@media (max-width: 1024px) {
-  .horizontal-space-between-container {
-    gap: 20px;
-  }
+/* Enhanced Responsive Breakpoints */
 
+/* Large screens - maintain desktop layout */
+@media (min-width: 1280px) {
   .footer-wrapper {
-    gap: 8px;
+    gap: 80px;
+  }
+}
+
+/* Medium-large screens - reduce gaps but keep horizontal */
+@media (max-width: 1279px) and (min-width: 1000px) {
+  .footer-wrapper {
+    gap: 0px;
   }
 
   .right-margin-80 {
     margin-right: 60px;
   }
-}
 
-@media (max-width: 768px) {
+  .horizontal-space-between-container {
+    gap: 0px;
+  }
+}
+/* Minimal spacing - columns almost touching before wrapping starts */
+@media (max-width: 999px) and (min-width: 950px) {
+  .footer-wrapper {
+    gap: 0px;
+  }
+
+  .right-margin-80 {
+    margin-right: 15px;
+  }
+
+  .horizontal-space-between-container {
+    gap: 5px;
+  }
+}
+/* Tablet portrait - stack sections */
+@media (max-width: 968px) {
   .footer {
     padding: 40px 20px 20px;
   }
@@ -229,9 +261,8 @@
     align-items: flex-start;
   }
 
-  /* Buttons stay horizontal but below logo */
   .button-container {
-    flex-direction: column;
+    flex-direction: row;
     gap: 20px;
     padding-bottom: 0;
     width: auto;
@@ -270,14 +301,17 @@
   .grey-line {
     margin-top: 40px;
   }
+  .copyright-text {
+    text-align: left;
+  }
 }
 
+/* Small screens - vertical button layout */
 @media (max-width: 480px) {
   .footer {
     padding: 30px 15px 20px;
   }
 
-  /* NOW buttons stack vertically on very small screens */
   .button-container {
     flex-direction: column;
     gap: 15px;
@@ -287,7 +321,7 @@
 
   .light-button,
   .primary-button {
-    width: auto; /* Fixed width for consistency */
+    width: auto;
   }
 
   .footer-wrapper {
@@ -296,5 +330,20 @@
 
   .footer-column {
     gap: 15px;
+  }
+
+  .white-footer-link {
+    white-space: normal;
+  }
+}
+
+/* Ultra-wide screens optimization */
+@media (min-width: 1400px) {
+  .footer-container {
+    max-width: 1400px;
+  }
+
+  .footer-wrapper {
+    gap: 100px;
   }
 }

@@ -37,8 +37,8 @@ export default function EventsPage() {
                     <Image
                       src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
                       alt="Link Arrow"
-                      width={20}
-                      height={20}
+                      width={15}
+                      height={15}
                       className="card-arrow"
                     />
                   </span>
@@ -59,8 +59,8 @@ export default function EventsPage() {
                     <Image
                       src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
                       alt="Link Arrow"
-                      width={20}
-                      height={20}
+                      width={15}
+                      height={15}
                       className="card-arrow"
                     />
                   </span>
@@ -82,8 +82,8 @@ export default function EventsPage() {
                     <Image
                       src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
                       alt="Link Arrow"
-                      width={20}
-                      height={20}
+                      width={15}
+                      height={15}
                       className="card-arrow"
                     />
                   </span>
@@ -97,12 +97,14 @@ export default function EventsPage() {
         <div className="newsletter-content reveal">
           <p>NEWSLETTER</p>
           <h2>Stay on top of upcoming events</h2>
-          <input
-            type="email"
-            placeholder="Enter your email"
-            className="newsletter-input"
-          />
-          <button className="newsletter-button">SIGN UP</button>
+          <form className="form1">
+            <input
+              type="email"
+              placeholder="Enter your email"
+              className="newsletter-input"
+            />
+            <button className="newsletter-button">SIGN UP</button>
+          </form>
         </div>
       </div>
     </>

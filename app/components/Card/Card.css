@@ -104,9 +104,14 @@
 /* ================================
    Responsive
 ================================ */
-@media (max-width: 992px) {
+@media (max-width: 1012px) {
   .preview-inner-wrapper {
-    margin-left: 5%; /* smaller margin on tablets */
+    margin-left: 0; /* smaller margin on tablets */
+  }
+}
+@media (max-width: 778px) {
+  .preview-inner-wrapper {
+    margin-left: 10%; /* smaller margin on tablets */
   }
 
   .preview-container {

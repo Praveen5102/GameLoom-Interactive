@@ -319,4 +319,8 @@ body.light {
   .vertical-link {
     color: black;
   }
+  .game-types-link {
+    color: white;
+    background-color: #805de4;
+  }
 }

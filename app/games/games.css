@@ -88,6 +88,7 @@ body {
   background-repeat: no-repeat;
   background-position: right;
   width: 100%;
+  height: auto;
 }
 
 .game-types-header {
@@ -99,13 +100,14 @@ body {
   margin: 60px auto 0;
   max-width: 1200px;
   flex-wrap: wrap;
-  gap: 20px;
 }
 
 .game-types-header h1 {
   font-size: 72px;
   font-weight: 900;
-  margin: 0 4%;
+  margin: 0 8%;
+  width: 60%;
+  line-height: 90%;
 }
 
 .game-types-header .game-types-link {
@@ -119,6 +121,7 @@ body {
   transition: background 0.3s ease;
   cursor: none;
   margin-right: 4%;
+  margin-right: 7.8%;
 }
 
 /* Cards */
@@ -130,6 +133,7 @@ body {
   max-width: 1200px;
   margin: 0 auto;
   width: 100%;
+  margin-bottom: 10%;
 }
 
 .game-type-card-wrapper {
@@ -406,7 +410,18 @@ body {
 }
 
 /* === RESPONSIVE === */
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 1200px) {
+  .game-types-header h1 {
+    font-size: 54px;
+    width: 50%;
+  }
+  .game-type-card-wrapper,
+  .game-type-card-wrapper1 {
+    flex: 1 1 100%;
+    max-width: 400px;
+  }
+}
+@media screen and (max-width: 745px) {
   .games-header-content h1 {
     font-size: clamp(2rem, 8vw, 3rem);
   }
@@ -414,9 +429,10 @@ body {
     flex-direction: column;
     text-align: center;
     padding-top: 100px;
+    gap: 20px;
   }
   .game-types-header h1 {
-    font-size: 48px;
+    font-size: 42px;
   }
   .game-types-cards {
     flex-direction: column;
