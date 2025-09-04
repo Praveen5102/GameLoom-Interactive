@@ -10,6 +10,8 @@
   flex-direction: column;
   justify-content: last baseline;
   color: white;
+  min-width: 100%;
+  padding-left: 15px;
 }
 
 .main-content {
@@ -46,9 +48,10 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0;
+  gap: 0px;
   width: 100%;
   margin: 0 auto;
+  padding-left: 15px;
 }
 
 /* Each card container (50% width) */
@@ -56,7 +59,6 @@
   flex: 1 1 50%;
   max-width: 50%;
   position: relative;
-  border-radius: 12px;
   overflow: hidden;
   display: flex;
   justify-content: center;
@@ -70,18 +72,12 @@
   height: 580px;
   background-size: cover;
   background-position: center;
-  border-radius: 12px;
   color: white;
   display: flex;
   justify-content: flex-end;
   flex-direction: column;
   cursor: none;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.dual-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6);
 }
 
 /* Gradient Overlay */
@@ -242,12 +238,15 @@
 
 .join-fight .fight-content {
   background-color: rgba(37, 29, 62, 0.8);
-  width: 450px;
+  max-width: 430px;
+  padding: 64px 48px;
   height: auto;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
   margin-right: 10%;
+  border-radius: 8px;
+  box-sizing: border-box;
 }
 
 .fight-content h1 {

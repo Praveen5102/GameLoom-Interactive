@@ -91,7 +91,7 @@
 /* Enhanced Footer links - RESPONSIVE FLEX LAYOUT */
 .footer-wrapper {
   display: flex;
-  gap: 40px;
+  gap: 30px;
   flex-wrap: nowrap;
   flex: 1;
   min-width: 0;
@@ -109,7 +109,7 @@
 }
 
 .right-margin-80 {
-  margin-right: 80px;
+  margin-right: 10px;
 }
 
 .white-footer-link {
@@ -168,7 +168,7 @@
 .grey-line {
   height: 1px;
   background-color: #707371;
-  width: 100%;
+  width: 90%;
   margin-top: 30%;
 }
 

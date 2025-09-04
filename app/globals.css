@@ -150,9 +150,6 @@ body.light {
   .button-arrow {
     filter: brightness(0) saturate(100%);
   }
-  .down-arrow-btn {
-    filter: brightness(0) saturate(100%);
-  }
   .games-header {
     color: black;
   }

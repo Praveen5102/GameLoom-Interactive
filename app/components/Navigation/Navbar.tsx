@@ -82,11 +82,13 @@ export default function Navbar() {
                       className="mega-game"
                       onClick={closeDropdown}
                     >
-                      <h2>Mage Quest</h2>
-                      <p>
-                        Lorem ipsum dolor sit amet, consec tetur adipiscing
-                        elit.
-                      </p>
+                      <div className="mega-game-content">
+                        <h2>Mage Quest</h2>
+                        <p>
+                          Lorem ipsum dolor sit amet, consec tetur adipiscing
+                          elit.
+                        </p>
+                      </div>
                     </Link>
 
                     <Link
@@ -94,11 +96,13 @@ export default function Navbar() {
                       className="mega-game"
                       onClick={closeDropdown}
                     >
-                      <h2>Starfleet</h2>
-                      <p>
-                        Lorem ipsum dolor sit amet, consec tetur adipiscing
-                        elit.
-                      </p>
+                      <div className="mega-game-content">
+                        <h2>Starfleet</h2>
+                        <p>
+                          Lorem ipsum dolor sit amet, consec tetur adipiscing
+                          elit.
+                        </p>
+                      </div>
                     </Link>
 
                     <Link
@@ -106,11 +110,13 @@ export default function Navbar() {
                       className="mega-game"
                       onClick={closeDropdown}
                     >
-                      <h2>Dungeon Runner</h2>
-                      <p>
-                        Lorem ipsum dolor sit amet, consec tetur adipiscing
-                        elit.
-                      </p>
+                      <div className="mega-game-content">
+                        <h2>Dungeon Runner</h2>
+                        <p>
+                          Lorem ipsum dolor sit amet, consec tetur adipiscing
+                          elit.
+                        </p>
+                      </div>
                     </Link>
                   </div>
                 </div>
@@ -222,10 +228,13 @@ export default function Navbar() {
                     className="mega-game"
                     onClick={closeMenu}
                   >
-                    <h2>Mage Quest</h2>
-                    <p>
-                      Lorem ipsum dolor sit amet, consec tetur adipiscing elit.
-                    </p>
+                    <div className="mega-game-content">
+                      <h2>Mage Quest</h2>
+                      <p>
+                        Lorem ipsum dolor sit amet, consec tetur adipiscing
+                        elit.
+                      </p>
+                    </div>
                   </Link>
                   <Link
                     href="/games/starfleet"
