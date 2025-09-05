@@ -84,11 +84,13 @@ body {
 /* === GAME TYPES SECTION === */
 .games-page .games-list {
   background-image: url("/images/background.png");
-  background-size: 700px;
+  background-size: 900px;
   background-repeat: no-repeat;
   background-position: right;
   width: 100%;
   height: auto;
+  padding-top: 10%;
+  margin-top: -200;
 }
 
 .game-types-header {
