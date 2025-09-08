@@ -4,8 +4,8 @@
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  padding-top: 120px;
-  height: 100vh;
+  padding-top: 30vh;
+  height: 60vh;
   display: flex;
   flex-direction: column;
   justify-content: last baseline;
@@ -15,8 +15,9 @@
 }
 
 .main-content {
-  margin-top: 60vh;
+  margin-top: 10vh;
   margin-left: 5%;
+  margin-bottom: 10vhk;
 }
 
 .main-content h1 {
@@ -24,11 +25,13 @@
   font-size: 48px;
   font-weight: 900;
   letter-spacing: -3px;
+  margin-bottom: 0;
 }
 
 .main-content p {
   font-size: 18px;
   font-weight: 400;
+  margin-bottom: 40px;
 }
 
 .main-content a {
@@ -383,22 +386,26 @@
     padding-top: 80px;
     height: auto;
     justify-content: flex-end;
+    height: 76vh;
   }
 
   .main-content {
-    margin-top: 20vh;
+    margin-top: 10vh;
     margin-left: 5%;
   }
 
   .main-content h1 {
-    font-size: 28px;
+    font-size: 48px;
     width: 90%;
   }
 
   .main-content p {
-    font-size: 14px;
+    margin-top: 0px;
+    font-size: 18px;
   }
-
+  .main-content a {
+    padding-bottom: 20px;
+  }
   .dual-cards-wrapper {
     flex-direction: column;
   }
@@ -439,7 +446,7 @@
 
   .newsletter-button {
     font-size: 16px;
-    padding: 14px 22px;
+    padding: 18px 22px;
   }
 
   .join-fight .fight-content {
@@ -481,13 +488,13 @@
     background-size: cover;
   }
   .main-content h1 {
-    font-size: 22px;
+    font-size: 38px;
     width: 100%;
     letter-spacing: -1px;
   }
 
   .main-content p {
-    font-size: 12px;
+    font-size: 16px;
   }
   .dual-cards-wrapper {
     padding-left: 0%;
@@ -500,7 +507,7 @@
 
   .dual-card-content h2 {
     letter-spacing: -1px;
-    font-size: 20px;
+    font-size: 32px;
   }
 
   .dual-card-content p {
@@ -508,11 +515,11 @@
   }
 
   .home-news-content h1 {
-    font-size: 24px;
+    font-size: 32px;
   }
 
   .home-news-content p {
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .newsletter-input {
@@ -538,7 +545,7 @@
   }
 
   .finalsection-content h1 {
-    font-size: 24px;
+    font-size: 28px;
   }
 
   .finalsection-content p {

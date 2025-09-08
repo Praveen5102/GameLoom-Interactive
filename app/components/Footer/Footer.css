@@ -6,6 +6,7 @@
   width: 100vw;
   box-sizing: border-box;
   overflow-x: hidden;
+  margin-left: 100px;
 }
 
 .footer-container {
@@ -133,7 +134,7 @@
 .social {
   max-width: 200px;
   width: 200px;
-  margin-right: 10%;
+  margin-right: 15%;
   margin-bottom: 20px;
   margin-top: -50px;
   flex-shrink: 0;
@@ -168,8 +169,7 @@
 .grey-line {
   height: 1px;
   background-color: #707371;
-  width: 90%;
-  margin-top: 30%;
+  width: 85%;
 }
 
 .margins-30 {
@@ -208,6 +208,9 @@
 
 /* Medium-large screens - reduce gaps but keep horizontal */
 @media (max-width: 1279px) and (min-width: 1000px) {
+  .footer {
+    margin: 0px;
+  }
   .footer-wrapper {
     gap: 0px;
   }
@@ -222,6 +225,9 @@
 }
 /* Minimal spacing - columns almost touching before wrapping starts */
 @media (max-width: 999px) and (min-width: 950px) {
+  .footer {
+    margin: 0px;
+  }
   .footer-wrapper {
     gap: 0px;
   }
@@ -236,6 +242,9 @@
 }
 /* Tablet portrait - stack sections */
 @media (max-width: 968px) {
+  .footer {
+    margin: 0px;
+  }
   .footer {
     padding: 40px 20px 20px;
   }

@@ -57,8 +57,9 @@
   text-align: center;
   letter-spacing: 0.5px;
   text-transform: uppercase;
-  cursor: pointer;
+  cursor: none;
   transition: background 0.2s, color 0.2s;
+  margin-right: 35px;
 }
 .team-cta:hover {
   background: #e5e0f7;
@@ -76,10 +77,11 @@
   margin: 0 auto;
   padding: clamp(1.5rem, 3vw, 2rem) 5vw;
   box-sizing: border-box;
+  cursor: none;
 }
 
 .member-card {
-  width: 100%;
+  width: 320px;
   position: relative;
   border-radius: 12px;
   overflow: hidden;
@@ -88,7 +90,7 @@
   align-items: stretch;
   transition: transform 0.2s;
   cursor: none;
-  min-height: clamp(360px, 50vw, 400px);
+  min-height: clamp(360px, 50vw, 480px);
 }
 .member-card:hover .member-bg {
   transform: scale(1.025);
@@ -107,7 +109,7 @@
   display: flex;
   justify-content: flex-end;
   flex-direction: column;
-  cursor: pointer;
+  cursor: none;
   transition: transform 0.3s, box-shadow 0.3s;
 }
 
@@ -193,7 +195,7 @@
   padding: 0.875rem 1.5rem;
   text-decoration: none;
   font-weight: 600;
-  cursor: pointer;
+  cursor: none;
   border-radius: 4px;
   transition: background 0.2s, color 0.2s;
 }
