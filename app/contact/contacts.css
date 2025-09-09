@@ -152,33 +152,70 @@
 /* ================================
    Mobile screens
 ================================ */
-@media (max-width: 768px) {
+/* ================================
+   Extra Mobile Layout (below 700px)
+================================ */
+@media (max-width: 700px) {
   .contact-wrapper {
     flex-direction: column;
-    align-items: center;
-    padding-left: 0;
-    padding-top: 60px;
+    align-items: stretch; /* full width */
+    padding: 0;
+    min-height: auto;
   }
 
+  /* Background image block */
+  .contact-wrapper::before {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 40vh; /* adjust height of image section */
+    background-image: url("/images/Spaceship.jpeg");
+    background-size: cover;
+    background-position: center;
+  }
+
+  /* Remove background from wrapper since we’re using ::before */
+  .contact-wrapper {
+    background: none;
+  }
+
+  /* Container with form */
   .contact-container {
+    width: 100%;
     justify-content: center;
-    padding: 50px 16px;
+    height: auto;
+    padding: 24px 16px;
+  }
+
+  .contact-box {
+    width: 100%;
+    max-width: 100%;
   }
 
   .contact-card {
+    width: 100%;
+    margin-top: -50px;
+    margin-left: -20px;
+    padding-right: 20px;
     max-width: 100%;
-    padding: 32px 20px;
-    min-width: auto;
+    border-radius: 0;
+    box-shadow: none;
   }
 
   .contact-card h1 {
-    font-size: 32px;
+    font-size: 38px;
     text-align: center;
     letter-spacing: -1px;
   }
+  .contact-input {
+    width: 90%;
+  }
+  .contact-textarea {
+    width: 90%;
+  }
 
   .contact-submit {
-    width: 100%;
+    width: 90%;
     text-align: center;
   }
 }

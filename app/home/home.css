@@ -336,14 +336,16 @@
   color: white;
   font-weight: 400;
   cursor: none;
+  margin-bottom: auto;
 }
 /* ---------- Responsive Styles ---------- */
 
 /* Tablets (up to 1024px) */
-@media (max-width: 1024px) {
+@media (max-width: 1444px) and (min-width: 1020px) {
   .main-content {
-    margin-top: 40vh;
+    margin-top: 10vh;
     margin-left: 5%;
+    padding-bottom: 10%;
   }
 
   .main-content h1 {
@@ -379,6 +381,15 @@
     font-size: 42px;
   }
 }
+@media (max-width: 1020px) {
+  .main-content {
+    width: 100%;
+    margin-top: -20vh;
+  }
+  .finalsection-content h1 {
+    font-size: 38px;
+  }
+}
 
 /* Mobiles (up to 768px) */
 @media (max-width: 768px) {
@@ -387,6 +398,7 @@
     height: auto;
     justify-content: flex-end;
     height: 76vh;
+    padding-bottom: 10%;
   }
 
   .main-content {
@@ -486,6 +498,7 @@
   .main-blog {
     padding-top: 40%;
     background-size: cover;
+    padding-bottom: 10%;
   }
   .main-content h1 {
     font-size: 38px;
