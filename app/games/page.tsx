@@ -7,104 +7,110 @@ import Image from "next/image";
 export default function GamesPage() {
   return (
     <div className="games-page">
-      {/* ===== Hero Section with Background Video ===== */}
-      <div className="games-header">
-        <div className="background-video-container">
-          <video
-            src="/video/latersection.mp4"
-            autoPlay
-            loop
-            muted
-            playsInline
-          />
-        </div>
-        <div className="games-header-content reveal">
-          <p>LATEST RELEASE</p>
-          <h1>MAGE QUEST</h1>
-          <Link href="https://store.steampowered.com/" className="play-button">
-            BUY NOW
-          </Link>
-        </div>
-      </div>
-
-      {/* ===== Games Section ===== */}
-      <div className="games-list">
-        <div className="game-types-container">
-          <div className="game-types-header reveal">
-            <h1>Discover our games</h1>
-            <Link href="/media" className="game-types-link">
-              SEE ALL GAMES
+      {/* ===== Extended Background Container ===== */}
+      <div className="games-header-extended">
+        {/* ===== Hero Section with Background Video ===== */}
+        <div className="games-header">
+          <div className="background-video-container">
+            <video
+              src="/video/latersection.mp4"
+              autoPlay
+              loop
+              muted
+              playsInline
+            />
+          </div>
+          <div className="games-header-content reveal">
+            <p>LATEST RELEASE</p>
+            <h1>MAGE QUEST</h1>
+            <Link
+              href="https://store.steampowered.com/"
+              className="play-button"
+            >
+              BUY NOW
             </Link>
           </div>
+        </div>
 
-          <div className="game-types-cards">
-            {/* RPG Card */}
-            <div className="game-type-card-wrapper">
-              <Link href="/games/mage-quest" className="card-link">
-                <div className="game-type-card game-type-rpg">
-                  <div className="game-type-overlay"></div>
-                  <div className="game-type-content reveal">
-                    <h2>Mage Quest</h2>
-                    <p>Immersive story-driven experiences.</p>
-                    <span className="button-link">
-                      <span>LEARN MORE</span>
-                      <Image
-                        src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
-                        alt="Link Arrow"
-                        width={15}
-                        height={15}
-                        className="card-arrow"
-                      />
-                    </span>
-                  </div>
-                </div>
+        {/* ===== Games Section ===== */}
+        <div className="games-list">
+          <div className="game-types-container">
+            <div className="game-types-header reveal">
+              <h1>Discover our games</h1>
+              <Link href="/media" className="game-types-link">
+                SEE ALL GAMES
               </Link>
             </div>
 
-            {/* Shooter Card */}
-            <div className="game-type-card-wrapper">
-              <Link href="/games/starfleet" className="card-link">
-                <div className="game-type-card game-type-shooter">
-                  <div className="game-type-overlay"></div>
-                  <div className="game-type-content reveal">
-                    <h2>Starfleet</h2>
-                    <p>Fast-paced competitive gameplay.</p>
-                    <span className="button-link">
-                      <span>LEARN MORE</span>
-                      <Image
-                        src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
-                        alt="Link Arrow"
-                        width={15}
-                        height={15}
-                        className="card-arrow"
-                      />
-                    </span>
+            <div className="game-types-cards">
+              {/* RPG Card */}
+              <div className="game-type-card-wrapper">
+                <Link href="/games/mage-quest" className="card-link">
+                  <div className="game-type-card game-type-rpg">
+                    <div className="game-type-overlay"></div>
+                    <div className="game-type-content reveal">
+                      <h2>Mage Quest</h2>
+                      <p>Immersive story-driven experiences.</p>
+                      <span className="button-link">
+                        <span>LEARN MORE</span>
+                        <Image
+                          src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                          alt="Link Arrow"
+                          width={15}
+                          height={15}
+                          className="card-arrow"
+                        />
+                      </span>
+                    </div>
                   </div>
-                </div>
-              </Link>
-            </div>
+                </Link>
+              </div>
 
-            {/* Adventure Card */}
-            <div className="game-type-card-wrapper">
-              <Link href="/games/dungeon-runner" className="card-link">
-                <div className="game-type-card game-type-adventure">
-                  <div className="game-type-overlay"></div>
-                  <div className="game-type-content reveal">
-                    <h2>Dungeon Runner</h2>
-                    <p>Discover new worlds and challenges.</p>
-                    <span className="button-link">
-                      <span>LEARN MORE</span>
-                      <Image
-                        src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
-                        alt="Link Arrow"
-                        width={15}
-                        height={15}
-                        className="card-arrow"
-                      />
-                    </span>
+              {/* Shooter Card */}
+              <div className="game-type-card-wrapper">
+                <Link href="/games/starfleet" className="card-link">
+                  <div className="game-type-card game-type-shooter">
+                    <div className="game-type-overlay"></div>
+                    <div className="game-type-content reveal">
+                      <h2>Starfleet</h2>
+                      <p>Fast-paced competitive gameplay.</p>
+                      <span className="button-link">
+                        <span>LEARN MORE</span>
+                        <Image
+                          src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                          alt="Link Arrow"
+                          width={15}
+                          height={15}
+                          className="card-arrow"
+                        />
+                      </span>
+                    </div>
                   </div>
-                </div>
-              </Link>
+                </Link>
+              </div>
+
+              {/* Adventure Card */}
+              <div className="game-type-card-wrapper">
+                <Link href="/games/dungeon-runner" className="card-link">
+                  <div className="game-type-card game-type-adventure">
+                    <div className="game-type-overlay"></div>
+                    <div className="game-type-content reveal">
+                      <h2>Dungeon Runner</h2>
+                      <p>Discover new worlds and challenges.</p>
+                      <span className="button-link">
+                        <span>LEARN MORE</span>
+                        <Image
+                          src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                          alt="Link Arrow"
+                          width={15}
+                          height={15}
+                          className="card-arrow"
+                        />
+                      </span>
+                    </div>
+                  </div>
+                </Link>
+              </div>
             </div>
           </div>
         </div>

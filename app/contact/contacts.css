@@ -155,7 +155,7 @@
 /* ================================
    Extra Mobile Layout (below 700px)
 ================================ */
-@media (max-width: 700px) {
+@media (max-width: 700px) and (min-width: 300px) {
   .contact-wrapper {
     flex-direction: column;
     align-items: stretch; /* full width */
@@ -194,9 +194,9 @@
 
   .contact-card {
     width: 100%;
-    margin-top: -50px;
-    margin-left: -20px;
-    padding-right: 20px;
+    margin-top: -44px;
+    margin-left: -10%;
+    padding: 40px;
     max-width: 100%;
     border-radius: 0;
     box-shadow: none;

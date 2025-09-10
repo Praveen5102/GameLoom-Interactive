@@ -410,9 +410,19 @@ body {
 .contact-submit:hover {
   background: #5636ae;
 }
-
 /* === RESPONSIVE === */
-@media screen and (max-width: 1200px) {
+@media screen and (max-width: 1197px) and (min-width: 1000px) {
+  .game-types-header h1 {
+    font-size: 48px;
+    width: 50%;
+    margin-left: 6%;
+  }
+  .game-types-header .game-types-link {
+    margin-right: 6%;
+  }
+}
+
+@media screen and (max-width: 1000px) {
   .game-types-header h1 {
     font-size: 54px;
     width: 50%;
@@ -443,14 +453,15 @@ body {
   .game-type-card-wrapper,
   .game-type-card-wrapper1 {
     flex: 1 1 100%;
-    max-width: 400px;
+    width: 100%;
+    max-width: auto;
   }
   .blogs-section {
     min-height: 200vh;
   }
   .game-type-card {
     height: 500px;
-    width: 300px;
+    width: 100%;
     margin-bottom: 10px;
   }
   .promo-card {
@@ -465,7 +476,7 @@ body {
   }
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 700px) {
   .games-header-content p {
     font-size: 16px;
     letter-spacing: 2px;
@@ -481,7 +492,7 @@ body {
   }
   .game-types-header h1 {
     font-size: 36px;
-    margin: 0;
+    margin-top: 20px;
   }
   .game-type-card {
     height: 450px;
