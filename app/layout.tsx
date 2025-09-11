@@ -18,7 +18,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>
+      <body
+        style={{
+          margin: 0,
+          padding: 0,
+          overflowX: "hidden", // 🚀 prevents horizontal scroll
+          width: "100%", // 🚀 ensures no extra width
+        }}
+      >
         <ThemeProvider>
           <RevealScript />
           <Cursor />

@@ -4,25 +4,27 @@ import "./blog.css";
 
 export default function Blog() {
   return (
-    <div className="blog-container reveal">
+    <div className="blog-container ">
       <h1>Blog</h1>
 
       <Link
         href="/blog/10-web-design-blogs-you-cant-miss"
         className="blog-card-link"
       >
-        <div className="blog-title reveal">
-          <h1>How we designed an open world for our game</h1>
-          <p>GAME, PLACES</p>
-          <div className="blog-link-button">
-            <span>LEARN MORE</span>
-            <Image
-              src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
-              alt="Link Arrow"
-              width={15}
-              height={15}
-              className="card-arrow"
-            />
+        <div className="blog-title">
+          <div className="blog_content reveal">
+            <h1>How we designed an open world for our game</h1>
+            <p>GAME, PLACES</p>
+            <div className="blog-link-button">
+              <span>LEARN MORE</span>
+              <Image
+                src="https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601a448d2da74a2cfa2d3672_Right%20Arrow.svg"
+                alt="Link Arrow"
+                width={15}
+                height={15}
+                className="card-arrow"
+              />
+            </div>
           </div>
         </div>
       </Link>
