@@ -7,9 +7,11 @@ export default function EventsPage() {
     <>
       {/* Hero Section */}
       <div className="utility-image-container">
-        <div className="container reveal">
-          <h1>Events</h1>
-          <p>The customer is very important, the customer will be followed</p>
+        <div className="container ">
+          <div className="container-text reveal">
+            <h1>Events</h1>
+            <p>The customer is very important, the customer will be followed</p>
+          </div>
         </div>
       </div>
 
