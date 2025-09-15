@@ -4,7 +4,7 @@
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  padding-top: 30vh;
+  padding-top: 60vh;
   height: 60vh;
   display: flex;
   flex-direction: column;
@@ -298,10 +298,6 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-}
-
-.promo-btn.secondary:hover {
-  color: #8b5cf6;
 }
 
 .home-finalsection {

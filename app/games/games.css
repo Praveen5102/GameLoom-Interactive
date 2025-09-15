@@ -90,7 +90,7 @@ body {
   width: 100%;
   height: auto;
   padding-top: 10%;
-  margin-top: -200;
+  margin-top: -200px;
 }
 
 .game-types-header {
@@ -122,8 +122,11 @@ body {
   border-radius: 6px;
   transition: background 0.3s ease;
   cursor: none;
-  margin-right: 4%;
   margin-right: 7.8%;
+}
+
+.game-types-header .game-types-link:hover {
+  background-color: #f0f0f0;
 }
 
 /* Cards */
@@ -143,13 +146,15 @@ body {
   min-width: 280px;
   max-width: 320px;
 }
+
 .card-link {
   display: block;
   text-decoration: none;
   color: inherit;
   width: 100%;
-  height: 580px; /* keeps text color unchanged */
+  height: 580px;
 }
+
 .game-type-card {
   margin-top: 30px;
   position: relative;
@@ -162,16 +167,12 @@ body {
   flex-direction: column;
   justify-content: flex-end;
   overflow: hidden;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
   margin-bottom: 100px;
   cursor: none;
+  /* Card stays fixed - no transform here */
 }
 
-.game-type-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6);
-}
-
+/* Overlay - stays fixed with the card */
 .game-type-overlay {
   position: absolute;
   bottom: 0;
@@ -186,12 +187,26 @@ body {
     rgba(37, 29, 62, 0) 100%
   );
   z-index: 1;
+  /* No transition here - overlay stays with card */
 }
 
+/* Content - this is what moves */
 .game-type-content {
   position: relative;
   z-index: 2;
   padding: 24px;
+  transition: transform 0.3s ease;
+  /* Content is ready to transform */
+}
+
+/* 🔥 ONLY content jumps up on hover - targeting the wrapper */
+.game-type-card-wrapper:hover .game-type-content {
+  transform: translateY(-20px);
+}
+
+/* Alternative targeting through the link */
+.card-link:hover .game-type-content {
+  transform: translateY(-20px);
 }
 
 .game-type-card h2 {
@@ -206,6 +221,32 @@ body {
   margin-bottom: 20px;
 }
 
+.button-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 18px;
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+  cursor: none;
+}
+
+.button-link:hover {
+  color: #8772bf;
+}
+
+.card-arrow {
+  transition: transform 0.3s ease;
+  filter: brightness(0) invert(1);
+}
+
+.button-link:hover .card-arrow {
+  transform: translateX(6px);
+}
+
+/* Alternative button styling if using different class */
 .game-type-button {
   display: inline-flex;
   align-items: center;
@@ -234,9 +275,11 @@ body {
 .game-type-rpg {
   background-image: url("/images/signupbackground.jpeg");
 }
+
 .game-type-shooter {
   background-image: url("/images/forgotpasswordbackground.jpeg");
 }
+
 .game-type-adventure {
   background-image: url("/images/loginbackground.jpeg");
 }
@@ -422,7 +465,7 @@ body {
   }
 }
 
-@media screen and (max-width: 1000px) {
+@media screen and (max-width: 1000px) and (min-width: 745px) {
   .game-types-header h1 {
     font-size: 54px;
     width: 50%;
@@ -433,14 +476,14 @@ body {
     max-width: 400px;
   }
 }
-@media screen and (max-width: 745px) {
+@media screen and (max-width: 745px) and (min-width: 300px) {
   .games-header-content h1 {
     font-size: clamp(2rem, 8vw, 3rem);
   }
   .game-types-header {
     flex-direction: column;
     text-align: center;
-    padding-top: 100px;
+    padding-top: 120px;
     gap: 20px;
   }
   .game-types-header h1 {
@@ -449,6 +492,7 @@ body {
   .game-types-cards {
     flex-direction: column;
     align-items: center;
+    gap: 0px;
   }
   .game-type-card-wrapper,
   .game-type-card-wrapper1 {
@@ -462,48 +506,15 @@ body {
   .game-type-card {
     height: 500px;
     width: 100%;
-    margin-bottom: 10px;
   }
   .promo-card {
     margin: 5%;
     width: 90%;
     max-width: 420px;
-    height: 300px;
+    height: 320px;
   }
   .form {
     flex-direction: column;
     gap: 10px;
-  }
-}
-
-@media screen and (max-width: 700px) {
-  .games-header-content p {
-    font-size: 16px;
-    letter-spacing: 2px;
-  }
-  .play-button {
-    font-size: 16px;
-    padding: 12px 20px;
-  }
-  .game-types-header {
-    flex-direction: column;
-    text-align: center;
-    padding-top: 100px;
-  }
-  .game-types-header h1 {
-    font-size: 36px;
-    margin-top: 20px;
-  }
-  .game-type-card {
-    height: 450px;
-  }
-  .promo-content h2 {
-    font-size: 32px;
-  }
-  .news-section {
-    margin: 20px;
-  }
-  .news-section h1 {
-    font-size: 42px;
   }
 }
