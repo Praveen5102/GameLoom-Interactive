@@ -368,8 +368,8 @@ body {
   align-items: center;
   gap: 6px;
 }
-.promo-btn.secondary:hover {
-  color: #8b5cf6;
+.promo-btn.secondary:hover .button-arrow {
+  transform: translateX(6px);
 }
 
 /* === BLOGS SECTION === */

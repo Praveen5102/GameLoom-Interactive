@@ -75,7 +75,7 @@
 }
 
 .light-button:hover {
-  background: transparent;
+  background: #4c30a1;
   color: white;
   border-color: white;
 }

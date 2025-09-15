@@ -3,7 +3,7 @@
   top: 0;
   left: 0;
   width: 100%;
-  height: 90px; /* 👈 set the real navbar height */
+  height: 90px;
   color: white;
   font-family: Inter, sans-serif;
   z-index: 1000;
@@ -11,7 +11,7 @@
 
 /* Push page content below navbar */
 body {
-  padding-top: 90px; /* 👈 same as navbar height */
+  padding-top: 90px;
 }
 
 .horizontal-centred-space-between-container {
@@ -80,6 +80,7 @@ body {
   border: none;
   cursor: none;
 }
+
 .game-type-button-arrow {
   filter: invert(34%) sepia(94%) saturate(750%) hue-rotate(200deg)
     brightness(95%) contrast(101%);
@@ -138,7 +139,7 @@ body {
   margin-top: 10%;
 }
 
-/* Game Card */
+/* Game Card - Enhanced Background Shade */
 .mega-game {
   flex: 1;
   min-width: 200px;
@@ -150,27 +151,31 @@ body {
   text-decoration: none;
   overflow: hidden;
   cursor: none;
-  height: auto;
-  margin-bottom: 40px;
+  height: 150px;
+  margin-bottom: 50px;
 }
 
-/* Black shade at the bottom */
+/* Enhanced black shade at the bottom - Much stronger */
 .mega-game::after {
   content: "";
   position: absolute;
-  bottom: 40; /* sit at the bottom */
+  bottom: 20;
   left: 0;
   right: 0;
-  height: 65%; /* adjust coverage: less height = softer shade */
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
+  height: 90%;
+  background: linear-gradient(
+    to top,
+    rgba(26, 11, 63, 0.95) 55%,
+    transparent 100%
+  );
   border-radius: inherit;
   pointer-events: none;
 }
-
 .mega-game h2 {
+  margin-top: auto;
   font-size: 32px;
   font-weight: 800;
-  margin-bottom: 0px;
+  margin-bottom: 8px;
   position: relative;
   z-index: 2;
   display: inline-block;
@@ -188,7 +193,7 @@ body {
   margin-top: 0px;
 }
 
-/* ✅ Only text jumps on hover */
+/* Only text jumps on hover */
 .mega-game:hover h2,
 .mega-game:hover p {
   transform: translateY(-15px);
@@ -252,7 +257,7 @@ body {
   background: white;
 }
 .light-button:hover {
-  background: transparent;
+  background: #8b5cf6;
   color: white;
 }
 
@@ -306,13 +311,15 @@ body {
 .mobile-menu-overlay {
   display: none;
 }
+
+/* Tablet/Desktop Responsive */
 @media (max-width: 1500px) and (min-width: 990px) {
   .mega-header h1 {
     font-size: 54px;
-    padding-left: 20px;
+    margin-left: -70px;
   }
   .mega-header p {
-    padding-left: 20px;
+    margin-left: -60px;
   }
   .mega-games {
     margin-right: 10%;
@@ -320,80 +327,90 @@ body {
   }
   .mega-game {
     min-width: 150px;
-    height: 300;
+    height: 280px;
   }
+  /* Enhanced shade for tablet */
   .mega-game::after {
-    content: "";
-    position: absolute;
-    bottom: 90; /* sit at the bottom */
-    left: 0;
-    right: 0;
-    height: 65%; /* adjust coverage: less height = softer shade */
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
-    border-radius: inherit;
-    pointer-events: none;
+    height: 100%;
+    background: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.92) 0%,
+      rgba(0, 0, 0, 0.8) 25%,
+      rgba(0, 0, 0, 0.65) 50%,
+      rgba(0, 0, 0, 0.4) 70%,
+      rgba(0, 0, 0, 0.2) 85%,
+      transparent 100%
+    );
   }
 }
-@media (max-width: 990px) and (min-width: 350px) {
+
+/* Mobile Responsive */
+@media (max-width: 990px) {
   .nav-menu.desktop,
   .navbar-button-container.desktop {
     display: none;
   }
+
   .mega-dropdown {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
     align-items: flex-start;
-
-    /* ✅ scrolling fix */
-    max-height: 80vh; /* fit within viewport */
+    max-height: 80vh;
     overflow-y: auto;
     overflow-x: hidden;
-
-    /* ✅ background fix */
     background-image: url("/images/gamebackground.jpg");
-    background-size: 800px;
-    background-position: 0% 0%;
+    background-size: cover;
+    background-position: center;
     background-repeat: no-repeat;
-    background-attachment: fixed; /* <-- keeps image fixed */
-    margin-top: 40px;
-    margin-left: 0;
+    background-attachment: scroll;
+    margin-top: 0;
     width: 100%;
     border-radius: 0 0 12px 12px;
-    padding: 20px;
+    padding: 40px 20px;
     height: auto;
   }
 
-  .mega-dropdown h1 {
-    margin-left: 10px;
+  .mega-header h1 {
+    margin-left: 0;
     font-size: 48px;
   }
 
-  .mega-dropdown p {
-    margin-left: 10px;
+  .mega-header p {
+    margin-left: 0;
+    width: 100%;
   }
 
   .mega-games {
     display: flex;
     flex-direction: column;
-    gap: 20px; /* ✅ spacing between cards */
+    gap: 20px;
     width: 100%;
+    margin-top: 30px;
   }
+
   .mega-game {
-    min-width: 150px;
-    max-width: 350px;
+    min-width: 100%;
+    max-width: 100%;
+    height: 250px;
   }
+
+  /* Enhanced mobile shade - strongest */
   .mega-game::after {
-    content: "";
-    position: absolute;
-    bottom: 0; /* sit at the bottom */
-    left: 0;
-    right: 0;
-    height: 65%; /* adjust coverage: less height = softer shade */
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent);
-    border-radius: inherit;
-    pointer-events: none;
+    height: 100%;
+    background: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.98) 0%,
+      rgba(0, 0, 0, 0.9) 15%,
+      rgba(0, 0, 0, 0.8) 30%,
+      rgba(0, 0, 0, 0.65) 45%,
+      rgba(0, 0, 0, 0.45) 60%,
+      rgba(0, 0, 0, 0.25) 75%,
+      rgba(0, 0, 0, 0.1) 90%,
+      transparent 100%
+    );
   }
+
   .menu-button {
     display: flex;
   }
@@ -437,7 +454,6 @@ body {
     gap: 20px;
   }
 
-  /* ✅ Mobile buttons like desktop */
   .navbar-button-container.mobile {
     display: flex;
     flex-direction: column;
@@ -448,10 +464,9 @@ body {
 
   .navbar-button-container.mobile a {
     flex: 0;
-    width: 90px;
+    width: 150px;
   }
 
-  /* Dropdown in mobile */
   .dropdown-menu.mobile {
     position: static;
     background: transparent;
