@@ -26,6 +26,9 @@
 .utility-image-container.forgot-password {
   background-image: url("/images/forgotpasswordbackground.jpeg");
 }
+.utility-image-container.beta-testing {
+  background-image: url("/images/Spaceship.jpeg");
+}
 
 /* ================================
    Card - Shared
@@ -49,18 +52,20 @@
   margin-bottom: 10%;
   transform-style: preserve-3d;
   margin-left: -40px;
+  margin-top: 100px;
 }
 
 /* Logo */
 .utility-logo {
   width: 100px;
-  height: 100px;
+  height: 40px;
   background-image: url("https://cdn.prod.website-files.com/601a27d15148f65959c89ffd/601b0486a59a0338c0ef3fe9_logo.svg");
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
-  margin: 0 0 20px 0;
+  margin-top: -20;
   display: block;
+  margin-left: 5%;
 }
 
 .primary-colour-card h1 {
@@ -70,6 +75,7 @@
   line-height: 105%;
   font-weight: 900;
   letter-spacing: -3px;
+  margin-left: 5%;
 }
 
 /* ================================
@@ -79,6 +85,7 @@
   margin-top: 20px;
   width: 100%;
   box-sizing: border-box;
+  margin-left: 5%;
 }
 
 .form-row {
@@ -92,7 +99,7 @@
   max-height: 58px;
   margin-bottom: 0;
   padding: 16px;
-  width: 100%;
+  width: 90%;
   border: 1px none #000;
   border-radius: 4px;
   background-color: #fff;
@@ -160,6 +167,7 @@
    Footer Links
 =================================== */
 .white-text-button {
+  margin-left: 6%;
   display: flex;
   align-items: flex-start;
   justify-content: flex-start;
@@ -231,15 +239,14 @@
   .utility-logo {
     width: 100px;
     height: 100px;
-    margin-bottom: 16px;
-    margin-left: 10%;
+    margin-left: 15%;
   }
 
   /* Heading smaller */
   .primary-colour-card h1 {
-    font-size: 32px;
+    font-size: 42px;
     letter-spacing: -1px;
-    margin-left: 10%;
+    margin-left: 15%;
   }
   .light-form-field {
     margin-left: 10%;
@@ -252,6 +259,6 @@
   /* Buttons full width */
   .white-text-button {
     font-size: 1rem;
-    margin-left: 10%;
+    margin-left: 16%;
   }
 }

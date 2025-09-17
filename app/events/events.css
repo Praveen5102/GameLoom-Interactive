@@ -302,6 +302,7 @@
   font-weight: 400;
   cursor: none;
   margin-right: 20px;
+  width: auto;
 }
 
 .newsletter-button {
@@ -481,7 +482,7 @@
   }
 
   .newsletter-input {
-    width: 92%;
+    width: 93%;
     margin-bottom: 15px;
     margin-right: 0;
   }

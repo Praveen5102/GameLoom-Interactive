@@ -155,47 +155,80 @@
 /* ================================
    Mobile screens
 =================================== */
-@media (max-width: 768px) {
+/* ================================
+   Responsive
+=================================== */
+
+/* Base styles (>= 1400px) remain as is */
+/* Only change on smaller screens */
+@media (max-width: 700px) {
+  /* Container stacks vertically */
   .utility-image-container {
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
-    padding-left: 0;
-    padding-top: 60px;
+    padding: 0;
+    min-height: auto;
+    background-image: none; /* remove bg so only ::before shows */
   }
 
-  .container.utility {
-    justify-content: center;
-    padding: 50px 16px;
-  }
-
-  .primary-colour-card {
-    max-width: 100%;
+  /* Top hero background image */
+  .utility-image-container::before {
+    content: "";
+    display: block;
     width: 100%;
-    padding: 32px 20px;
-    text-align: left;
-    align-items: left;
+    height: 400px; /* mobile hero height */
+    background-image: inherit; /* uses parent bg */
+    background-size: cover;
+    background-position: center;
   }
 
+  /* Card below full width */
+  .primary-colour-card {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 24px 16px;
+    border-radius: 0;
+    box-shadow: none;
+    text-align: left;
+  }
+
+  /* Logo smaller */
+  .utility-logo {
+    width: 100px;
+    height: 100px;
+    margin: 0 0 16px 10%;
+  }
+
+  /* Headings smaller */
   .primary-colour-card h1 {
     font-size: 32px;
-    text-align: center;
+    letter-spacing: -1px;
+    margin-left: 10%;
   }
 
+  /* Form elements full width but centered */
   .form-block,
   .form-row,
   .form-cell,
   .light-form-field {
-    width: 100%;
-    max-width: 100%; /* ✅ prevents overflow */
+    width: 80%;
+    max-width: 100%;
+    margin-left: 10%;
   }
 
+  /* Submit button */
   .dark-submit-button {
-    width: auto; /* ✅ button fits card */
+    margin-left: 10%;
+    width: auto;
     text-align: center;
   }
 
+  /* White text buttons */
   .white-text-button {
+    font-size: 1rem;
+    margin-left: 10%;
     justify-content: center;
   }
 }
